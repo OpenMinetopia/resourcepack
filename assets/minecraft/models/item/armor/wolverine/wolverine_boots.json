@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "minecraft:item/armor/full/wolverine/wolverine_boots_icon",
+    "layer1": "minecraft:item/armor/full/wolverine/wolverine_boots_icon"
+  }
+}

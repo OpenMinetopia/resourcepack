@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:item/custom/overige/kansspel/dobbelsteen",
+  "textures": {
+    "0": "minecraft:item/custom/overige/kansspel/dobbelsteen_kleur",
+    "particle": "minecraft:item/custom/overige/kansspel/dobbelsteen_kleur"
+  }
+}

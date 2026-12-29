@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "minecraft:item/armor/full/ek2021be/1/be1_chestplate"
+  }
+}

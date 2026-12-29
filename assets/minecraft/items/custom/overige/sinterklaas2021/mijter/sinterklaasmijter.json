@@ -1,6 +1,6 @@
 {
-  "model" : {
-    "type" : "minecraft:model",
-    "model" : "minecraft:item/custom/overige/sinterklaas2021/mijter/sinterklaasmijter"
+  "model": {
+    "type": "minecraft:model",
+    "model": "minecraft:item/custom/overige/sinterklaas2021/mijter/sinterklaasmijter"
   }
 }

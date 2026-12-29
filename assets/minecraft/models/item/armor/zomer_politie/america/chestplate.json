@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "minecraft:item/armor/full/zomer_politie/america/politie_america_summer_chestplate_icon"
+  }
+}

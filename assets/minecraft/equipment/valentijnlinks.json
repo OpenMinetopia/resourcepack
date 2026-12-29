@@ -2,15 +2,13 @@
   "layers": {
     "humanoid": [
       {
-        "texture": "minecraft:valentijnlinks"
+        "texture": "minecraft:valentijnlinks",
+        "dyeable": {
+          "color_when_undyed": -1
+        }
       },
       {
         "texture": "minecraft:valentijnlinks_overlay"
-      }
-    ],
-    "humanoid_leggings": [
-      {
-        "texture": "minecraft:valentijnlinks"
       }
     ]
   }

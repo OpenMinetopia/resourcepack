@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "minecraft:item/armor/full/rgb_armor/rgb_chestplate_icon"
+  }
+}

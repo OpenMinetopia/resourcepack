@@ -1,6 +1,7 @@
 {
-  "parent" : "minecraft:item/generated",
-  "textures" : {
-    "layer0" : "minecraft:item/armor/valentijnlinks/chestplate"
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "minecraft:item/armor/valentijnlinks/chestplate",
+    "layer1": "minecraft:item/armor/full/valentijnlinks/valentijnlinks_chestplate_icon_overlay"
   }
 }

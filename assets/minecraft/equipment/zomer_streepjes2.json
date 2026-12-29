@@ -2,15 +2,13 @@
   "layers": {
     "humanoid": [
       {
-        "texture": "minecraft:zomer_streepjes2"
+        "texture": "minecraft:zomer_streepjes2",
+        "dyeable": {
+          "color_when_undyed": -1
+        }
       },
       {
         "texture": "minecraft:zomer_streepjes2_overlay"
-      }
-    ],
-    "humanoid_leggings": [
-      {
-        "texture": "minecraft:zomer_streepjes2"
       }
     ]
   }

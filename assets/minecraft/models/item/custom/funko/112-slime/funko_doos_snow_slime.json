@@ -1,12 +1,12 @@
 {
-  "parent" : "minecraft:item/custom/funko/112-slime/funko_doos_slime",
-  "textures" : {
-    "1" : "minecraft:item/custom/funko/112-slime/custom/funko/standaard",
-    "2" : "minecraft:item/custom/funko/112-slime/snow_slime",
-    "3" : "minecraft:item/custom/funko/112-slime/custom/funko/snow_slime",
-    "4" : "minecraft:item/custom/funko/112-slime/particle/particles",
-    "5" : "minecraft:item/custom/funko/112-slime/custom/funko/snow_slime",
-    "6" : "minecraft:item/custom/funko/112-slime/custom/funko/kerst_stikker",
-    "particle" : "minecraft:item/custom/funko/112-slime/custom/funko/snow_slime"
+  "parent": "minecraft:item/custom/funko/112-slime/funko_doos_slime_v2",
+  "textures": {
+    "1": "minecraft:custom/funko/standaard",
+    "2": "minecraft:item/custom/funko/112-slime/snow_slime",
+    "3": "minecraft:custom/funko/snow_slime",
+    "4": "minecraft:item/custom/legacy/particle/particles",
+    "5": "minecraft:custom/funko/snow_slime",
+    "6": "minecraft:custom/funko/kerst_stikker",
+    "particle": "minecraft:custom/funko/snow_slime"
   }
 }

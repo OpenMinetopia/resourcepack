@@ -1,6 +1,7 @@
 {
-  "parent" : "minecraft:item/generated",
-  "textures" : {
-    "layer0" : "minecraft:item/armor/moxrainbow/helmet"
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "minecraft:item/armor/moxrainbow/helmet",
+    "layer1": "minecraft:item/leather_chestplate_overlay"
   }
 }

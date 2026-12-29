@@ -1,7 +1,8 @@
 {
-  "parent" : "minecraft:item/custom/kerst_sinterklaas_2024/bear_brick",
-  "credit" : "Made with Blockbench",
-  "textures" : {
-    "1" : "minecraft:item/custom/kerst_sinterklaas_2024/bear_brick_5"
+  "parent": "minecraft:item/custom/kerst_sinterklaas_2024/bear_brick",
+  "credit": "Made with Blockbench",
+  "textures": {
+    "1": "minecraft:item/custom/kerst_sinterklaas_2024/bear_brick_5",
+    "particle": "item/custom/kerst_sinterklaas_2024/bear_brick_5"
   }
 }

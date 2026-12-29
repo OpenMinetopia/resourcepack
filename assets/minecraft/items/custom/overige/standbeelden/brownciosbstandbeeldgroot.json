@@ -1,6 +1,6 @@
 {
-  "model" : {
-    "type" : "minecraft:model",
-    "model" : "minecraft:item/custom/overige/standbeelden/brownciosbstandbeeldgroot"
+  "model": {
+    "type": "minecraft:model",
+    "model": "minecraft:item/custom/overige/standbeelden/brownciosbstandbeeldgroot"
   }
 }

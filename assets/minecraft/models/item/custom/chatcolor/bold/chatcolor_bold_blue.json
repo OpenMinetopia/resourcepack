@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "minecraft:item/custom/chatcolor/bold/chatcolor_bold_blue"
+  }
+}

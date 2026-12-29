@@ -1,6 +1,6 @@
 {
-  "model" : {
-    "type" : "minecraft:model",
-    "model" : "minecraft:item/custom/overige/kerst2022/funko_rudolf"
+  "model": {
+    "type": "minecraft:model",
+    "model": "minecraft:item/custom/overige/kerst2022/funko_rudolf_v2"
   }
 }

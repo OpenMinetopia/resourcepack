@@ -1,10 +1,14 @@
 {
-  "layers" : {
-    "humanoid" : [ {
-      "texture" : "minecraft:ironman2"
-    } ],
-    "humanoid_leggings" : [ {
-      "texture" : "minecraft:ironman2"
-    } ]
+  "layers": {
+    "humanoid": [
+      {
+        "texture": "minecraft:ironman2"
+      }
+    ],
+    "humanoid_leggings": [
+      {
+        "texture": "minecraft:ironman2"
+      }
+    ]
   }
 }

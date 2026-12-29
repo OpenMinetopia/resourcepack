@@ -1,10 +1,9 @@
 {
-  "layers" : {
-    "humanoid" : [ {
-      "texture" : "minecraft:blue_beetle"
-    } ],
-    "humanoid_leggings" : [ {
-      "texture" : "minecraft:blue_beetle"
-    } ]
+  "layers": {
+    "wings": [
+      {
+        "texture": "minecraft:blue_beetle"
+      }
+    ]
   }
 }

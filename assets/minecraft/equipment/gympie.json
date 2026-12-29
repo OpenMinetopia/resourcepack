@@ -2,15 +2,13 @@
   "layers": {
     "humanoid": [
       {
-        "texture": "minecraft:gympie"
+        "texture": "minecraft:gympie",
+        "dyeable": {
+          "color_when_undyed": -1
+        }
       },
       {
         "texture": "minecraft:gympie_overlay"
-      }
-    ],
-    "humanoid_leggings": [
-      {
-        "texture": "minecraft:gympie"
       }
     ]
   }

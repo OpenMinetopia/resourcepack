@@ -1,6 +1,6 @@
 {
-  "model" : {
-    "type" : "minecraft:model",
-    "model" : "minecraft:item/armor/new_swat_special/boots"
+  "model": {
+    "type": "minecraft:model",
+    "model": "minecraft:item/armor/new_swat_special/boots"
   }
 }

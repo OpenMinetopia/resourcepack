@@ -1,10 +1,14 @@
 {
-  "layers" : {
-    "humanoid" : [ {
-      "texture" : "minecraft:liverpool"
-    } ],
-    "humanoid_leggings" : [ {
-      "texture" : "minecraft:liverpool"
-    } ]
+  "layers": {
+    "humanoid": [
+      {
+        "texture": "minecraft:liverpool"
+      }
+    ],
+    "humanoid_leggings": [
+      {
+        "texture": "minecraft:liverpool"
+      }
+    ]
   }
 }

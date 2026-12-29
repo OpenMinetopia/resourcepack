@@ -1,0 +1,14 @@
+{
+  "layers": {
+    "humanoid": [
+      {
+        "texture": "minecraft:ghillie_oakupgraded"
+      }
+    ],
+    "humanoid_leggings": [
+      {
+        "texture": "minecraft:ghillie_oakupgraded"
+      }
+    ]
+  }
+}

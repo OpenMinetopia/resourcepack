@@ -1,6 +1,6 @@
 {
-  "model" : {
-    "type" : "minecraft:model",
-    "model" : "minecraft:item/custom/overige/candle/black_candle"
+  "model": {
+    "type": "minecraft:model",
+    "model": "minecraft:item/custom/overige/candle/black_candle"
   }
 }

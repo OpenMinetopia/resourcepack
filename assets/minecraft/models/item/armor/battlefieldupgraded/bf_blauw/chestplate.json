@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "minecraft:item/armor/full/battlefieldupgraded/bf_blauw/bf_blauwupgraded_chestplate_icon"
+  }
+}

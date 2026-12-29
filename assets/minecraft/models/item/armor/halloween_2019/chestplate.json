@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "minecraft:item/armor/chestplate/halloween_2019/shirt_halloween_2019_icon"
+  }
+}

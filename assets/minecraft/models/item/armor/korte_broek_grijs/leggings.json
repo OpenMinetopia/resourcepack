@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "minecraft:item/armor/leggings/korte_broek_grijs/kortebroek_grijs_icon"
+  }
+}

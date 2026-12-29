@@ -1,10 +1,14 @@
 {
-  "layers" : {
-    "humanoid" : [ {
-      "texture" : "minecraft:giraf"
-    } ],
-    "humanoid_leggings" : [ {
-      "texture" : "minecraft:giraf"
-    } ]
+  "layers": {
+    "humanoid": [
+      {
+        "texture": "minecraft:giraf"
+      }
+    ],
+    "humanoid_leggings": [
+      {
+        "texture": "minecraft:giraf"
+      }
+    ]
   }
 }

@@ -2,15 +2,13 @@
   "layers": {
     "humanoid": [
       {
-        "texture": "minecraft:kerstmanbaard"
+        "texture": "minecraft:kerstmanbaard",
+        "dyeable": {
+          "color_when_undyed": -1
+        }
       },
       {
         "texture": "minecraft:kerstmanbaard_overlay"
-      }
-    ],
-    "humanoid_leggings": [
-      {
-        "texture": "minecraft:kerstmanbaard"
       }
     ]
   }

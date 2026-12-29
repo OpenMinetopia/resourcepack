@@ -1,0 +1,14 @@
+{
+  "layers": {
+    "humanoid": [
+      {
+        "texture": "minecraft:grinch2"
+      }
+    ],
+    "humanoid_leggings": [
+      {
+        "texture": "minecraft:grinch2"
+      }
+    ]
+  }
+}

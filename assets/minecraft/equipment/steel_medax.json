@@ -2,7 +2,10 @@
   "layers": {
     "humanoid": [
       {
-        "texture": "minecraft:steel_medax"
+        "texture": "minecraft:steel_medax",
+        "dyeable": {
+          "color_when_undyed": -1
+        }
       },
       {
         "texture": "minecraft:steel_medax_overlay"
@@ -10,7 +13,10 @@
     ],
     "humanoid_leggings": [
       {
-        "texture": "minecraft:steel_medax"
+        "texture": "minecraft:steel_medax",
+        "dyeable": {
+          "color_when_undyed": -1
+        }
       },
       {
         "texture": "minecraft:steel_medax_overlay"

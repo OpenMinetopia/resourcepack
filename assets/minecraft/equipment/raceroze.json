@@ -1,10 +1,14 @@
 {
-  "layers" : {
-    "humanoid" : [ {
-      "texture" : "minecraft:raceroze"
-    } ],
-    "humanoid_leggings" : [ {
-      "texture" : "minecraft:raceroze"
-    } ]
+  "layers": {
+    "humanoid": [
+      {
+        "texture": "minecraft:raceroze"
+      }
+    ],
+    "humanoid_leggings": [
+      {
+        "texture": "minecraft:raceroze"
+      }
+    ]
   }
 }

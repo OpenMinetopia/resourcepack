@@ -2,7 +2,10 @@
   "layers": {
     "humanoid": [
       {
-        "texture": "minecraft:ironman"
+        "texture": "minecraft:ironman",
+        "dyeable": {
+          "color_when_undyed": -1
+        }
       },
       {
         "texture": "minecraft:ironman_overlay"
@@ -10,7 +13,10 @@
     ],
     "humanoid_leggings": [
       {
-        "texture": "minecraft:ironman"
+        "texture": "minecraft:ironman",
+        "dyeable": {
+          "color_when_undyed": -1
+        }
       },
       {
         "texture": "minecraft:ironman_overlay"

@@ -1,10 +1,14 @@
 {
-  "layers" : {
-    "humanoid" : [ {
-      "texture" : "minecraft:agentsmith"
-    } ],
-    "humanoid_leggings" : [ {
-      "texture" : "minecraft:agentsmith"
-    } ]
+  "layers": {
+    "humanoid": [
+      {
+        "texture": "minecraft:agentsmith"
+      }
+    ],
+    "humanoid_leggings": [
+      {
+        "texture": "minecraft:agentsmith"
+      }
+    ]
   }
 }

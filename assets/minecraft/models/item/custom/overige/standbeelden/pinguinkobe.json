@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:item/custom/overige/standbeelden/statuemelizrklein_v2",
+  "textures": {
+    "0": "minecraft:custom/standbeelden/pinguinkobe",
+    "1": "minecraft:item/block_alias/furnace_top",
+    "particle": "minecraft:item/block_alias/furnace_top"
+  }
+}

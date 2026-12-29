@@ -1,10 +1,14 @@
 {
-  "layers" : {
-    "humanoid" : [ {
-      "texture" : "minecraft:the_wiz76_suit"
-    } ],
-    "humanoid_leggings" : [ {
-      "texture" : "minecraft:the_wiz76_suit"
-    } ]
+  "layers": {
+    "humanoid": [
+      {
+        "texture": "minecraft:the_wiz76_suit"
+      }
+    ],
+    "humanoid_leggings": [
+      {
+        "texture": "minecraft:the_wiz76_suit"
+      }
+    ]
   }
 }

@@ -1,10 +1,9 @@
 {
-  "layers" : {
-    "humanoid" : [ {
-      "texture" : "minecraft:sportschoennen_roze"
-    } ],
-    "humanoid_leggings" : [ {
-      "texture" : "minecraft:sportschoennen_roze"
-    } ]
+  "layers": {
+    "humanoid": [
+      {
+        "texture": "minecraft:sportschoennen_roze"
+      }
+    ]
   }
 }

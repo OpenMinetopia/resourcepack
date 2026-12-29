@@ -1,0 +1,14 @@
+{
+  "layers": {
+    "humanoid": [
+      {
+        "texture": "minecraft:yoshiupgraded10"
+      }
+    ],
+    "humanoid_leggings": [
+      {
+        "texture": "minecraft:yoshiupgraded10"
+      }
+    ]
+  }
+}

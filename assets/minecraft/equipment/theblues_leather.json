@@ -2,7 +2,10 @@
   "layers": {
     "humanoid": [
       {
-        "texture": "minecraft:theblues_leather"
+        "texture": "minecraft:theblues_leather",
+        "dyeable": {
+          "color_when_undyed": -1
+        }
       },
       {
         "texture": "minecraft:theblues_leather_overlay"
@@ -10,7 +13,10 @@
     ],
     "humanoid_leggings": [
       {
-        "texture": "minecraft:theblues_leather"
+        "texture": "minecraft:theblues_leather",
+        "dyeable": {
+          "color_when_undyed": -1
+        }
       },
       {
         "texture": "minecraft:theblues_leather_overlay"

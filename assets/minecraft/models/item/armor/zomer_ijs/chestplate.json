@@ -1,6 +1,7 @@
 {
-  "parent" : "minecraft:item/generated",
-  "textures" : {
-    "layer0" : "minecraft:item/armor/zomer_ijs/chestplate"
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "minecraft:item/armor/zomer_ijs/chestplate",
+    "layer1": "minecraft:item/armor/chestplate/zomer_ijs/zomer_ijs_chestplate_icon_overlay"
   }
 }

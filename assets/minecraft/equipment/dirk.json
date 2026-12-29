@@ -1,10 +1,14 @@
 {
-  "layers" : {
-    "humanoid" : [ {
-      "texture" : "minecraft:dirk"
-    } ],
-    "humanoid_leggings" : [ {
-      "texture" : "minecraft:dirk"
-    } ]
+  "layers": {
+    "humanoid": [
+      {
+        "texture": "minecraft:dirk"
+      }
+    ],
+    "humanoid_leggings": [
+      {
+        "texture": "minecraft:dirk"
+      }
+    ]
   }
 }

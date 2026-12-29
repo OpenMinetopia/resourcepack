@@ -2,7 +2,10 @@
   "layers": {
     "humanoid": [
       {
-        "texture": "minecraft:offwhite_geheel"
+        "texture": "minecraft:offwhite_geheel",
+        "dyeable": {
+          "color_when_undyed": -1
+        }
       },
       {
         "texture": "minecraft:offwhite_geheel_overlay"
@@ -10,7 +13,10 @@
     ],
     "humanoid_leggings": [
       {
-        "texture": "minecraft:offwhite_geheel"
+        "texture": "minecraft:offwhite_geheel",
+        "dyeable": {
+          "color_when_undyed": -1
+        }
       },
       {
         "texture": "minecraft:offwhite_geheel_overlay"

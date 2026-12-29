@@ -1,6 +1,6 @@
 {
-  "model" : {
-    "type" : "minecraft:model",
-    "model" : "minecraft:item/custom/plushies/p1zz4b0x_plushie"
+  "model": {
+    "type": "minecraft:model",
+    "model": "minecraft:item/custom/plushies/p1zz4b0x_plushie"
   }
 }

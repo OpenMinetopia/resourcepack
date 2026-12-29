@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:item/custom/overige/vlag_op_stok/vlag_amerika_v2",
+  "textures": {
+    "0": "minecraft:item/custom/overige/vlag_op_stok/vlag_flevoland",
+    "particle": "minecraft:item/custom/overige/vlag_op_stok/vlag_flevoland"
+  }
+}

@@ -1,6 +1,6 @@
 {
-  "model" : {
-    "type" : "minecraft:model",
-    "model" : "minecraft:item/custom/overige/graffiti/graffiti_regenboog_vlag"
+  "model": {
+    "type": "minecraft:model",
+    "model": "minecraft:item/custom/overige/graffiti/graffiti_regenboog_vlag"
   }
 }

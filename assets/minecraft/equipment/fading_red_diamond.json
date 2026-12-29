@@ -1,10 +1,14 @@
 {
-  "layers" : {
-    "humanoid" : [ {
-      "texture" : "minecraft:fading_red_diamond"
-    } ],
-    "humanoid_leggings" : [ {
-      "texture" : "minecraft:fading_red_diamond"
-    } ]
+  "layers": {
+    "humanoid": [
+      {
+        "texture": "minecraft:fading_red_diamond"
+      }
+    ],
+    "humanoid_leggings": [
+      {
+        "texture": "minecraft:fading_red_diamond"
+      }
+    ]
   }
 }

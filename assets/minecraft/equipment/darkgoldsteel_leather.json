@@ -2,7 +2,10 @@
   "layers": {
     "humanoid": [
       {
-        "texture": "minecraft:darkgoldsteel_leather"
+        "texture": "minecraft:darkgoldsteel_leather",
+        "dyeable": {
+          "color_when_undyed": -1
+        }
       },
       {
         "texture": "minecraft:darkgoldsteel_leather_overlay"
@@ -10,7 +13,10 @@
     ],
     "humanoid_leggings": [
       {
-        "texture": "minecraft:darkgoldsteel_leather"
+        "texture": "minecraft:darkgoldsteel_leather",
+        "dyeable": {
+          "color_when_undyed": -1
+        }
       },
       {
         "texture": "minecraft:darkgoldsteel_leather_overlay"

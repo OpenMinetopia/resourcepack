@@ -1,10 +1,9 @@
 {
-  "layers" : {
-    "humanoid" : [ {
-      "texture" : "minecraft:speedboots"
-    } ],
-    "humanoid_leggings" : [ {
-      "texture" : "minecraft:speedboots"
-    } ]
+  "layers": {
+    "humanoid": [
+      {
+        "texture": "minecraft:speedboots"
+      }
+    ]
   }
 }

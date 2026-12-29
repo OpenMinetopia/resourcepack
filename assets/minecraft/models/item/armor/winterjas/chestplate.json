@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "minecraft:item/armor/chestplate/winterjas/winter_jas_icon",
+    "layer1": "minecraft:item/armor/chestplate/winterjas/winter_jas_icon_overlay"
+  }
+}

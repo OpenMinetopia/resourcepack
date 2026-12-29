@@ -1,10 +1,14 @@
 {
-  "layers" : {
-    "humanoid" : [ {
-      "texture" : "minecraft:loki"
-    } ],
-    "humanoid_leggings" : [ {
-      "texture" : "minecraft:loki"
-    } ]
+  "layers": {
+    "humanoid": [
+      {
+        "texture": "minecraft:loki"
+      }
+    ],
+    "humanoid_leggings": [
+      {
+        "texture": "minecraft:loki"
+      }
+    ]
   }
 }

@@ -1,6 +1,6 @@
 {
-  "model" : {
-    "type" : "minecraft:model",
-    "model" : "minecraft:item/custom/gui/gray_boost"
+  "model": {
+    "type": "minecraft:model",
+    "model": "minecraft:item/custom/gui/gray_boost"
   }
 }

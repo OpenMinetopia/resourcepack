@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "minecraft:item/armor/elytra/jungle_wings/jungle_wings_icon"
+  }
+}

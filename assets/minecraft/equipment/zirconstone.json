@@ -1,0 +1,14 @@
+{
+  "layers": {
+    "humanoid": [
+      {
+        "texture": "minecraft:zirconstone"
+      }
+    ],
+    "humanoid_leggings": [
+      {
+        "texture": "minecraft:zirconstone"
+      }
+    ]
+  }
+}

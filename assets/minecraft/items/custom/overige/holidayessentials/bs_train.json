@@ -1,6 +1,6 @@
 {
-  "model" : {
-    "type" : "minecraft:model",
-    "model" : "minecraft:item/custom/overige/holidayessentials/bs_train"
+  "model": {
+    "type": "minecraft:model",
+    "model": "minecraft:item/custom/overige/holidayessentials/bs_train"
   }
 }

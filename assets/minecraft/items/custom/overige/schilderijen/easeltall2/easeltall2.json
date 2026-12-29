@@ -1,6 +1,6 @@
 {
-  "model" : {
-    "type" : "minecraft:model",
-    "model" : "minecraft:item/custom/overige/schilderijen/easeltall2/easeltall2"
+  "model": {
+    "type": "minecraft:model",
+    "model": "minecraft:item/custom/overige/schilderijen/easeltall2/easeltall2"
   }
 }

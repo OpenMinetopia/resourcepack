@@ -1,6 +1,7 @@
 {
-  "parent" : "minecraft:item/custom/wapens/wapens/scar/scar_normal",
-  "textures" : {
-    "0" : "minecraft:item/custom/wapens/wapens/scar/scar_normal_inverted"
+  "parent": "minecraft:item/custom/wapens/wapens/scar/scar_normal",
+  "textures": {
+    "0": "minecraft:item/custom/wapens/wapens/scar/scar_normal_inverted",
+    "particle": "item/custom/wapens/wapens/scar/scar_normal_inverted"
   }
 }

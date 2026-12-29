@@ -1,6 +1,6 @@
 {
-  "model" : {
-    "type" : "minecraft:model",
-    "model" : "minecraft:item/armor/henchmanlimeblack/leggings"
+  "model": {
+    "type": "minecraft:model",
+    "model": "minecraft:item/armor/henchmanlimeblack/leggings"
   }
 }

@@ -1,10 +1,14 @@
 {
-  "layers" : {
-    "humanoid" : [ {
-      "texture" : "minecraft:masterpo"
-    } ],
-    "humanoid_leggings" : [ {
-      "texture" : "minecraft:masterpo"
-    } ]
+  "layers": {
+    "humanoid": [
+      {
+        "texture": "minecraft:masterpo"
+      }
+    ],
+    "humanoid_leggings": [
+      {
+        "texture": "minecraft:masterpo"
+      }
+    ]
   }
 }

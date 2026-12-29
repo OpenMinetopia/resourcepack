@@ -1,6 +1,7 @@
 {
-  "parent" : "minecraft:item/generated",
-  "textures" : {
-    "layer0" : "minecraft:item/armor/tuinbroek/chestplate"
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "minecraft:item/armor/tuinbroek/chestplate",
+    "layer1": "minecraft:item/armor/leggings/tuinbroek/tuinbroek_chestplate_icon_overlay"
   }
 }

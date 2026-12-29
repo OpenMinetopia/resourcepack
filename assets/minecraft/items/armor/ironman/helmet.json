@@ -1,6 +1,12 @@
 {
-  "model" : {
-    "type" : "minecraft:model",
-    "model" : "minecraft:item/armor/ironman/helmet"
+  "model": {
+    "type": "minecraft:model",
+    "model": "minecraft:item/armor/ironman/helmet",
+    "tints": [
+      {
+        "type": "minecraft:dye",
+        "default": -1
+      }
+    ]
   }
 }

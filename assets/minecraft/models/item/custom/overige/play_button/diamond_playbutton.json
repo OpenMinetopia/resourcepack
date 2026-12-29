@@ -1,7 +1,6 @@
 {
-  "credit" : "Team DDG",
-  "parent" : "minecraft:item/custom/overige/play_button/zilver_playbutton",
-  "textures" : {
-    "1" : "minecraft:item/custom/overige/play_button/custom/funko/diamond_playbutton"
+  "parent": "minecraft:item/custom/overige/play_button/zilver_playbutton_v2",
+  "textures": {
+    "1": "minecraft:custom/funko/diamond_playbutton"
   }
 }

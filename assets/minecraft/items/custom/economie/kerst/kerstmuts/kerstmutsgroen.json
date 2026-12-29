@@ -1,6 +1,6 @@
 {
-  "model" : {
-    "type" : "minecraft:model",
-    "model" : "minecraft:item/custom/economie/kerst/kerstmuts/kerstmutsgroen"
+  "model": {
+    "type": "minecraft:model",
+    "model": "minecraft:item/custom/economie/kerst/kerstmuts/kerstmutsgroen"
   }
 }

@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "minecraft:item/armor/full/warhammer_ultimate_edition/wu_black/wu_black_chestplate_icon"
+  }
+}

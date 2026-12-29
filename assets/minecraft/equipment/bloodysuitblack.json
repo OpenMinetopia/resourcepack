@@ -1,10 +1,14 @@
 {
-  "layers" : {
-    "humanoid" : [ {
-      "texture" : "minecraft:bloodysuitblack"
-    } ],
-    "humanoid_leggings" : [ {
-      "texture" : "minecraft:bloodysuitblack"
-    } ]
+  "layers": {
+    "humanoid": [
+      {
+        "texture": "minecraft:bloodysuitblack"
+      }
+    ],
+    "humanoid_leggings": [
+      {
+        "texture": "minecraft:bloodysuitblack"
+      }
+    ]
   }
 }

@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:item/custom/wapens/teser/teser_v2",
+  "textures": {
+    "5": "minecraft:item/custom/wapens/teser/taser2",
+    "particle": "item/custom/wapens/teser/taser2"
+  }
+}

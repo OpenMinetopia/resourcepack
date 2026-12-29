@@ -1,6 +1,6 @@
 {
-  "model" : {
-    "type" : "minecraft:model",
-    "model" : "minecraft:item/armor/13jrddg_set/helmet"
+  "model": {
+    "type": "minecraft:model",
+    "model": "minecraft:item/armor/13jrddg_set/helmet"
   }
 }

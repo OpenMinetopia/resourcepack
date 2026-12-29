@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "minecraft:item/armor/full/nebula/blue/nebula_blue_diamond_helmet_icon"
+  }
+}

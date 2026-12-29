@@ -1,6 +1,6 @@
 {
-  "model" : {
-    "type" : "minecraft:model",
-    "model" : "minecraft:item/custom/accessoires/relic_speaker/relic_speaker"
+  "model": {
+    "type": "minecraft:model",
+    "model": "minecraft:item/custom/accessoires/relic_speaker/relic_speaker"
   }
 }

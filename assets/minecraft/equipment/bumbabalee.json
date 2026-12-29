@@ -1,0 +1,14 @@
+{
+  "layers": {
+    "humanoid": [
+      {
+        "texture": "minecraft:bumbabalee"
+      }
+    ],
+    "humanoid_leggings": [
+      {
+        "texture": "minecraft:bumbabalee"
+      }
+    ]
+  }
+}

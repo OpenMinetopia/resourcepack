@@ -1,7 +1,7 @@
 {
-  "parent" : "minecraft:item/custom/wapens/wapens/mtw/ak47_fullmodel_camo",
-  "textures" : {
-    "0" : "minecraft:item/custom/wapens/wapens/mtw/custom/overige/ak47_fullmodel_camo2",
-    "particle" : "minecraft:item/custom/wapens/wapens/mtw/custom/overige/ak47_fullmodel_camo2"
+  "parent": "minecraft:item/custom/wapens/wapens/mtw/ak47_fullmodel_camo_v2",
+  "textures": {
+    "0": "minecraft:custom/overige/ak47_fullmodel_camo2",
+    "particle": "minecraft:custom/overige/ak47_fullmodel_camo2"
   }
 }

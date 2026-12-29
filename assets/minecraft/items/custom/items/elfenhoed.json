@@ -1,6 +1,6 @@
 {
-  "model" : {
-    "type" : "minecraft:model",
-    "model" : "minecraft:item/custom/items/elfenhoed"
+  "model": {
+    "type": "minecraft:model",
+    "model": "minecraft:item/custom/items/elfenhoed"
   }
 }

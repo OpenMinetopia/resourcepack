@@ -1,10 +1,14 @@
 {
-  "layers" : {
-    "humanoid" : [ {
-      "texture" : "minecraft:valentijnroze"
-    } ],
-    "humanoid_leggings" : [ {
-      "texture" : "minecraft:valentijnroze"
-    } ]
+  "layers": {
+    "humanoid": [
+      {
+        "texture": "minecraft:valentijnroze"
+      }
+    ],
+    "humanoid_leggings": [
+      {
+        "texture": "minecraft:valentijnroze"
+      }
+    ]
   }
 }

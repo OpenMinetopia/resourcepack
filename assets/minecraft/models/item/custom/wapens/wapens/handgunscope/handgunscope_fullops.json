@@ -1,6 +1,7 @@
 {
-  "parent" : "minecraft:item/custom/wapens/wapens/handgunscope/handgunscope",
-  "textures" : {
-    "1" : "minecraft:item/custom/wapens/wapens/handgunscope/handgunscope_fullops"
+  "parent": "minecraft:item/custom/wapens/wapens/handgunscope/handgunscope",
+  "textures": {
+    "1": "minecraft:item/custom/wapens/wapens/handgunscope/handgunscope_fullops",
+    "particle": "item/custom/wapens/wapens/handgunscope/handgunscope_fullops"
   }
 }

@@ -1,10 +1,14 @@
 {
-  "layers" : {
-    "humanoid" : [ {
-      "texture" : "minecraft:fcgroningen"
-    } ],
-    "humanoid_leggings" : [ {
-      "texture" : "minecraft:fcgroningen"
-    } ]
+  "layers": {
+    "humanoid": [
+      {
+        "texture": "minecraft:fcgroningen"
+      }
+    ],
+    "humanoid_leggings": [
+      {
+        "texture": "minecraft:fcgroningen"
+      }
+    ]
   }
 }

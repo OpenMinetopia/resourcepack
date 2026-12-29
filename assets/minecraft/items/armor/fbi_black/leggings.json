@@ -1,6 +1,6 @@
 {
-  "model" : {
-    "type" : "minecraft:model",
-    "model" : "minecraft:item/armor/fbi_black/leggings"
+  "model": {
+    "type": "minecraft:model",
+    "model": "minecraft:item/armor/fbi_black/leggings"
   }
 }

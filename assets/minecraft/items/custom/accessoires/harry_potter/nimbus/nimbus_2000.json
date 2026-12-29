@@ -1,6 +1,6 @@
 {
-  "model" : {
-    "type" : "minecraft:model",
-    "model" : "minecraft:item/custom/accessoires/harry_potter/nimbus/nimbus_2000"
+  "model": {
+    "type": "minecraft:model",
+    "model": "minecraft:item/custom/accessoires/harry_potter/nimbus/nimbus_2000"
   }
 }

@@ -1,6 +1,6 @@
 {
-  "model" : {
-    "type" : "minecraft:model",
-    "model" : "minecraft:item/armor/broken_white/boots"
+  "model": {
+    "type": "minecraft:model",
+    "model": "minecraft:item/armor/broken_white/boots"
   }
 }

@@ -1,0 +1,9 @@
+{
+  "layers": {
+    "humanoid": [
+      {
+        "texture": "minecraft:disco_gat_overlay"
+      }
+    ]
+  }
+}

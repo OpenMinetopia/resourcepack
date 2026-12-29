@@ -1,9 +1,8 @@
 {
-  "credit" : "robinnoob220 ;p",
-  "parent" : "minecraft:item/custom/trophies/legend/legend_beker",
-  "textures" : {
-    "0" : "minecraft:item/custom/trophies/legend/custom/skins/the_wiz76_skin",
-    "2" : "minecraft:item/custom/trophies/legend/legend_beker",
-    "particle" : "minecraft:item/custom/trophies/legend/custom/skins/the_wiz76_skin"
+  "parent": "minecraft:item/custom/trophies/legend/legend_beker_v2",
+  "textures": {
+    "0": "minecraft:custom/skins/the_wiz76_skin",
+    "2": "minecraft:item/custom/trophies/legend/legend_beker",
+    "particle": "minecraft:custom/skins/the_wiz76_skin"
   }
 }

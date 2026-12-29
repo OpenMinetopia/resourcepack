@@ -1,6 +1,6 @@
 {
-  "model" : {
-    "type" : "minecraft:model",
-    "model" : "minecraft:item/custom/items/nether_backpack"
+  "model": {
+    "type": "minecraft:model",
+    "model": "minecraft:item/custom/items/nether_backpack"
   }
 }

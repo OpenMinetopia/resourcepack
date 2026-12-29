@@ -1,7 +1,7 @@
 {
-  "parent" : "minecraft:item/custom/overige/bivak/custom/items/bivak",
-  "credit" : "Made with Blockbench",
-  "textures" : {
-    "texture" : "minecraft:item/custom/overige/bivak/bivakcamo"
+  "parent": "minecraft:item/custom/extra/models/custom/items/bivak",
+  "textures": {
+    "texture": "minecraft:item/custom/overige/bivak/bivakcamo",
+    "particle": "item/custom/overige/bivak/bivakcamo"
   }
 }

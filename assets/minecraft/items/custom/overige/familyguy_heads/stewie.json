@@ -1,6 +1,6 @@
 {
-  "model" : {
-    "type" : "minecraft:model",
-    "model" : "minecraft:item/custom/overige/familyguy_heads/stewie"
+  "model": {
+    "type": "minecraft:model",
+    "model": "minecraft:item/custom/overige/familyguy_heads/stewie"
   }
 }

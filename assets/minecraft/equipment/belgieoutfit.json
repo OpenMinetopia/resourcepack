@@ -1,10 +1,26 @@
 {
-  "layers" : {
-    "humanoid" : [ {
-      "texture" : "minecraft:belgieoutfit"
-    } ],
-    "humanoid_leggings" : [ {
-      "texture" : "minecraft:belgieoutfit"
-    } ]
+  "layers": {
+    "humanoid": [
+      {
+        "texture": "minecraft:belgieoutfit",
+        "dyeable": {
+          "color_when_undyed": -1
+        }
+      },
+      {
+        "texture": "minecraft:belgieoutfit"
+      }
+    ],
+    "humanoid_leggings": [
+      {
+        "texture": "minecraft:belgieoutfit",
+        "dyeable": {
+          "color_when_undyed": -1
+        }
+      },
+      {
+        "texture": "minecraft:belgieoutfit"
+      }
+    ]
   }
 }

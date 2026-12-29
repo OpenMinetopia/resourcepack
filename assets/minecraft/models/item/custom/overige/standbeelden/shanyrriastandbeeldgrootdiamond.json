@@ -1,10 +1,13 @@
 {
-  "parent" : "minecraft:item/custom/overige/standbeelden/standbeeldmelizrdiamondgroot",
-  "credit" : "Made with Blockbench",
-  "texture_size" : [ 64, 64 ],
-  "textures" : {
-    "0" : "minecraft:item/custom/overige/standbeelden/custom/standbeelden/shanyrriastandbeeldgrootdiamond",
-    "1" : "minecraft:block/diamond_block",
-    "particle" : "minecraft:block/diamond_block"
+  "parent": "minecraft:item/custom/overige/standbeelden/standbeeldmelizrdiamondgroot",
+  "credit": "Made with Blockbench",
+  "texture_size": [
+    64,
+    64
+  ],
+  "textures": {
+    "0": "minecraft:custom/standbeelden/shanyrriastandbeeldgrootdiamond",
+    "1": "minecraft:item/block_alias/diamond_block",
+    "particle": "minecraft:item/block_alias/diamond_block"
   }
 }

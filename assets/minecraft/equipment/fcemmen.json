@@ -1,10 +1,14 @@
 {
-  "layers" : {
-    "humanoid" : [ {
-      "texture" : "minecraft:fcemmen"
-    } ],
-    "humanoid_leggings" : [ {
-      "texture" : "minecraft:fcemmen"
-    } ]
+  "layers": {
+    "humanoid": [
+      {
+        "texture": "minecraft:fcemmen"
+      }
+    ],
+    "humanoid_leggings": [
+      {
+        "texture": "minecraft:fcemmen"
+      }
+    ]
   }
 }

@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:item/custom/pasen_2025/paaseieren/paasei",
+  "textures": {
+    "0": "minecraft:item/custom/pasen_2025/paaseieren/paasei_roze",
+    "particle": "item/custom/pasen_2025/paaseieren/paasei_roze"
+  }
+}

@@ -1,6 +1,6 @@
 {
-  "model" : {
-    "type" : "minecraft:model",
-    "model" : "minecraft:item/custom/overige/schilderijen/paintingwide/easelwide"
+  "model": {
+    "type": "minecraft:model",
+    "model": "minecraft:item/custom/overige/schilderijen/paintingwide/easelwide"
   }
 }

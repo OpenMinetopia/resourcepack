@@ -1,6 +1,7 @@
 {
-  "parent" : "minecraft:item/generated",
-  "textures" : {
-    "layer0" : "minecraft:item/armor/zomer_streepjes2/chestplate"
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "minecraft:item/armor/zomer_streepjes2/chestplate",
+    "layer1": "minecraft:item/armor/chestplate/zomer_streepjes2/zomer_streepjes2_chestplate_icon_overlay"
   }
 }

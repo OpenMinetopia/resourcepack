@@ -1,6 +1,6 @@
 {
-  "model" : {
-    "type" : "minecraft:model",
-    "model" : "minecraft:item/custom/overige/heads/redmaniac_head/redmaniac_head"
+  "model": {
+    "type": "minecraft:model",
+    "model": "minecraft:item/custom/overige/heads/redmaniac_head/redmaniac_head"
   }
 }

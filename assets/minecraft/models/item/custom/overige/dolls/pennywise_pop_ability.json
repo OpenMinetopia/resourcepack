@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:item/custom/overige/dolls/chucky_pop_ability",
+  "textures": {
+    "1": "minecraft:item/custom/overige/dolls/pennywise_pop_ability",
+    "particle": "minecraft:item/custom/overige/dolls/pennywise_pop_ability"
+  }
+}

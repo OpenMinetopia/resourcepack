@@ -1,6 +1,7 @@
 {
-  "parent" : "minecraft:item/custom/overige/tortuga/ramboknife",
-  "textures" : {
-    "2" : "minecraft:item/custom/overige/tortuga/ramboknifesnow"
+  "parent": "minecraft:item/custom/overige/tortuga/ramboknife",
+  "textures": {
+    "2": "minecraft:item/custom/overige/tortuga/ramboknifesnow",
+    "particle": "item/custom/overige/tortuga/ramboknifesnow"
   }
 }

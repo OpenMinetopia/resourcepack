@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "minecraft:item/armor/full/emotie_setjes/geel_paars/geel_paars_emotie_boots_icon"
+  }
+}

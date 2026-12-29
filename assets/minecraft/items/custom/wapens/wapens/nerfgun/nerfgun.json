@@ -1,6 +1,6 @@
 {
-  "model" : {
-    "type" : "minecraft:model",
-    "model" : "minecraft:item/custom/wapens/wapens/nerfgun/nerfgun"
+  "model": {
+    "type": "minecraft:model",
+    "model": "minecraft:item/custom/wapens/wapens/nerfgun/nerfgun"
   }
 }

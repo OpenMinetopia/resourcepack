@@ -1,10 +1,14 @@
 {
-  "layers" : {
-    "humanoid" : [ {
-      "texture" : "minecraft:obsidian"
-    } ],
-    "humanoid_leggings" : [ {
-      "texture" : "minecraft:obsidian"
-    } ]
+  "layers": {
+    "humanoid": [
+      {
+        "texture": "minecraft:obsidian"
+      }
+    ],
+    "humanoid_leggings": [
+      {
+        "texture": "minecraft:obsidian"
+      }
+    ]
   }
 }

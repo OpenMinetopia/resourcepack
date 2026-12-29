@@ -1,6 +1,6 @@
 {
-  "model" : {
-    "type" : "minecraft:model",
-    "model" : "minecraft:item/custom/overige/koffers/dirt_rugzak"
+  "model": {
+    "type": "minecraft:model",
+    "model": "minecraft:item/custom/overige/koffers/dirt_rugzak"
   }
 }

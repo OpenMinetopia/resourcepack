@@ -1,0 +1,14 @@
+{
+  "layers": {
+    "humanoid": [
+      {
+        "texture": "minecraft:agnes_verschrikkelijke_ikke"
+      }
+    ],
+    "humanoid_leggings": [
+      {
+        "texture": "minecraft:agnes_verschrikkelijke_ikke"
+      }
+    ]
+  }
+}

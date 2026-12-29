@@ -1,0 +1,14 @@
+{
+  "layers": {
+    "humanoid": [
+      {
+        "texture": "minecraft:dora"
+      }
+    ],
+    "humanoid_leggings": [
+      {
+        "texture": "minecraft:dora"
+      }
+    ]
+  }
+}

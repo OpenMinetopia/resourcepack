@@ -2,7 +2,10 @@
   "layers": {
     "humanoid": [
       {
-        "texture": "minecraft:orange_diamond_leather"
+        "texture": "minecraft:orange_diamond_leather",
+        "dyeable": {
+          "color_when_undyed": -1
+        }
       },
       {
         "texture": "minecraft:orange_diamond_leather_overlay"
@@ -10,7 +13,10 @@
     ],
     "humanoid_leggings": [
       {
-        "texture": "minecraft:orange_diamond_leather"
+        "texture": "minecraft:orange_diamond_leather",
+        "dyeable": {
+          "color_when_undyed": -1
+        }
       },
       {
         "texture": "minecraft:orange_diamond_leather_overlay"

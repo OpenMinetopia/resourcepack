@@ -1,0 +1,265 @@
+{
+  "display": {
+    "thirdperson_righthand": {
+      "rotation": [
+        55,
+        0,
+        0
+      ],
+      "translation": [
+        0.25,
+        3.75,
+        6.25
+      ]
+    },
+    "thirdperson_lefthand": {
+      "rotation": [
+        55,
+        0,
+        0
+      ],
+      "translation": [
+        -0.25,
+        3.75,
+        6.25
+      ]
+    },
+    "firstperson_righthand": {
+      "rotation": [
+        0,
+        136,
+        0
+      ],
+      "translation": [
+        2.25,
+        8,
+        0
+      ]
+    },
+    "firstperson_lefthand": {
+      "rotation": [
+        0,
+        136,
+        0
+      ],
+      "translation": [
+        3.75,
+        8,
+        0
+      ]
+    },
+    "ground": {
+      "translation": [
+        0,
+        9,
+        0
+      ],
+      "scale": [
+        1.74,
+        1.74,
+        1.74
+      ]
+    },
+    "gui": {
+      "rotation": [
+        0,
+        -143,
+        -22
+      ],
+      "translation": [
+        -3,
+        8.5,
+        0
+      ],
+      "scale": [
+        1.79,
+        1.79,
+        1.79
+      ]
+    },
+    "head": {
+      "translation": [
+        0.5,
+        8,
+        0
+      ],
+      "scale": [
+        2.38,
+        2.38,
+        2.38
+      ]
+    },
+    "fixed": {
+      "translation": [
+        0,
+        11.5,
+        0
+      ],
+      "scale": [
+        2.22,
+        2.22,
+        2.22
+      ]
+    }
+  },
+  "elements": [
+    {
+      "from": [
+        6,
+        0,
+        6
+      ],
+      "to": [
+        9.5,
+        4,
+        10
+      ],
+      "rotation": {
+        "angle": 0,
+        "axis": "y",
+        "origin": [
+          6,
+          0,
+          6
+        ]
+      },
+      "faces": {
+        "north": {
+          "uv": [
+            4,
+            0,
+            7.5,
+            4
+          ],
+          "texture": "#0"
+        },
+        "east": {
+          "uv": [
+            0,
+            0,
+            4,
+            4
+          ],
+          "texture": "#0"
+        },
+        "south": {
+          "uv": [
+            4,
+            4,
+            7.5,
+            8
+          ],
+          "texture": "#0"
+        },
+        "west": {
+          "uv": [
+            0,
+            4,
+            4,
+            8
+          ],
+          "texture": "#0"
+        },
+        "up": {
+          "uv": [
+            3.5,
+            12,
+            0,
+            8
+          ],
+          "texture": "#0"
+        },
+        "down": {
+          "uv": [
+            11.5,
+            0,
+            8,
+            4
+          ],
+          "texture": "#0"
+        }
+      }
+    },
+    {
+      "from": [
+        6,
+        4,
+        6.75
+      ],
+      "to": [
+        8,
+        5.5,
+        8.75
+      ],
+      "rotation": {
+        "angle": 0,
+        "axis": "y",
+        "origin": [
+          6,
+          4,
+          5.5
+        ]
+      },
+      "faces": {
+        "north": {
+          "uv": [
+            6,
+            8,
+            8,
+            9.5
+          ],
+          "texture": "#0"
+        },
+        "east": {
+          "uv": [
+            8,
+            6,
+            10,
+            7.5
+          ],
+          "texture": "#0"
+        },
+        "south": {
+          "uv": [
+            8,
+            8,
+            10,
+            9.5
+          ],
+          "texture": "#0"
+        },
+        "west": {
+          "uv": [
+            4,
+            10,
+            6,
+            11.5
+          ],
+          "texture": "#0"
+        },
+        "up": {
+          "uv": [
+            6,
+            10,
+            4,
+            8
+          ],
+          "texture": "#0"
+        },
+        "down": {
+          "uv": [
+            10,
+            4,
+            8,
+            6
+          ],
+          "texture": "#0"
+        }
+      }
+    }
+  ],
+  "textures": {
+    "0": "minecraft:item/custom/overige/deco/nintendo/animalcrossing_geld",
+    "particle": "minecraft:item/custom/overige/deco/nintendo/animalcrossing_geld"
+  }
+}

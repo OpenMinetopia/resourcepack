@@ -1,6 +1,6 @@
 {
-  "model" : {
-    "type" : "minecraft:model",
-    "model" : "minecraft:item/custom/overige/kerst_furniture/santa_claus_bag"
+  "model": {
+    "type": "minecraft:model",
+    "model": "minecraft:item/custom/overige/kerst_furniture/santa_claus_bag"
   }
 }

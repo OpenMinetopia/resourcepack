@@ -1,0 +1,9 @@
+{
+  "parent": "minecraft:item/custom/overige/deco/trofeeneiuw/noob_trofee",
+  "textures": {
+    "1": "minecraft:item/custom/overige/deco/trofeeneiuw/clownskin",
+    "2": "minecraft:item/custom/overige/deco/trofeeneiuw/trofee_blok",
+    "3": "minecraft:item/custom/overige/deco/trofeeneiuw/trofee_plak",
+    "particle": "minecraft:item/custom/overige/deco/trofeeneiuw/clownskin"
+  }
+}

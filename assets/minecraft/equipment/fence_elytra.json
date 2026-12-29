@@ -1,10 +1,9 @@
 {
-  "layers" : {
-    "humanoid" : [ {
-      "texture" : "minecraft:fence_elytra"
-    } ],
-    "humanoid_leggings" : [ {
-      "texture" : "minecraft:fence_elytra"
-    } ]
+  "layers": {
+    "wings": [
+      {
+        "texture": "minecraft:fence_elytra"
+      }
+    ]
   }
 }

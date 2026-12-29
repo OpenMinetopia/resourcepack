@@ -1,6 +1,6 @@
 {
-  "model" : {
-    "type" : "minecraft:model",
-    "model" : "minecraft:item/custom/overige/summer_items/emmer_schepje_handitem"
+  "model": {
+    "type": "minecraft:model",
+    "model": "minecraft:item/custom/overige/summer_items/emmer_schepje_handitem"
   }
 }

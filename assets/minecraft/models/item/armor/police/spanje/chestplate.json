@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "minecraft:item/armor/full/police/spanje/politie_spanje_chestplate_icon"
+  }
+}

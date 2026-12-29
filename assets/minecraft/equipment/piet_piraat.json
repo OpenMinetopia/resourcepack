@@ -1,10 +1,14 @@
 {
-  "layers" : {
-    "humanoid" : [ {
-      "texture" : "minecraft:piet_piraat"
-    } ],
-    "humanoid_leggings" : [ {
-      "texture" : "minecraft:piet_piraat"
-    } ]
+  "layers": {
+    "humanoid": [
+      {
+        "texture": "minecraft:piet_piraat"
+      }
+    ],
+    "humanoid_leggings": [
+      {
+        "texture": "minecraft:piet_piraat"
+      }
+    ]
   }
 }

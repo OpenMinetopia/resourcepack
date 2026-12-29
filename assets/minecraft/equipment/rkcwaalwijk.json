@@ -1,10 +1,14 @@
 {
-  "layers" : {
-    "humanoid" : [ {
-      "texture" : "minecraft:rkcwaalwijk"
-    } ],
-    "humanoid_leggings" : [ {
-      "texture" : "minecraft:rkcwaalwijk"
-    } ]
+  "layers": {
+    "humanoid": [
+      {
+        "texture": "minecraft:rkcwaalwijk"
+      }
+    ],
+    "humanoid_leggings": [
+      {
+        "texture": "minecraft:rkcwaalwijk"
+      }
+    ]
   }
 }

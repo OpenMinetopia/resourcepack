@@ -1,10 +1,9 @@
 {
-  "layers" : {
-    "humanoid" : [ {
-      "texture" : "minecraft:yellowpurple_future"
-    } ],
-    "humanoid_leggings" : [ {
-      "texture" : "minecraft:yellowpurple_future"
-    } ]
+  "layers": {
+    "wings": [
+      {
+        "texture": "minecraft:yellowpurple_future"
+      }
+    ]
   }
 }

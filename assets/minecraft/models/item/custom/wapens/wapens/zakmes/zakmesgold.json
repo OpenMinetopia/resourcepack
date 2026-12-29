@@ -1,7 +1,7 @@
 {
-  "parent" : "minecraft:item/custom/wapens/wapens/zakmes/zakmes",
-  "textures" : {
-    "1" : "minecraft:item/custom/wapens/wapens/zakmes/zakmesgold",
-    "particle" : "minecraft:item/custom/wapens/wapens/zakmes/zakmesgold"
+  "parent": "minecraft:item/custom/wapens/wapens/zakmes/zakmes",
+  "textures": {
+    "1": "minecraft:item/custom/wapens/wapens/zakmes/zakmesgold",
+    "particle": "minecraft:item/custom/wapens/wapens/zakmes/zakmesgold"
   }
 }

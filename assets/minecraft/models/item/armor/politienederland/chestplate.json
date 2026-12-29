@@ -1,6 +1,7 @@
 {
-  "parent" : "minecraft:item/generated",
-  "textures" : {
-    "layer0" : "minecraft:item/armor/politienederland/chestplate"
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "minecraft:item/armor/full/politienederland/politienederland_chestplate",
+    "layer1": "minecraft:item/armor/full/politienederland/politienederland_chestplate"
   }
 }

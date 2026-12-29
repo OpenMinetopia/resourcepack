@@ -1,6 +1,6 @@
 {
-  "model" : {
-    "type" : "minecraft:model",
-    "model" : "minecraft:item/custom/merchandise/egs_ballon/egs_ballon"
+  "model": {
+    "type": "minecraft:model",
+    "model": "minecraft:item/custom/merchandise/egs_ballon/egs_ballon"
   }
 }

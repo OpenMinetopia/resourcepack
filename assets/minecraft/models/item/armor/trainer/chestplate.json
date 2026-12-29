@@ -1,6 +1,7 @@
 {
-  "parent" : "minecraft:item/generated",
-  "textures" : {
-    "layer0" : "minecraft:item/armor/trainer/chestplate"
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "minecraft:item/armor/trainer/chestplate",
+    "layer1": "minecraft:item/armor/full/trainer/trainer_chestplate_overlay"
   }
 }

@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "minecraft:item/armor/full/setjes_menis/defentie/aniversary_defensie_chestplate_icon"
+  }
+}

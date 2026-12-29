@@ -1,6 +1,7 @@
 {
-  "parent" : "minecraft:item/generated",
-  "textures" : {
-    "layer0" : "minecraft:item/armor/kerstmanbaard/helmet"
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "minecraft:item/armor/helmet/kerstmanbaard/kerstmanbaard_icon",
+    "layer1": "minecraft:item/leather_chestplate_overlay"
   }
 }

@@ -1,6 +1,7 @@
 {
-  "parent" : "minecraft:item/custom/overige/verkoopbord/verkoopbord",
-  "textures" : {
-    "2" : "minecraft:item/custom/overige/verkoopbord/bord_hauntedhouse"
+  "parent": "minecraft:item/custom/overige/verkoopbord/verkoopbord",
+  "textures": {
+    "2": "minecraft:item/custom/overige/verkoopbord/bord_hauntedhouse",
+    "particle": "item/custom/overige/verkoopbord/bord_hauntedhouse"
   }
 }

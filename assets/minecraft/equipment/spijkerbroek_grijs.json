@@ -1,10 +1,9 @@
 {
-  "layers" : {
-    "humanoid" : [ {
-      "texture" : "minecraft:spijkerbroek_grijs"
-    } ],
-    "humanoid_leggings" : [ {
-      "texture" : "minecraft:spijkerbroek_grijs"
-    } ]
+  "layers": {
+    "humanoid_leggings": [
+      {
+        "texture": "minecraft:spijkerbroek_grijs"
+      }
+    ]
   }
 }

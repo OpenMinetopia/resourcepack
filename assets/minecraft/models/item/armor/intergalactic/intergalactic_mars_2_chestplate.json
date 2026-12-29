@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "minecraft:item/armor/full/intergalactic/intergalactic_mars_2_chestplate_icon"
+  }
+}

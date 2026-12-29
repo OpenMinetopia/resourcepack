@@ -1,6 +1,6 @@
 {
-  "model" : {
-    "type" : "minecraft:model",
-    "model" : "minecraft:item/armor/fading_ender/boots"
+  "model": {
+    "type": "minecraft:model",
+    "model": "minecraft:item/armor/fading_ender/boots"
   }
 }

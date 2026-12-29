@@ -1,6 +1,6 @@
 {
-  "model" : {
-    "type" : "minecraft:model",
-    "model" : "minecraft:item/custom/overige/gucci/gucci_cap_forward"
+  "model": {
+    "type": "minecraft:model",
+    "model": "minecraft:item/custom/overige/gucci/gucci_cap_forward_v2"
   }
 }

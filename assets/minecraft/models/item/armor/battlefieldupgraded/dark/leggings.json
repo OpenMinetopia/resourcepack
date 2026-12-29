@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "minecraft:item/armor/full/battlefieldupgraded/dark/dark_armyupgraded_leggings_icon"
+  }
+}

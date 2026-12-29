@@ -1,6 +1,6 @@
 {
-  "model" : {
-    "type" : "minecraft:model",
-    "model" : "minecraft:item/armor/new_riot/leggings"
+  "model": {
+    "type": "minecraft:model",
+    "model": "minecraft:item/armor/new_riot/leggings"
   }
 }

@@ -1,0 +1,14 @@
+{
+  "layers": {
+    "humanoid": [
+      {
+        "texture": "minecraft:nebula_blue_diamond"
+      }
+    ],
+    "humanoid_leggings": [
+      {
+        "texture": "minecraft:nebula_blue_diamond"
+      }
+    ]
+  }
+}

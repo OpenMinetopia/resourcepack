@@ -1,6 +1,12 @@
 {
-  "model" : {
-    "type" : "minecraft:model",
-    "model" : "minecraft:item/armor/dubaisjeik/boots"
+  "model": {
+    "type": "minecraft:model",
+    "model": "minecraft:item/armor/dubaisjeik/boots",
+    "tints": [
+      {
+        "type": "minecraft:dye",
+        "default": -1
+      }
+    ]
   }
 }

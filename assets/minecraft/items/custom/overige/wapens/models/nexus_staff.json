@@ -1,6 +1,6 @@
 {
-  "model" : {
-    "type" : "minecraft:model",
-    "model" : "minecraft:item/custom/overige/wapens/models/nexus_staff"
+  "model": {
+    "type": "minecraft:model",
+    "model": "minecraft:item/custom/overige/wapens/models/nexus_staff"
   }
 }

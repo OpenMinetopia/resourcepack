@@ -1,10 +1,14 @@
 {
-  "layers" : {
-    "humanoid" : [ {
-      "texture" : "minecraft:fire"
-    } ],
-    "humanoid_leggings" : [ {
-      "texture" : "minecraft:fire"
-    } ]
+  "layers": {
+    "humanoid": [
+      {
+        "texture": "minecraft:fire"
+      }
+    ],
+    "humanoid_leggings": [
+      {
+        "texture": "minecraft:fire"
+      }
+    ]
   }
 }

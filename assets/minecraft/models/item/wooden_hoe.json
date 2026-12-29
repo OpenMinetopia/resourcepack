@@ -1,6 +1,6 @@
 {
-    "parent": "item/handheld2",
-    "textures": {
-        "layer0": "custom/overige/sign_normal"
-    }
+  "parent": "minecraft:item/handheld2",
+  "textures": {
+    "layer0": "minecraft:custom/overige/sign_normal"
+  }
 }

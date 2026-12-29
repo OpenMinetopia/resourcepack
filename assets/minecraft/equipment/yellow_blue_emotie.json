@@ -1,0 +1,14 @@
+{
+  "layers": {
+    "humanoid": [
+      {
+        "texture": "minecraft:yellow_blue_emotie"
+      }
+    ],
+    "humanoid_leggings": [
+      {
+        "texture": "minecraft:yellow_blue_emotie"
+      }
+    ]
+  }
+}

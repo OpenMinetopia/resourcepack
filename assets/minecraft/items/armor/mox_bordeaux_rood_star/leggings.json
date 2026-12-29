@@ -1,6 +1,12 @@
 {
-  "model" : {
-    "type" : "minecraft:model",
-    "model" : "minecraft:item/armor/mox_bordeaux_rood_star/leggings"
+  "model": {
+    "type": "minecraft:model",
+    "model": "minecraft:item/armor/mox_bordeaux_rood_star/leggings",
+    "tints": [
+      {
+        "type": "minecraft:dye",
+        "default": -1
+      }
+    ]
   }
 }

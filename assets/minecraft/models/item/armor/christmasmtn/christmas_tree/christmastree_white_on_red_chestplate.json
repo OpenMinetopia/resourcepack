@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "minecraft:item/armor/full/christmasmtn/christmas_tree/christmastree_white_on_red_chestplate_icon"
+  }
+}

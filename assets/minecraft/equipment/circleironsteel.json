@@ -1,10 +1,14 @@
 {
-  "layers" : {
-    "humanoid" : [ {
-      "texture" : "minecraft:circleironsteel"
-    } ],
-    "humanoid_leggings" : [ {
-      "texture" : "minecraft:circleironsteel"
-    } ]
+  "layers": {
+    "humanoid": [
+      {
+        "texture": "minecraft:circleironsteel"
+      }
+    ],
+    "humanoid_leggings": [
+      {
+        "texture": "minecraft:circleironsteel"
+      }
+    ]
   }
 }

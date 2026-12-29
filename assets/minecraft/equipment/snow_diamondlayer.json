@@ -1,0 +1,14 @@
+{
+  "layers": {
+    "humanoid": [
+      {
+        "texture": "minecraft:snow_diamondlayer"
+      }
+    ],
+    "humanoid_leggings": [
+      {
+        "texture": "minecraft:snow_diamondlayer"
+      }
+    ]
+  }
+}

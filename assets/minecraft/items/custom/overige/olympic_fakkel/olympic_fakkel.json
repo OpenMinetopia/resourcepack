@@ -1,6 +1,6 @@
 {
-  "model" : {
-    "type" : "minecraft:model",
-    "model" : "minecraft:item/custom/overige/olympic_fakkel/olympic_fakkel"
+  "model": {
+    "type": "minecraft:model",
+    "model": "minecraft:item/custom/overige/olympic_fakkel/olympic_fakkel"
   }
 }

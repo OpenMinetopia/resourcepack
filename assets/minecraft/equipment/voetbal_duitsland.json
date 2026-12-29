@@ -1,0 +1,14 @@
+{
+  "layers": {
+    "humanoid": [
+      {
+        "texture": "minecraft:voetbal_duitsland"
+      }
+    ],
+    "humanoid_leggings": [
+      {
+        "texture": "minecraft:voetbal_duitsland"
+      }
+    ]
+  }
+}

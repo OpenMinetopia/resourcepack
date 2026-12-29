@@ -1,6 +1,6 @@
 {
-  "model" : {
-    "type" : "minecraft:model",
-    "model" : "minecraft:item/custom/overige/headkerst/head_big_gift_box"
+  "model": {
+    "type": "minecraft:model",
+    "model": "minecraft:item/custom/overige/headkerst/head_big_gift_box"
   }
 }

@@ -1,6 +1,12 @@
 {
-  "model" : {
-    "type" : "minecraft:model",
-    "model" : "minecraft:item/armor/kerstmanbaard/helmet"
+  "model": {
+    "type": "minecraft:model",
+    "model": "minecraft:item/armor/kerstmanbaard/helmet",
+    "tints": [
+      {
+        "type": "minecraft:dye",
+        "default": -1
+      }
+    ]
   }
 }

@@ -1,0 +1,14 @@
+{
+  "layers": {
+    "humanoid": [
+      {
+        "texture": "minecraft:bright_bomber"
+      }
+    ],
+    "humanoid_leggings": [
+      {
+        "texture": "minecraft:bright_bomber"
+      }
+    ]
+  }
+}

@@ -1,6 +1,6 @@
 {
-  "model" : {
-    "type" : "minecraft:model",
-    "model" : "minecraft:item/custom/overige/schilderijen/paintingwide/painting-vis"
+  "model": {
+    "type": "minecraft:model",
+    "model": "minecraft:item/custom/overige/schilderijen/paintingwide/painting-vis_v2"
   }
 }

@@ -1,6 +1,7 @@
 {
-  "parent" : "minecraft:item/generated",
-  "textures" : {
-    "layer0" : "minecraft:item/armor/mox_bordeaux_rood_star/chestplate"
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "minecraft:item/armor/mox_bordeaux_rood_star/chestplate",
+    "layer1": "minecraft:item/armor/full/mox_bordeaux_rood_snow/mox_bordeaux_rood_snow_chestplate_icon_overlay"
   }
 }

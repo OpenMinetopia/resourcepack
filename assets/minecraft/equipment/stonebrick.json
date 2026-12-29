@@ -1,10 +1,14 @@
 {
-  "layers" : {
-    "humanoid" : [ {
-      "texture" : "minecraft:stonebrick"
-    } ],
-    "humanoid_leggings" : [ {
-      "texture" : "minecraft:stonebrick"
-    } ]
+  "layers": {
+    "humanoid": [
+      {
+        "texture": "minecraft:stonebrick"
+      }
+    ],
+    "humanoid_leggings": [
+      {
+        "texture": "minecraft:stonebrick"
+      }
+    ]
   }
 }

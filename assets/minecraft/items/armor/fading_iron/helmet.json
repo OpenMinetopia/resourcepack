@@ -1,6 +1,6 @@
 {
-  "model" : {
-    "type" : "minecraft:model",
-    "model" : "minecraft:item/armor/fading_iron/helmet"
+  "model": {
+    "type": "minecraft:model",
+    "model": "minecraft:item/armor/fading_iron/helmet"
   }
 }

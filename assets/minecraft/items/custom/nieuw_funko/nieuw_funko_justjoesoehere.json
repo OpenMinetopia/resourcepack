@@ -1,6 +1,6 @@
 {
-  "model" : {
-    "type" : "minecraft:model",
-    "model" : "minecraft:item/custom/nieuw_funko/nieuw_funko_justjoesoehere"
+  "model": {
+    "type": "minecraft:model",
+    "model": "minecraft:item/custom/nieuw_funko/nieuw_funko_justjoesoehere"
   }
 }

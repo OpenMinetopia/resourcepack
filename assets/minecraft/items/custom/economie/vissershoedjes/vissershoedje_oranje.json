@@ -1,6 +1,6 @@
 {
-  "model" : {
-    "type" : "minecraft:model",
-    "model" : "minecraft:item/custom/economie/vissershoedjes/vissershoedje_oranje"
+  "model": {
+    "type": "minecraft:model",
+    "model": "minecraft:item/custom/economie/vissershoedjes/vissershoedje_oranje"
   }
 }

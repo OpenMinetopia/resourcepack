@@ -1,6 +1,12 @@
 {
-  "model" : {
-    "type" : "minecraft:model",
-    "model" : "minecraft:item/armor/end_portal/boots"
+  "model": {
+    "type": "minecraft:model",
+    "model": "minecraft:item/armor/end_portal/boots",
+    "tints": [
+      {
+        "type": "minecraft:dye",
+        "default": -1
+      }
+    ]
   }
 }

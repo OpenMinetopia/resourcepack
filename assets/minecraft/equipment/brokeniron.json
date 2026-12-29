@@ -1,10 +1,14 @@
 {
-  "layers" : {
-    "humanoid" : [ {
-      "texture" : "minecraft:brokeniron"
-    } ],
-    "humanoid_leggings" : [ {
-      "texture" : "minecraft:brokeniron"
-    } ]
+  "layers": {
+    "humanoid": [
+      {
+        "texture": "minecraft:brokeniron"
+      }
+    ],
+    "humanoid_leggings": [
+      {
+        "texture": "minecraft:brokeniron"
+      }
+    ]
   }
 }

@@ -1,6 +1,7 @@
 {
-  "parent" : "minecraft:item/generated",
-  "textures" : {
-    "layer0" : "minecraft:item/armor/suit/chestplate"
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "minecraft:item/armor/suit/chestplate",
+    "layer1": "minecraft:item/armor/full/suit/suit_chestplate_icon_overlay"
   }
 }

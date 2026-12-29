@@ -1,10 +1,20 @@
 {
-  "layers" : {
-    "humanoid" : [ {
-      "texture" : "minecraft:klederdracht"
-    } ],
-    "humanoid_leggings" : [ {
-      "texture" : "minecraft:klederdracht"
-    } ]
+  "layers": {
+    "humanoid": [
+      {
+        "texture": "minecraft:klederdracht",
+        "dyeable": {
+          "color_when_undyed": -1
+        }
+      }
+    ],
+    "humanoid_leggings": [
+      {
+        "texture": "minecraft:klederdracht",
+        "dyeable": {
+          "color_when_undyed": -1
+        }
+      }
+    ]
   }
 }

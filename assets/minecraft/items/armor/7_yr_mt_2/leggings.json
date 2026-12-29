@@ -1,6 +1,6 @@
 {
-  "model" : {
-    "type" : "minecraft:model",
-    "model" : "minecraft:item/armor/7_yr_mt_2/leggings"
+  "model": {
+    "type": "minecraft:model",
+    "model": "minecraft:item/armor/7_yr_mt_2/leggings"
   }
 }

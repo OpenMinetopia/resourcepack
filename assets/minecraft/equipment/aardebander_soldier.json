@@ -1,10 +1,14 @@
 {
-  "layers" : {
-    "humanoid" : [ {
-      "texture" : "minecraft:aardebander_soldier"
-    } ],
-    "humanoid_leggings" : [ {
-      "texture" : "minecraft:aardebander_soldier"
-    } ]
+  "layers": {
+    "humanoid": [
+      {
+        "texture": "minecraft:aardebander_soldier"
+      }
+    ],
+    "humanoid_leggings": [
+      {
+        "texture": "minecraft:aardebander_soldier"
+      }
+    ]
   }
 }

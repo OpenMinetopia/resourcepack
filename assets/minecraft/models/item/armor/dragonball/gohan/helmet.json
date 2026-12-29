@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "minecraft:item/armor/full/dragonball/gohan/dragon_ball_gohan_helmet_icon"
+  }
+}

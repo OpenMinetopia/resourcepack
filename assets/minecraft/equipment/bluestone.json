@@ -1,10 +1,14 @@
 {
-  "layers" : {
-    "humanoid" : [ {
-      "texture" : "minecraft:bluestone"
-    } ],
-    "humanoid_leggings" : [ {
-      "texture" : "minecraft:bluestone"
-    } ]
+  "layers": {
+    "humanoid": [
+      {
+        "texture": "minecraft:bluestone"
+      }
+    ],
+    "humanoid_leggings": [
+      {
+        "texture": "minecraft:bluestone"
+      }
+    ]
   }
 }

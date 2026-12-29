@@ -1,10 +1,14 @@
 {
-  "layers" : {
-    "humanoid" : [ {
-      "texture" : "minecraft:arsenal"
-    } ],
-    "humanoid_leggings" : [ {
-      "texture" : "minecraft:arsenal"
-    } ]
+  "layers": {
+    "humanoid": [
+      {
+        "texture": "minecraft:arsenal"
+      }
+    ],
+    "humanoid_leggings": [
+      {
+        "texture": "minecraft:arsenal"
+      }
+    ]
   }
 }

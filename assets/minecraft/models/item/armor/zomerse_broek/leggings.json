@@ -1,6 +1,7 @@
 {
-  "parent" : "minecraft:item/generated",
-  "textures" : {
-    "layer0" : "minecraft:item/armor/zomerse_broek/leggings"
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "minecraft:item/armor/zomerse_broek/leggings",
+    "layer1": "minecraft:custom/funko/scherm_duck_hunt"
   }
 }

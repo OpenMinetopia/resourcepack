@@ -1,10 +1,14 @@
 {
-  "layers" : {
-    "humanoid" : [ {
-      "texture" : "minecraft:vitesse"
-    } ],
-    "humanoid_leggings" : [ {
-      "texture" : "minecraft:vitesse"
-    } ]
+  "layers": {
+    "humanoid": [
+      {
+        "texture": "minecraft:vitesse"
+      }
+    ],
+    "humanoid_leggings": [
+      {
+        "texture": "minecraft:vitesse"
+      }
+    ]
   }
 }

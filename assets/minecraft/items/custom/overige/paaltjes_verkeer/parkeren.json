@@ -1,6 +1,6 @@
 {
-  "model" : {
-    "type" : "minecraft:model",
-    "model" : "minecraft:item/custom/overige/paaltjes_verkeer/parkeren"
+  "model": {
+    "type": "minecraft:model",
+    "model": "minecraft:item/custom/overige/paaltjes_verkeer/parkeren"
   }
 }

@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "minecraft:item/armor/full/cosmic_glitter/cosmic_glitter_boots"
+  }
+}

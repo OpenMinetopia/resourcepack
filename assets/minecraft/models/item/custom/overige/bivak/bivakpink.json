@@ -1,7 +1,7 @@
 {
-  "parent" : "minecraft:item/custom/overige/bivak/custom/items/bivak",
-  "credit" : "Made with Blockbench",
-  "textures" : {
-    "texture" : "minecraft:block/wool_colored_pink"
+  "parent": "minecraft:item/custom/extra/models/custom/items/bivak",
+  "textures": {
+    "texture": "minecraft:item/custom/legacy/blocks/wool_colored_pink",
+    "particle": "item/custom/legacy/blocks/wool_colored_pink"
   }
 }

@@ -1,6 +1,7 @@
 {
-  "parent" : "minecraft:item/generated",
-  "textures" : {
-    "layer0" : "minecraft:item/armor/10playerleather/helmet"
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "minecraft:item/armor/10playerleather/helmet",
+    "layer1": "minecraft:item/armor/full/10playerleather/10playerleather_helmet_icon_overlay"
   }
 }

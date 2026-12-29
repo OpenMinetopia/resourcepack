@@ -1,6 +1,6 @@
 {
-  "model" : {
-    "type" : "minecraft:model",
-    "model" : "minecraft:item/custom/overige/dj_set/djset"
+  "model": {
+    "type": "minecraft:model",
+    "model": "minecraft:item/custom/overige/dj_set/djset"
   }
 }

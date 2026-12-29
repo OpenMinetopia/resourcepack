@@ -1,10 +1,9 @@
 {
-  "layers" : {
-    "humanoid" : [ {
-      "texture" : "minecraft:offwhitecamouflage"
-    } ],
-    "humanoid_leggings" : [ {
-      "texture" : "minecraft:offwhitecamouflage"
-    } ]
+  "layers": {
+    "humanoid": [
+      {
+        "texture": "minecraft:offwhitecamouflage"
+      }
+    ]
   }
 }

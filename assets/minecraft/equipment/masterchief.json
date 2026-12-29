@@ -1,10 +1,9 @@
 {
-  "layers" : {
-    "humanoid" : [ {
-      "texture" : "minecraft:masterchief"
-    } ],
-    "humanoid_leggings" : [ {
-      "texture" : "minecraft:masterchief"
-    } ]
+  "layers": {
+    "humanoid": [
+      {
+        "texture": "minecraft:masterchief"
+      }
+    ]
   }
 }

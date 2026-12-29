@@ -1,9 +1,8 @@
 {
-  "credit" : "Team DDG",
-  "parent" : "minecraft:item/custom/funko/425-428-playstation/funko_pop_ps5_spiderman",
-  "textures" : {
-    "3" : "minecraft:item/custom/funko/425-428-playstation/custom/funko/ps5_doos_ratchet_clank",
-    "4" : "minecraft:item/custom/funko/425-428-playstation/custom/funko/ps5",
-    "particle" : "minecraft:item/custom/funko/425-428-playstation/custom/funko/ps5_doos_ratchet_clank"
+  "parent": "minecraft:item/custom/funko/425-428-playstation/funko_pop_ps5_spiderman_v2",
+  "textures": {
+    "3": "minecraft:custom/funko/ps5_doos_ratchet_clank",
+    "4": "minecraft:custom/funko/ps5",
+    "particle": "minecraft:custom/funko/ps5_doos_ratchet_clank"
   }
 }

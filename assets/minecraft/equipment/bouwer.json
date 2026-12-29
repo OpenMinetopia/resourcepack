@@ -1,0 +1,14 @@
+{
+  "layers": {
+    "humanoid": [
+      {
+        "texture": "minecraft:bouwer"
+      }
+    ],
+    "humanoid_leggings": [
+      {
+        "texture": "minecraft:bouwer"
+      }
+    ]
+  }
+}

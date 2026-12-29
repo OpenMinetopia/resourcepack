@@ -1,6 +1,6 @@
 {
-  "model" : {
-    "type" : "minecraft:model",
-    "model" : "minecraft:item/custom/wapens/granaten/nether_grenade"
+  "model": {
+    "type": "minecraft:model",
+    "model": "minecraft:item/custom/wapens/granaten/nether_grenade"
   }
 }

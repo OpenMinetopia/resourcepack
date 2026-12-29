@@ -1,6 +1,12 @@
 {
-  "model" : {
-    "type" : "minecraft:model",
-    "model" : "minecraft:item/armor/politienederland/chestplate"
+  "model": {
+    "type": "minecraft:model",
+    "model": "minecraft:item/armor/politienederland/chestplate",
+    "tints": [
+      {
+        "type": "minecraft:dye",
+        "default": -1
+      }
+    ]
   }
 }

@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "minecraft:item/armor/full/squidgames/squidgamessquare/squidgamessquare_helmet_icon"
+  }
+}

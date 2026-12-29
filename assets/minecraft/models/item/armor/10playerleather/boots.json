@@ -1,6 +1,7 @@
 {
-  "parent" : "minecraft:item/generated",
-  "textures" : {
-    "layer0" : "minecraft:item/armor/10playerleather/boots"
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "minecraft:item/armor/10playerleather/boots",
+    "layer1": "minecraft:item/armor/full/10playerleather/10playerleather_boots_icon_overlay"
   }
 }

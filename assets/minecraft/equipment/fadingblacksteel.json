@@ -1,10 +1,14 @@
 {
-  "layers" : {
-    "humanoid" : [ {
-      "texture" : "minecraft:fadingblacksteel"
-    } ],
-    "humanoid_leggings" : [ {
-      "texture" : "minecraft:fadingblacksteel"
-    } ]
+  "layers": {
+    "humanoid": [
+      {
+        "texture": "minecraft:fadingblacksteel"
+      }
+    ],
+    "humanoid_leggings": [
+      {
+        "texture": "minecraft:fadingblacksteel"
+      }
+    ]
   }
 }

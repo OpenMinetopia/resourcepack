@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "minecraft:item/armor/chestplate/he_en_she_is_mine_shirt/he_is_mine_chestplate"
+  }
+}

@@ -1,10 +1,9 @@
 {
-  "layers" : {
-    "humanoid" : [ {
-      "texture" : "minecraft:rainbow_chestplate"
-    } ],
-    "humanoid_leggings" : [ {
-      "texture" : "minecraft:rainbow_chestplate"
-    } ]
+  "layers": {
+    "humanoid": [
+      {
+        "texture": "minecraft:rainbow_chestplate"
+      }
+    ]
   }
 }

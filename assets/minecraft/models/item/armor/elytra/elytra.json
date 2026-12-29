@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "minecraft:item/armor/elytra/elytra_blue_pink_fade_icon"
+  }
+}

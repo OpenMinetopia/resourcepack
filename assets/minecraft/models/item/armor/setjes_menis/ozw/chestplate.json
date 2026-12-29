@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "minecraft:item/armor/full/setjes_menis/ozw/aniversary_ozw_chestplate_icon"
+  }
+}

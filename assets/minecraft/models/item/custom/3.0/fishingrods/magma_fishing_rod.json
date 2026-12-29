@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/handheld_rod",
+  "textures": {
+    "layer0": "minecraft:item/custom/3.0/fishingrods/magma_fishing_rod"
+  }
+}

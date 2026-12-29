@@ -1,6 +1,6 @@
 {
-  "model" : {
-    "type" : "minecraft:model",
-    "model" : "minecraft:item/custom/player_items/darktastic/darktastic_vlag"
+  "model": {
+    "type": "minecraft:model",
+    "model": "minecraft:item/custom/player_items/darktastic/darktastic_vlag"
   }
 }

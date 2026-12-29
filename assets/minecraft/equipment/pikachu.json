@@ -1,10 +1,14 @@
 {
-  "layers" : {
-    "humanoid" : [ {
-      "texture" : "minecraft:pikachu"
-    } ],
-    "humanoid_leggings" : [ {
-      "texture" : "minecraft:pikachu"
-    } ]
+  "layers": {
+    "humanoid": [
+      {
+        "texture": "minecraft:pikachu"
+      }
+    ],
+    "humanoid_leggings": [
+      {
+        "texture": "minecraft:pikachu"
+      }
+    ]
   }
 }

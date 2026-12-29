@@ -1,0 +1,14 @@
+{
+  "layers": {
+    "humanoid": [
+      {
+        "texture": "minecraft:zwempak_geel"
+      }
+    ],
+    "humanoid_leggings": [
+      {
+        "texture": "minecraft:zwempak_geel"
+      }
+    ]
+  }
+}

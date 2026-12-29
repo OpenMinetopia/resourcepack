@@ -1,10 +1,14 @@
 {
-  "layers" : {
-    "humanoid" : [ {
-      "texture" : "minecraft:startreklegendaryorange"
-    } ],
-    "humanoid_leggings" : [ {
-      "texture" : "minecraft:startreklegendaryorange"
-    } ]
+  "layers": {
+    "humanoid": [
+      {
+        "texture": "minecraft:startreklegendaryorange"
+      }
+    ],
+    "humanoid_leggings": [
+      {
+        "texture": "minecraft:startreklegendaryorange"
+      }
+    ]
   }
 }

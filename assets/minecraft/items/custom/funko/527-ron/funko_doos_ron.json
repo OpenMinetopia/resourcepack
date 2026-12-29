@@ -1,6 +1,6 @@
 {
-  "model" : {
-    "type" : "minecraft:model",
-    "model" : "minecraft:item/custom/funko/527-ron/funko_doos_ron"
+  "model": {
+    "type": "minecraft:model",
+    "model": "minecraft:item/custom/funko/527-ron/funko_doos_ron"
   }
 }

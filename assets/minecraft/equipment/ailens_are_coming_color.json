@@ -1,0 +1,15 @@
+{
+  "layers": {
+    "humanoid": [
+      {
+        "texture": "minecraft:ailens_are_coming_color",
+        "dyeable": {
+          "color_when_undyed": -1
+        }
+      },
+      {
+        "texture": "minecraft:aliens_are_coming_overlay"
+      }
+    ]
+  }
+}

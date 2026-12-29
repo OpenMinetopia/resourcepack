@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "minecraft:item/custom/wapens/ammo/waltherp99_bullets/waltherp99_bullets"
+  }
+}

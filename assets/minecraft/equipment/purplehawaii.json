@@ -1,10 +1,14 @@
 {
-  "layers" : {
-    "humanoid" : [ {
-      "texture" : "minecraft:purplehawaii"
-    } ],
-    "humanoid_leggings" : [ {
-      "texture" : "minecraft:purplehawaii"
-    } ]
+  "layers": {
+    "humanoid": [
+      {
+        "texture": "minecraft:purplehawaii"
+      }
+    ],
+    "humanoid_leggings": [
+      {
+        "texture": "minecraft:purplehawaii"
+      }
+    ]
   }
 }

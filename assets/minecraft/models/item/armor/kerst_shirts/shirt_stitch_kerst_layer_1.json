@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "minecraft:item/armor/chestplate/kerst_shirts/shirt_stitch_kerst_layer_1_icon"
+  }
+}

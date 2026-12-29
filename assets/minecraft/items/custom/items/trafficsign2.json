@@ -1,6 +1,6 @@
 {
-  "model" : {
-    "type" : "minecraft:model",
-    "model" : "minecraft:item/custom/items/trafficsign2"
+  "model": {
+    "type": "minecraft:model",
+    "model": "minecraft:item/custom/items/trafficsign2"
   }
 }

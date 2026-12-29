@@ -1,13 +1,11 @@
 {
   "layers": {
-    "humanoid": [
-      {
-        "texture": "minecraft:luxebroek"
-      }
-    ],
     "humanoid_leggings": [
       {
-        "texture": "minecraft:luxebroek"
+        "texture": "minecraft:luxebroek",
+        "dyeable": {
+          "color_when_undyed": -1
+        }
       },
       {
         "texture": "minecraft:luxebroek_overlay"

@@ -1,10 +1,14 @@
 {
-  "layers" : {
-    "humanoid" : [ {
-      "texture" : "minecraft:zuurstok"
-    } ],
-    "humanoid_leggings" : [ {
-      "texture" : "minecraft:zuurstok"
-    } ]
+  "layers": {
+    "humanoid": [
+      {
+        "texture": "minecraft:zuurstok"
+      }
+    ],
+    "humanoid_leggings": [
+      {
+        "texture": "minecraft:zuurstok"
+      }
+    ]
   }
 }

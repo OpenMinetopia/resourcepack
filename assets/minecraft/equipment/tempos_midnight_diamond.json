@@ -1,10 +1,14 @@
 {
-  "layers" : {
-    "humanoid" : [ {
-      "texture" : "minecraft:tempos_midnight_diamond"
-    } ],
-    "humanoid_leggings" : [ {
-      "texture" : "minecraft:tempos_midnight_diamond"
-    } ]
+  "layers": {
+    "humanoid": [
+      {
+        "texture": "minecraft:tempos_midnight_diamond"
+      }
+    ],
+    "humanoid_leggings": [
+      {
+        "texture": "minecraft:tempos_midnight_diamond"
+      }
+    ]
   }
 }

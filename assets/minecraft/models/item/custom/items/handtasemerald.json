@@ -1,7 +1,7 @@
 {
-  "parent" : "minecraft:item/custom/items/custom/items/handtas",
-  "textures" : {
-    "1" : "minecraft:item/custom/items/custom/overige/handtasemerald",
-    "particle" : "minecraft:item/custom/items/custom/overige/handtasemerald"
+  "parent": "minecraft:custom/items/handtas",
+  "textures": {
+    "1": "minecraft:custom/overige/handtasemerald",
+    "particle": "minecraft:custom/overige/handtasemerald"
   }
 }

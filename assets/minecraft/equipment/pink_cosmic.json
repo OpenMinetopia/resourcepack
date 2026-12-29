@@ -1,10 +1,14 @@
 {
-  "layers" : {
-    "humanoid" : [ {
-      "texture" : "minecraft:pink_cosmic"
-    } ],
-    "humanoid_leggings" : [ {
-      "texture" : "minecraft:pink_cosmic"
-    } ]
+  "layers": {
+    "humanoid": [
+      {
+        "texture": "minecraft:pink_cosmic"
+      }
+    ],
+    "humanoid_leggings": [
+      {
+        "texture": "minecraft:pink_cosmic"
+      }
+    ]
   }
 }

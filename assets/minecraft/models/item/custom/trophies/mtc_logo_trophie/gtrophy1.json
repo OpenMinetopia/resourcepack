@@ -1,9 +1,9 @@
 {
-  "parent" : "minecraft:item/custom/trophies/mtc_logo_trophie/btrophy1",
-  "textures" : {
-    "1" : "minecraft:block/gold_block",
-    "2" : "minecraft:block/concrete_black",
-    "3" : "minecraft:block/concrete_white",
-    "5" : "minecraft:item/custom/trophies/mtc_logo_trophie/custom/overige/4"
+  "parent": "minecraft:item/custom/trophies/mtc_logo_trophie/btrophy1",
+  "textures": {
+    "1": "minecraft:item/block_alias/gold_block",
+    "2": "minecraft:item/custom/overige/wiebenik/highhat/concrete_black",
+    "3": "minecraft:item/custom/legacy/blocks/concrete_white",
+    "5": "minecraft:custom/overige/4"
   }
 }

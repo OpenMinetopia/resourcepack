@@ -1,6 +1,14 @@
 {
-  "model" : {
-    "type" : "minecraft:model",
-    "model" : "minecraft:item/custom/shields/bin_head"
+  "model": {
+    "type": "minecraft:condition",
+    "property": "minecraft:using_item",
+    "on_false": {
+      "type": "minecraft:model",
+      "model": "minecraft:item/custom/shields/bin_head"
+    },
+    "on_true": {
+      "type": "minecraft:model",
+      "model": "minecraft:item/custom/shields/shield_custom_blocking"
+    }
   }
 }

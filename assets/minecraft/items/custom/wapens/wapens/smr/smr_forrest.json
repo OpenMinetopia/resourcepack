@@ -1,6 +1,6 @@
 {
-  "model" : {
-    "type" : "minecraft:model",
-    "model" : "minecraft:item/custom/wapens/wapens/smr/smr_forrest"
+  "model": {
+    "type": "minecraft:model",
+    "model": "minecraft:item/custom/wapens/wapens/smr/smr_forrest"
   }
 }

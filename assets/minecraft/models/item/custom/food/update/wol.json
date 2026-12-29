@@ -1,13 +1,20 @@
 {
-  "credit" : "Team DDG",
-  "parent" : "minecraft:item/custom/food/update/item/handheld",
-  "textures" : {
-    "layer0" : "minecraft:item/custom/food/update/wol"
-  },
-  "display" : {
-    "gui" : {
-      "translation" : [ -0.75, 0, 0 ],
-      "scale" : [ 1.3, 1.3, 1.3 ]
+  "parent": "minecraft:item/handheld",
+  "display": {
+    "gui": {
+      "translation": [
+        -0.75,
+        0,
+        0
+      ],
+      "scale": [
+        1.3,
+        1.3,
+        1.3
+      ]
     }
+  },
+  "textures": {
+    "layer0": "minecraft:item/custom/food/update/wol"
   }
 }

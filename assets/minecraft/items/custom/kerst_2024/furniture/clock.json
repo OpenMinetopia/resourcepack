@@ -1,6 +1,6 @@
 {
-  "model" : {
-    "type" : "minecraft:model",
-    "model" : "minecraft:item/custom/kerst_2024/furniture/clock"
+  "model": {
+    "type": "minecraft:model",
+    "model": "minecraft:item/custom/kerst_2024/furniture/clock"
   }
 }

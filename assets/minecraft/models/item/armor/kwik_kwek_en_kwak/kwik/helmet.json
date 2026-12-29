@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "minecraft:item/armor/full/kwik_kwek_en_kwak/kwik/kwik_helmet_icon"
+  }
+}

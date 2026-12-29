@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "minecraft:item/armor/full/disco_overlay/disco_gat_overlay_boots_icon"
+  }
+}

@@ -1,10 +1,14 @@
 {
-  "layers" : {
-    "humanoid" : [ {
-      "texture" : "minecraft:virtualblue"
-    } ],
-    "humanoid_leggings" : [ {
-      "texture" : "minecraft:virtualblue"
-    } ]
+  "layers": {
+    "humanoid": [
+      {
+        "texture": "minecraft:virtualblue"
+      }
+    ],
+    "humanoid_leggings": [
+      {
+        "texture": "minecraft:virtualblue"
+      }
+    ]
   }
 }

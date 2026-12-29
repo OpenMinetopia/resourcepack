@@ -1,6 +1,6 @@
 {
-  "model" : {
-    "type" : "minecraft:model",
-    "model" : "minecraft:item/custom/overige/standbeelden/gekke_yoshi"
+  "model": {
+    "type": "minecraft:model",
+    "model": "minecraft:item/custom/overige/standbeelden/gekke_yoshi"
   }
 }

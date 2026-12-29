@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "minecraft:item/armor/full/speedboots/speedboots_3_galaxy_boots_icon"
+  }
+}

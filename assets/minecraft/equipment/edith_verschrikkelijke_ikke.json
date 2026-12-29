@@ -1,0 +1,14 @@
+{
+  "layers": {
+    "humanoid": [
+      {
+        "texture": "minecraft:edith_verschrikkelijke_ikke"
+      }
+    ],
+    "humanoid_leggings": [
+      {
+        "texture": "minecraft:edith_verschrikkelijke_ikke"
+      }
+    ]
+  }
+}

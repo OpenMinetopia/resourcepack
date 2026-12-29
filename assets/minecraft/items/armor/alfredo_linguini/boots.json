@@ -1,6 +1,6 @@
 {
-  "model" : {
-    "type" : "minecraft:model",
-    "model" : "minecraft:item/armor/alfredo_linguini/boots"
+  "model": {
+    "type": "minecraft:model",
+    "model": "minecraft:item/armor/alfredo_linguini/boots"
   }
 }

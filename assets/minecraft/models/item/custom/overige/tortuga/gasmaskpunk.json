@@ -1,6 +1,7 @@
 {
-  "parent" : "minecraft:item/custom/overige/tortuga/gasmask",
-  "textures" : {
-    "2" : "minecraft:item/custom/overige/tortuga/gasmaskpunk"
+  "parent": "minecraft:item/custom/overige/tortuga/gasmask",
+  "textures": {
+    "2": "minecraft:item/custom/overige/tortuga/gasmaskpunk",
+    "particle": "item/custom/overige/tortuga/gasmaskpunk"
   }
 }

@@ -1,6 +1,7 @@
 {
-  "parent" : "minecraft:item/generated",
-  "textures" : {
-    "layer0" : "minecraft:item/armor/steel_medax/helmet"
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "minecraft:item/armor/steel_medax/helmet",
+    "layer1": "minecraft:item/armor/full/steel_medax/black_color_diamond_helmet_icon_overlay"
   }
 }

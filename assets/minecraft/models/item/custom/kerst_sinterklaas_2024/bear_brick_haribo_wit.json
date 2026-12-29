@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/custom/kerst_sinterklaas_2024/bear_brick_haribo_groen",
+  "textures": {
+    "1": "minecraft:item/custom/kerst_sinterklaas_2024/bear_brick_haribo_wit"
+  }
+}

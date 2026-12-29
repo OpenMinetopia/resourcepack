@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "minecraft:item/armor/full/mario2021/toad/toad_roze/toad_roze_chestplate"
+  }
+}

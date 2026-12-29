@@ -1,7 +1,7 @@
 {
-  "parent" : "minecraft:item/custom/wapens/wapens/boksbeugel/boksbeugel",
-  "textures" : {
-    "1" : "minecraft:item/custom/wapens/wapens/boksbeugel/boksbeugelforgedt10",
-    "particle" : "minecraft:item/custom/wapens/wapens/boksbeugel/boksbeugelforgedt10"
+  "parent": "minecraft:item/custom/wapens/wapens/boksbeugel/boksbeugel",
+  "textures": {
+    "1": "minecraft:item/custom/wapens/wapens/boksbeugel/boksbeugelforgedt10",
+    "particle": "minecraft:item/custom/wapens/wapens/boksbeugel/boksbeugelforgedt10"
   }
 }

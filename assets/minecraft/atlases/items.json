@@ -1,0 +1,3543 @@
+{
+  "sources": [
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/backpack"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/clothing"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/decoration/ferris_wheel_seat"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/decoration/fire_hydrant"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/decoration/fire_layer_0"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/decoration/fire_pot"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/decoration/flower_pot_2"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/decoration/flower_pot_purple"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/decoration/large_flower_pot"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/decoration/small_tree"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/decoration/street_lamppost"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/decoration/table_plant"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/decoration/welcome_sign"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/drank"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/food"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/funko/11jaar"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/funko/6yr"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/funko/7yr"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/funko/aang_staff"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/funko/aarde"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/funko/alakazam"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/funko/alberto"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/funko/alex"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/funko/alex1000gamer"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/funko/alwaysjesse"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/funko/alwaysmelvinn"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/funko/amerigo"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/funko/amerigo_skin"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/funko/anakin_skywalker"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/funko/anna"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/funko/annabelle"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/funko/appa/appa_body"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/funko/appa/appa_head"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/funko/appa/appa_leg"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/funko/avatar_aang"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/funko/avatar_state_aang"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/funko/avatar_state_aang_gold"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/funko/awg_normal"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/funko/bedrockk"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/funko/beef_boss"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/funko/beef_boss_gold"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/funko/beer"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/funko/beerco"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/funko/benderdt"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/funko/biem"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/funko/blaze"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/funko/bobba_fett"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/funko/boemerang"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/funko/book"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/funko/boww"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/funko/broodjeelias"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/funko/brownciosb"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/funko/bulbasaur"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/funko/buzz_ligthyear"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/funko/camioneurlex"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/funko/capes_1"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/funko/captain_america"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/funko/captain_america_shield1"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/funko/captain_america_shield2"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/funko/carved_pumpkin"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/funko/cascomp"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/funko/cassnoetje"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/funko/chainsaw"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/funko/chainsaw2"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/funko/charlie_spring"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/funko/charmander"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/funko/chewbakka"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/funko/chicken"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/funko/chucky"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/funko/chucky_gold"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/funko/claever"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/funko/claudia17"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/funko/coolboy93"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/funko/creeper"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/funko/creepy_skull"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/funko/cube_1"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/funko/cube_2"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/funko/cubone"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/funko/cuddle_team_leader"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/funko/cuzo"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/funko/danny026"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/funko/danny0266"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/funko/dark_astronaut"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/funko/darth_vader"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/funko/darth_vader_gold"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/funko/dendonia"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/funko/dezekeerromijn"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/funko/diamond"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/funko/diamond_playbutton"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/funko/ditisluuk"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/funko/ditto"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/funko/django"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/funko/donald"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/funko/donald_kerst"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/funko/donald_kwak"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/funko/donald_kwek"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/funko/donald_kwik"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/funko/dqqnn"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/funko/dr_doom"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/funko/dragon"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/funko/dragon_head"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/funko/dreamgirl00"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/funko/dropfayter"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/funko/dtclej"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/funko/dusdavid"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/funko/dusdavid_og"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/funko/dyrenza"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/funko/earth"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/funko/eevee"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/funko/elsa"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/funko/emilyvm"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/funko/empion"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/funko/enderman"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/funko/fairygirl1984"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/funko/finishvlag"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/funko/fish_stick"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/funko/flower"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/funko/frankenstein"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/funko/freddy_krueger"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/funko/funko_11jaarddg"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/funko/furniture_paint_brush"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/funko/game_boy"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/funko/game_boy_under"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/funko/gameboy_card_black"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/funko/gameboy_card_blue"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/funko/gameboy_card_gray"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/funko/gameboy_card_pink"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/funko/gameboy_card_red"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/funko/gameboy_card_yellow"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/funko/gewoon_collin"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/funko/gewoonjoris"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/funko/girafe_oogen"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/funko/gold_playbutton"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/funko/goldcoin2"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/funko/golden_mickey"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/funko/golden_parrot"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/funko/golden_pikachu"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/funko/golden_slime"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/funko/golden_sven"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/funko/goofy"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/funko/goomba"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/funko/grassblock"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/funko/graycoin"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/funko/grenade_bol"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/funko/groen_hoedje"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/funko/guardian"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/funko/gyarados"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/funko/hand_blade"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/funko/happyviv"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/funko/harry_potter_wand"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/funko/harrypotter"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/funko/head_player3x_easterbasket"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/funko/head_player3x_easterbunny"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/funko/head_player3x_easterbunny2"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/funko/hermione"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/funko/hieristim"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/funko/horse_white"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/funko/ink_pen"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/funko/iron_man"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/funko/itsagame"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/funko/itsdeppy"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/funko/itswillie07"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/funko/jesse0301"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/funko/jessie"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/funko/jochem"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/funko/jonesy"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/funko/justchax"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/funko/katara"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/funko/katrien"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/funko/kaytijger"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/funko/kenny14000"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/funko/kennykiip"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/funko/kerst_muts"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/funko/kerst_muts_2"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/funko/kerst_stikker"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/funko/kleine_kroon"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/funko/koningwillie"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/funko/lama_pickaxe"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/funko/lasso"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/funko/leatherface"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/funko/liam"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/funko/light_saber_green"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/funko/light_saber_red"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/funko/lobbee"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/funko/luigi"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/funko/luke_skywalker"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/funko/magikarp"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/funko/maikeyboy"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/funko/malino"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/funko/manapfy"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/funko/mario"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/funko/matthiasdebeer1"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/funko/mckoningsem"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/funko/melizr"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/funko/mephidantes"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/funko/mes"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/funko/mialvd"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/funko/mickey"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/funko/minnie"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/funko/momo/momo_body"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/funko/momo/momo_head"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/funko/momo/momo_leg"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/funko/momo/momo_tail"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/funko/momo/momo_wing"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/funko/mr_potato_head"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/funko/myrbora"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/funko/myreclypsa"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/funko/myrelios"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/funko/netherman"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/funko/nick_nelson"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/funko/nick_nelson_gold"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/funko/olaf"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/funko/onzichtbaar"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/funko/panda"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/funko/parrot_red_blue"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/funko/peach"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/funko/peach_gold"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/funko/perry"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/funko/perry_gold"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/funko/piet"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/funko/piet_pieraat"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/funko/pikachu"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/funko/pikachu_black"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/funko/pink_tunic"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/funko/plop_muts"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/funko/plopp"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/funko/plushie_yoshi"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/funko/pluto"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/funko/pluto_kerst"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/funko/polarbears"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/funko/portal"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/funko/princess_leia"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/funko/ps5"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/funko/ps5_doos_gta"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/funko/ps5_doos_ratchet_clank"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/funko/ps5_doos_spiderman"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/funko/ps5_doos_spiderman_gold"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/funko/ps5_gold"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/funko/ps5_it_takes_two"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/funko/pumpkin_side"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/funko/pumpkin_top"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/funko/r2d2"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/funko/ragtempos"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/funko/ragterros"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/funko/rahthanatos"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/funko/raptor"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/funko/raykoooo"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/funko/red_knight"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/funko/rendier"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/funko/renegade_raider"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/funko/rhaezor"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/funko/robinlol2"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/funko/ronweasley"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/funko/rosaantonia"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/funko/rudolf"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/funko/sandermander"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/funko/sandermander20"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/funko/scar_normal"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/funko/scherm_duck_hunt"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/funko/scherm_kirby"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/funko/scherm_kong"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/funko/scherm_mario"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/funko/scherm_mega_man"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/funko/scherm_metroid"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/funko/scherm_packman"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/funko/scherm_pokemon"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/funko/scherm_snake"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/funko/scherm_sonic"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/funko/schildersbord"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/funko/school_hoedje"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/funko/scream"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/funko/sebasi"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/funko/shanyrria"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/funko/sheep"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/funko/sheep_fur"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/funko/sinterklaas"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/funko/skeleton"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/funko/sky_box"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/funko/slime"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/funko/slinky_dog"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/funko/snorlax"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/funko/snorlax_gold"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/funko/snorrie123"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/funko/snow_slime"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/funko/soka"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/funko/sortinghat"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/funko/special_edition"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/funko/spiderman"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/funko/spiderman_gold"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/funko/spook_the_wiz76"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/funko/spyglass_model"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/funko/squid"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/funko/squirtle"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/funko/staf"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/funko/standaard"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/funko/stefan_076"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/funko/stephanvw"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/funko/ster"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/funko/steve"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/funko/stitch"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/funko/stitch_black"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/funko/stormtrooper"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/funko/stroopwafel"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/funko/sven"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/funko/tetris_all"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/funko/tetris_fall"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/funko/the_wiz76"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/funko/toad"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/funko/torchick"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/funko/tovenaar_timewalk"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/funko/trumpstanl"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/funko/vakonov"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/funko/valentijn"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/funko/vampier_danny"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/funko/venom"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/funko/voldemort"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/funko/voldermord_vs_harry"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/funko/war_machine"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/funko/water"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/funko/weatherlight"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/funko/wiebee"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/funko/woody"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/funko/xazon"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/funko/xbox"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/funko/xbox_doos_gta"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/funko/xbox_doos_ratchet_clank"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/funko/xbox_doos_spiderman"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/funko/xbox_it_takes_two"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/funko/yellowdiamond_chestplate"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/funko/yellowdiamond_layer_1"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/funko/yellowdiamond_leggings"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/funko/yoshiegg"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/funko/zelfsblauwhard"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/funko/zilver_playbutton"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/funko/zombie_brons"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/funko/zombie_david"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/funko/zombie_goud"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/funko/zombie_justchax"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/funko/zombie_zilver"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/funko/zuko"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/funkowinterbord"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/golden_egg"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/gunpowder_can"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/halloween"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/heads/black_knight"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/heads/danny026"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/heads/goldheroo"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/heads/myreclypsa"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/heads/particle"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/heads/phoenix"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/heads/pyros"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/heads/red_knight"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/heads/robota_vt"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/heads/texture"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/krans/bal"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/krans/spruce"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/krans/ster2"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/krans/strik"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/luxery_name"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/mobiel/telefoon_back"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/mobiel/telefoon_front"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/overige/1"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/overige/4"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/overige/aanwezig1"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/overige/ak47_fullmodel_asiimov"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/overige/ak47_fullmodel_camo"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/overige/ak47_fullmodel_camo2"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/overige/ak47_fullmodel_cyre"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/overige/ak47_fullmodel_vanguish"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/overige/ak47_fullmodel_vulcan"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/overige/ash"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/overige/ballonrope"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/overige/bankpas_achterkant"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/overige/bankpas_voorkant"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/overige/blaze_rod"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/overige/bronze"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/overige/bronze_block"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/overige/camera_grijs"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/overige/camera_lichtgrijs"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/overige/camera_lichtzwart"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/overige/camera_scherm"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/overige/camera_zwart"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/overige/case_brown"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/overige/case_gold"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/overige/case_lightbrown"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/overige/cassnoetje_ballon"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/overige/city1"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/overige/clear"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/overige/coltm1911_fullmodel_asiimov"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/overige/coltm1911_fullmodel_vulcan"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/overige/dark_bronze"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/overige/ddg_logo"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/overige/ddg_sword_rood"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/overige/dhd_logo"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/overige/diamant_1"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/overige/diamant_2"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/overige/drinken1"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/overige/duffy_logo"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/overige/duffy_sword_grijs"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/overige/duffy_sword_groen"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/overige/duffy_sword_oranje"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/overige/duffy_sword_zwart"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/overige/duffygames_cap_grey"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/overige/duffygames_logo"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/overige/duikbril1"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/overige/eengamestad_blue"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/overige/eengamestad_logo"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/overige/egs_cap_black"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/overige/elytra1"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/overige/eten1"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/overige/extra_clip_gold"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/overige/gatinschoen1"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/overige/gezondeten1"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/overige/giraffe"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/overige/gokublue"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/overige/gokugold"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/overige/gokugreen"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/overige/gokuorange"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/overige/gokupink"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/overige/gold"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/overige/gold_text"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/overige/goldcoin"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/overige/golden_bar"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/overige/gucci"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/overige/guitar_texture"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/overige/handtas"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/overige/handtasdiamond"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/overige/handtasemerald"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/overige/handtasgoud"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/overige/handtaspurple"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/overige/heart"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/overige/heksenhoed"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/overige/hond"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/overige/kampeerder1"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/overige/kerst5"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/overige/kp_logo"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/overige/ladder1"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/overige/lootcrate_chest"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/overige/lucky1"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/overige/mac10_fullmodel_asiimov"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/overige/mac10_fullmodel_cyre"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/overige/makarov_fullmodel_cyre"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/overige/makarov_fullmodel_vulcan"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/overige/marnickur_weird_blue"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/overige/mesh_atlas"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/overige/microphone_1"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/overige/microphone_2"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/overige/minetopia_logo"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/overige/money1"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/overige/nether_backpack"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/overige/oscar_stage"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/overige/pas_blauw"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/overige/pas_geel"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/overige/pas_goud"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/overige/pas_lichtblauw"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/overige/pas_lichtblauw1"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/overige/pas_rood"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/overige/pinguin"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/overige/pompoensnoep"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/overige/potgrond_backpack_brown"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/overige/potgrond_bruin"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/overige/potgrond_bruin_zijkant"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/overige/potgrond_grijs"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/overige/potgrond_licht_bruin"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/overige/potgrond_logo"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/overige/reiskluis_matrix"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/overige/reiskoffer"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/overige/reiskoffermini"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/overige/rendier_texture"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/overige/riem"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/overige/rijbewijs_achterkant"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/overige/rijbewijs_voorkant"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/overige/rotjoch_logo"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/overige/rotjoch_sword_geel"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/overige/roze_diamant_1"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/overige/roze_diamant_2"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/overige/rugzak1"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/overige/rugzak2"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/overige/serial_blauw_donker"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/overige/serial_blauw_licht"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/overige/serial_grijs"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/overige/serial_zwart"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/overige/serialerror_logo"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/overige/sign_normal"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/overige/silver_bar"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/overige/silver_text"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/overige/skeleton_leather"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/overige/skeleton_skin"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/overige/skeleton_sword"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/overige/smiley"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/overige/snowman"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/overige/social1"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/overige/sportschoenen1"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/overige/spring1"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/overige/steampunk_case"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/overige/trashcan_top"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/overige/tropischeeter1"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/overige/unlucky1"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/overige/vending_machine"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/overige/vendingbag"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/overige/vergrootglas1"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/overige/verkeersbord_c1"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/overige/verkeersbord_c2"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/overige/verkeersbord_c3"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/overige/verkeersbord_c6"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/overige/verkeersbord_e1"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/overige/verkeersbord_e4"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/overige/verkeersbord_j16"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/overige/verkeersbord_l2"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/overige/wandelschoen1"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/overige/watch_background"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/overige/weapon_a"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/overige/weapon_b"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/overige/weapon_c"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/overige/weapon_d"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/overige/weapon_e"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/overige/wool_colored_gold"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/overige/zebra"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/overige/zijs"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/schilderijen/painting-1"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/schilderijen/painting-10"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/schilderijen/painting-11"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/schilderijen/painting-12"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/schilderijen/painting-13"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/schilderijen/painting-14"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/schilderijen/painting-15"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/schilderijen/painting-16"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/schilderijen/painting-17"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/schilderijen/painting-19"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/schilderijen/painting-2"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/schilderijen/painting-20"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/schilderijen/painting-21"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/schilderijen/painting-22"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/schilderijen/painting-23"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/schilderijen/painting-24"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/schilderijen/painting-25"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/schilderijen/painting-26"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/schilderijen/painting-27"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/schilderijen/painting-3"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/schilderijen/painting-4"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/schilderijen/painting-5"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/schilderijen/painting-6"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/schilderijen/painting-6yrmt"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/schilderijen/painting-7"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/schilderijen/painting-8"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/schilderijen/painting-9"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/schilderijen/painting-brownciosb"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/schilderijen/painting-brug"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/schilderijen/painting-butterfly"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/schilderijen/painting-catsparty"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/schilderijen/painting-chaotic"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/schilderijen/painting-colors"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/schilderijen/painting-ddgkingdomblackandwhitenft"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/schilderijen/painting-ddgkingdomnft"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/schilderijen/painting-ddgkingdompurplegreennft"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/schilderijen/painting-ddgkingdomredbluenft"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/schilderijen/painting-ddgkingdomyellowbluenft"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/schilderijen/painting-desire"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/schilderijen/painting-disney"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/schilderijen/painting-doggo"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/schilderijen/painting-f1"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/schilderijen/painting-freespirit"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/schilderijen/painting-galaxynight"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/schilderijen/painting-gekleurdepoes"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/schilderijen/painting-heads"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/schilderijen/painting-jack"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/schilderijen/painting-katenmuis"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/schilderijen/painting-krijger"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/schilderijen/painting-motor"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/schilderijen/painting-nightvision"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/schilderijen/painting-oceanbliss"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/schilderijen/painting-olifant"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/schilderijen/painting-paard"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/schilderijen/painting-poes"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/schilderijen/painting-pokemon"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/schilderijen/painting-scarface"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/schilderijen/painting-shadow"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/schilderijen/painting-skybird"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/schilderijen/painting-snowbird"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/schilderijen/painting-snowtijger"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/schilderijen/painting-stickyfingers"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/schilderijen/painting-sunshinegirl"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/schilderijen/painting-timetosavetheday"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/schilderijen/painting-tweeluik"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/schilderijen/painting-uil"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/schilderijen/painting-vis"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/schilderijen/painting-wolf"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/schilderijen/silentaap"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/skins/benderdt_skin"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/skins/danny026_skin"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/skins/dennisv96_skin"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/skins/duffy_skin"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/skins/dusdavid_skin"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/skins/golden_dusdavid_skin"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/skins/kerstman_skin"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/skins/marnickur_skin"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/skins/myreclypsa_skin"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/skins/myreleios_skin"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/skins/paashaas"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/skins/rotjochie_skin"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/skins/shanyrria_skin"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/skins/skin_cow"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/skins/skin_sheep"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/skins/the_wiz76_skin"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/skins/timewalk_skin"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/skins/whoams_skin"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/skins/woodytoystory_skin"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/standbeelden/5qp"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/standbeelden/alex1000gamer"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/standbeelden/alex1000gamerdiamond"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/standbeelden/alwaysmelvinn"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/standbeelden/baasbas320standbeeldgrootdiamond"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/standbeelden/benderdtstandbeeld"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/standbeelden/bigpapa255"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/standbeelden/boerenpummeldiamond"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/standbeelden/brownciosbstandbeeldgroot"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/standbeelden/brownciosbstandbeeldgrootdiamond"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/standbeelden/bruceewaynestandbeeldgroot"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/standbeelden/caleuche"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/standbeelden/claudia17"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/standbeelden/corcie"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/standbeelden/corciediamond"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/standbeelden/corciestandbeeldgroot"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/standbeelden/daanhollandstandbeeldgroot"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/standbeelden/danny026"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/standbeelden/danny026diamond"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/standbeelden/danny026standbeeld"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/standbeelden/daphnetigerdiamond"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/standbeelden/dariojearn"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/standbeelden/dimitrieeeee"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/standbeelden/dreamgirl00diamond"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/standbeelden/dronkiee"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/standbeelden/dropfayterstandbeeld"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/standbeelden/dtclej"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/standbeelden/dtclejdiamond"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/standbeelden/dtclejstandbeeldgrootdiamond"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/standbeelden/duncan78"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/standbeelden/duncan78diamond"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/standbeelden/dusdavidstandbeeld"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/standbeelden/fairygirl1984standbeeld"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/standbeelden/gekke_yoshi"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/standbeelden/gekkenoahhdiamond"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/standbeelden/gerampje"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/standbeelden/gewoonjorisstandbeeld"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/standbeelden/gwoonsvendiamond"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/standbeelden/itsagame"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/standbeelden/itsdeppy"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/standbeelden/itsgekkiex"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/standbeelden/jarigamezzstandbeeld"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/standbeelden/jasper2502"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/standbeelden/jensklmstandbeeldgroot"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/standbeelden/jobover_nl"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/standbeelden/jorng"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/standbeelden/jorngdiamond"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/standbeelden/justchaxstandbeeld"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/standbeelden/kamopaastandbeeld"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/standbeelden/kerstmanstandbeeld"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/standbeelden/legospel"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/standbeelden/lewisstandbeeld"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/standbeelden/lobbee"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/standbeelden/magentasheep_be"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/standbeelden/magentasheep_bediamond"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/standbeelden/maikeyboystandbeeldgroot"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/standbeelden/maikeyboystandbeeldgrootdiamond"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/standbeelden/meikeddg"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/standbeelden/melizrstandbeeld"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/standbeelden/melizrstandbeeldsilver"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/standbeelden/moederaarde"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/standbeelden/myreclypsastandbeeld"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/standbeelden/ollie0607"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/standbeelden/ottieee"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/standbeelden/p1zz4b0x"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/standbeelden/p1zz4b0xdiamond"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/standbeelden/paultjeafca"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/standbeelden/paultjeafcastandbeeldgroot"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/standbeelden/pimerd"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/standbeelden/pimerddiamond"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/standbeelden/pinguinkobe"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/standbeelden/pithosediamond"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/standbeelden/poolsekoe"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/standbeelden/quandooo"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/standbeelden/quickjr"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/standbeelden/rhaezor"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/standbeelden/rhazorian"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/standbeelden/ricardo321diamond"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/standbeelden/ricardomand"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/standbeelden/sanderdepinguin"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/standbeelden/sandermander20"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/standbeelden/sebasi"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/standbeelden/sebasidiamond"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/standbeelden/shanyrriastandbeeldgrootdiamond"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/standbeelden/snorrie123"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/standbeelden/standbeeld_baasbas320"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/standbeelden/standbeeld_normal_sebasi"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/standbeelden/standbeeld_peersapjuuh"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/standbeelden/standbeeldcascompgroot"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/standbeelden/standbeelddtclejgroot"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/standbeelden/standbeelddusdavidgroot"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/standbeelden/standbeelddylanpoes2groot"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/standbeelden/standbeelditsdeppygroot"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/standbeelden/standbeeldmelizrdiamond"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/standbeelden/standbeeldpefungekkebruce"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/standbeelden/standbeeldrhaezordiamondgroot"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/standbeelden/standbeeldwouterolffengroot"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/standbeelden/statueditisluuk"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/standbeelden/statuemelizrklein"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/standbeelden/stefan_sam"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/standbeelden/stefan_samdiamond"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/standbeelden/tamickey"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/standbeelden/terrormelle"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/standbeelden/timewalkstandbeeld"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/standbeelden/victum"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/standbeelden/whybemaddiamond"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/standbeelden/wiebee"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/standbeelden/wouterolffen"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/standbeelden/wouterolffendiamond"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/standbeelden/xfleurr"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/standbeelden/yaqx"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/standbeelden/yoshistandbeeld"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/standbeelden/zdaan"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/standbeelden/zterapz"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/suitcase"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/vehicle"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/vlagmtcrc"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/zoo_hats"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/zoo_hats2"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:custom/zoo_hats3"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:temp/glazed_terracotta_red"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:temp/kerstkrans_kerstbal"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:temp/kerstkrans_leaves"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:temp/leaves_spruce"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:block/acacia_planks",
+      "sprite": "minecraft:item/block_alias/acacia_planks"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:block/anvil",
+      "sprite": "minecraft:item/block_alias/anvil"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:block/badges/clear",
+      "sprite": "minecraft:item/block_alias/badges/clear"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:block/bed_feet_top",
+      "sprite": "minecraft:item/block_alias/bed_feet_top"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:block/bedrock",
+      "sprite": "minecraft:item/block_alias/bedrock"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:block/black_concrete",
+      "sprite": "minecraft:item/block_alias/black_concrete"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:block/black_terracotta",
+      "sprite": "minecraft:item/block_alias/black_terracotta"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:block/black_wool",
+      "sprite": "minecraft:item/block_alias/black_wool"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:block/blue_terracotta",
+      "sprite": "minecraft:item/block_alias/blue_terracotta"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:block/bone_block_side",
+      "sprite": "minecraft:item/block_alias/bone_block_side"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:block/bone_block_top",
+      "sprite": "minecraft:item/block_alias/bone_block_top"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:block/bookshelf",
+      "sprite": "minecraft:item/block_alias/bookshelf"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:block/brown_terracotta",
+      "sprite": "minecraft:item/block_alias/brown_terracotta"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:block/cauldron_inner",
+      "sprite": "minecraft:item/block_alias/cauldron_inner"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:block/clay",
+      "sprite": "minecraft:item/block_alias/clay"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:block/coal_block",
+      "sprite": "minecraft:item/block_alias/coal_block"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:block/crafting_table_front",
+      "sprite": "minecraft:item/block_alias/crafting_table_front"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:block/cyan_concrete",
+      "sprite": "minecraft:item/block_alias/cyan_concrete"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:block/cyan_terracotta",
+      "sprite": "minecraft:item/block_alias/cyan_terracotta"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:block/dark_oak_planks",
+      "sprite": "minecraft:item/block_alias/dark_oak_planks"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:block/daylight_detector_inverted_top",
+      "sprite": "minecraft:item/block_alias/daylight_detector_inverted_top"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:block/daylight_detector_side",
+      "sprite": "minecraft:item/block_alias/daylight_detector_side"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:block/daylight_detector_top",
+      "sprite": "minecraft:item/block_alias/daylight_detector_top"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:block/diamond_block",
+      "sprite": "minecraft:item/block_alias/diamond_block"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:block/dirt",
+      "sprite": "minecraft:item/block_alias/dirt"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:block/dispenser_front_vertical",
+      "sprite": "minecraft:item/block_alias/dispenser_front_vertical"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:block/e_texture",
+      "sprite": "minecraft:item/block_alias/e_texture"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:block/emerald_block",
+      "sprite": "minecraft:item/block_alias/emerald_block"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:block/fire_0",
+      "sprite": "minecraft:item/block_alias/fire_0"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:block/fire_1",
+      "sprite": "minecraft:item/block_alias/fire_1"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:block/frosted_ice_0",
+      "sprite": "minecraft:item/block_alias/frosted_ice_0"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:block/furnace_top",
+      "sprite": "minecraft:item/block_alias/furnace_top"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:block/gold",
+      "sprite": "minecraft:item/block_alias/gold"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:block/gold_block",
+      "sprite": "minecraft:item/block_alias/gold_block"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:block/gravel",
+      "sprite": "minecraft:item/block_alias/gravel"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:block/gray_stained_glass",
+      "sprite": "minecraft:item/block_alias/gray_stained_glass"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:block/gray_terracotta",
+      "sprite": "minecraft:item/block_alias/gray_terracotta"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:block/green_stained_glass",
+      "sprite": "minecraft:item/block_alias/green_stained_glass"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:block/green_terracotta",
+      "sprite": "minecraft:item/block_alias/green_terracotta"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:block/iron_block",
+      "sprite": "minecraft:item/block_alias/iron_block"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:block/item_frame",
+      "sprite": "minecraft:item/block_alias/item_frame"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:block/lapis_block",
+      "sprite": "minecraft:item/block_alias/lapis_block"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:block/light_blue_terracotta",
+      "sprite": "minecraft:item/block_alias/light_blue_terracotta"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:block/light_gray_concrete",
+      "sprite": "minecraft:item/block_alias/light_gray_concrete"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:block/light_gray_terracotta",
+      "sprite": "minecraft:item/block_alias/light_gray_terracotta"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:block/lime_terracotta",
+      "sprite": "minecraft:item/block_alias/lime_terracotta"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:block/magenta_terracotta",
+      "sprite": "minecraft:item/block_alias/magenta_terracotta"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:block/melon_top",
+      "sprite": "minecraft:item/block_alias/melon_top"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:block/mushroom_block_skin_red",
+      "sprite": "minecraft:item/block_alias/mushroom_block_skin_red"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:block/oak_planks",
+      "sprite": "minecraft:item/block_alias/oak_planks"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:block/observer_back_lit",
+      "sprite": "minecraft:item/block_alias/observer_back_lit"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:block/obsidian",
+      "sprite": "minecraft:item/block_alias/obsidian"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:block/orange_terracotta",
+      "sprite": "minecraft:item/block_alias/orange_terracotta"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:block/particle",
+      "sprite": "minecraft:item/block_alias/particle"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:block/pink_concrete",
+      "sprite": "minecraft:item/block_alias/pink_concrete"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:block/pink_terracotta",
+      "sprite": "minecraft:item/block_alias/pink_terracotta"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:block/polished_andesite",
+      "sprite": "minecraft:item/block_alias/polished_andesite"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:block/prismarine_bricks",
+      "sprite": "minecraft:item/block_alias/prismarine_bricks"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:block/pumpkin_face_on",
+      "sprite": "minecraft:item/block_alias/pumpkin_face_on"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:block/pumpkin_side",
+      "sprite": "minecraft:item/block_alias/pumpkin_side"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:block/purple_glazed_terracotta",
+      "sprite": "minecraft:item/block_alias/purple_glazed_terracotta"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:block/purple_terracotta",
+      "sprite": "minecraft:item/block_alias/purple_terracotta"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:block/quartz_block_bottom",
+      "sprite": "minecraft:item/block_alias/quartz_block_bottom"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:block/quartz_ore",
+      "sprite": "minecraft:item/block_alias/quartz_ore"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:block/red_concrete",
+      "sprite": "minecraft:item/block_alias/red_concrete"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:block/red_glazed_terracotta",
+      "sprite": "minecraft:item/block_alias/red_glazed_terracotta"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:block/red_nether_brick",
+      "sprite": "minecraft:item/block_alias/red_nether_brick"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:block/red_sand",
+      "sprite": "minecraft:item/block_alias/red_sand"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:block/red_terracotta",
+      "sprite": "minecraft:item/block_alias/red_terracotta"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:block/red_wool",
+      "sprite": "minecraft:item/block_alias/red_wool"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:block/redstone_block",
+      "sprite": "minecraft:item/block_alias/redstone_block"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:block/silver_terracotta",
+      "sprite": "minecraft:item/block_alias/silver_terracotta"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:block/smooth_stone",
+      "sprite": "minecraft:item/block_alias/smooth_stone"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:block/snow",
+      "sprite": "minecraft:item/block_alias/snow"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:block/sponge",
+      "sprite": "minecraft:item/block_alias/sponge"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:block/spruce_planks",
+      "sprite": "minecraft:item/block_alias/spruce_planks"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:block/stone",
+      "sprite": "minecraft:item/block_alias/stone"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:block/structure_block",
+      "sprite": "minecraft:item/block_alias/structure_block"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:block/terracotta",
+      "sprite": "minecraft:item/block_alias/terracotta"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:block/texture",
+      "sprite": "minecraft:item/block_alias/texture"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:block/tnt_bottom",
+      "sprite": "minecraft:item/block_alias/tnt_bottom"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:block/tnt_side",
+      "sprite": "minecraft:item/block_alias/tnt_side"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:block/tnt_top",
+      "sprite": "minecraft:item/block_alias/tnt_top"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:block/upgrades/abilitycooldown",
+      "sprite": "minecraft:item/block_alias/upgrades/abilitycooldown"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:block/upgrades/battlefieldgun",
+      "sprite": "minecraft:item/block_alias/upgrades/battlefieldgun"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:block/upgrades/crimineel",
+      "sprite": "minecraft:item/block_alias/upgrades/crimineel"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:block/upgrades/elytrabooster",
+      "sprite": "minecraft:item/block_alias/upgrades/elytrabooster"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:block/upgrades/extrauurloon",
+      "sprite": "minecraft:item/block_alias/upgrades/extrauurloon"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:block/upgrades/featherfalling",
+      "sprite": "minecraft:item/block_alias/upgrades/featherfalling"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:block/upgrades/gold1",
+      "sprite": "minecraft:item/block_alias/upgrades/gold1"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:block/upgrades/gold2",
+      "sprite": "minecraft:item/block_alias/upgrades/gold2"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:block/upgrades/gold3",
+      "sprite": "minecraft:item/block_alias/upgrades/gold3"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:block/upgrades/gold4",
+      "sprite": "minecraft:item/block_alias/upgrades/gold4"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:block/upgrades/gold5",
+      "sprite": "minecraft:item/block_alias/upgrades/gold5"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:block/upgrades/grayshardbooster",
+      "sprite": "minecraft:item/block_alias/upgrades/grayshardbooster"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:block/upgrades/healthboost",
+      "sprite": "minecraft:item/block_alias/upgrades/healthboost"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:block/upgrades/jumpboost",
+      "sprite": "minecraft:item/block_alias/upgrades/jumpboost"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:block/upgrades/koelbox",
+      "sprite": "minecraft:item/block_alias/upgrades/koelbox"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:block/upgrades/kofferuitbreiding",
+      "sprite": "minecraft:item/block_alias/upgrades/kofferuitbreiding"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:block/upgrades/kortingreizen",
+      "sprite": "minecraft:item/block_alias/upgrades/kortingreizen"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:block/upgrades/lobbyxp",
+      "sprite": "minecraft:item/block_alias/upgrades/lobbyxp"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:block/upgrades/lowgravity",
+      "sprite": "minecraft:item/block_alias/upgrades/lowgravity"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:block/upgrades/minderbenzine",
+      "sprite": "minecraft:item/block_alias/upgrades/minderbenzine"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:block/upgrades/minderdrinken",
+      "sprite": "minecraft:item/block_alias/upgrades/minderdrinken"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:block/upgrades/mineboost",
+      "sprite": "minecraft:item/block_alias/upgrades/mineboost"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:block/upgrades/money",
+      "sprite": "minecraft:item/block_alias/upgrades/money"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:block/upgrades/silver1",
+      "sprite": "minecraft:item/block_alias/upgrades/silver1"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:block/upgrades/silver2",
+      "sprite": "minecraft:item/block_alias/upgrades/silver2"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:block/upgrades/silver3",
+      "sprite": "minecraft:item/block_alias/upgrades/silver3"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:block/upgrades/silver4",
+      "sprite": "minecraft:item/block_alias/upgrades/silver4"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:block/upgrades/silver5",
+      "sprite": "minecraft:item/block_alias/upgrades/silver5"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:block/upgrades/speedboost",
+      "sprite": "minecraft:item/block_alias/upgrades/speedboost"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:block/upgrades/travelbypass",
+      "sprite": "minecraft:item/block_alias/upgrades/travelbypass"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:block/upgrades/wapenstokcooldown",
+      "sprite": "minecraft:item/block_alias/upgrades/wapenstokcooldown"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:block/upgrades/waterbreathing",
+      "sprite": "minecraft:item/block_alias/upgrades/waterbreathing"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:block/upgrades/zakkenrollen",
+      "sprite": "minecraft:item/block_alias/upgrades/zakkenrollen"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:block/upgrades/zwemspeed",
+      "sprite": "minecraft:item/block_alias/upgrades/zwemspeed"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:block/wheat_stage3",
+      "sprite": "minecraft:item/block_alias/wheat_stage3"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:block/white_concrete",
+      "sprite": "minecraft:item/block_alias/white_concrete"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:block/white_concrete_powder",
+      "sprite": "minecraft:item/block_alias/white_concrete_powder"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:block/white_terracotta",
+      "sprite": "minecraft:item/block_alias/white_terracotta"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:block/yellow_concrete",
+      "sprite": "minecraft:item/block_alias/yellow_concrete"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:block/yellow_terracotta",
+      "sprite": "minecraft:item/block_alias/yellow_terracotta"
+    }
+  ]
+}

@@ -1,6 +1,6 @@
 {
-  "model" : {
-    "type" : "minecraft:model",
-    "model" : "minecraft:item/custom/wapens/wapens/flamethrower/flamethrower"
+  "model": {
+    "type": "minecraft:model",
+    "model": "minecraft:item/custom/wapens/wapens/flamethrower/flamethrower"
   }
 }

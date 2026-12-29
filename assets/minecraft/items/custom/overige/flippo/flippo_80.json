@@ -1,6 +1,6 @@
 {
-  "model" : {
-    "type" : "minecraft:model",
-    "model" : "minecraft:item/custom/overige/flippo/flippo_80"
+  "model": {
+    "type": "minecraft:model",
+    "model": "minecraft:item/custom/overige/flippo/flippo_80"
   }
 }

@@ -1,6 +1,12 @@
 {
-  "model" : {
-    "type" : "minecraft:model",
-    "model" : "minecraft:item/armor/nethercolor/helmet"
+  "model": {
+    "type": "minecraft:model",
+    "model": "minecraft:item/armor/nethercolor/helmet",
+    "tints": [
+      {
+        "type": "minecraft:dye",
+        "default": -1
+      }
+    ]
   }
 }

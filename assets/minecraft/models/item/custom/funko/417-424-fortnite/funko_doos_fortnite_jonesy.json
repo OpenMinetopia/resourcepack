@@ -1,10 +1,9 @@
 {
-  "credit" : "Team DDG",
-  "parent" : "minecraft:item/custom/funko/417-424-fortnite/funko_doos_fortnite_red_knight",
-  "textures" : {
-    "0" : "minecraft:item/custom/funko/417-424-fortnite/custom/funko/grenade_bol",
-    "1" : "minecraft:item/custom/funko/417-424-fortnite/custom/funko/standaard",
-    "2" : "minecraft:item/custom/funko/417-424-fortnite/doos_jonesy",
-    "particle" : "minecraft:item/custom/funko/417-424-fortnite/custom/funko/jonesy"
+  "parent": "minecraft:item/custom/funko/417-424-fortnite/funko_doos_fortnite_red_knight_v2",
+  "textures": {
+    "0": "minecraft:custom/funko/grenade_bol",
+    "1": "minecraft:custom/funko/standaard",
+    "2": "minecraft:item/custom/funko/417-424-fortnite/doos_jonesy",
+    "particle": "minecraft:custom/funko/jonesy"
   }
 }

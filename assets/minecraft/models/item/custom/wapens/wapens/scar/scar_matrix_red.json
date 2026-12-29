@@ -1,6 +1,7 @@
 {
-  "parent" : "minecraft:item/custom/wapens/wapens/scar/scar_normal",
-  "textures" : {
-    "0" : "minecraft:item/custom/wapens/wapens/scar/scar_matrix_red"
+  "parent": "minecraft:item/custom/wapens/wapens/scar/scar_normal",
+  "textures": {
+    "0": "minecraft:item/custom/wapens/wapens/scar/scar_matrix_red",
+    "particle": "item/custom/wapens/wapens/scar/scar_matrix_red"
   }
 }

@@ -1,6 +1,6 @@
 {
-  "model" : {
-    "type" : "minecraft:model",
-    "model" : "minecraft:item/custom/overige/legendheads/demon/demonlegend"
+  "model": {
+    "type": "minecraft:model",
+    "model": "minecraft:item/custom/overige/legendheads/demon/demonlegend"
   }
 }

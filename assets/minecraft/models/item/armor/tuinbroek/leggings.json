@@ -1,6 +1,7 @@
 {
-  "parent" : "minecraft:item/generated",
-  "textures" : {
-    "layer0" : "minecraft:item/armor/tuinbroek/leggings"
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "minecraft:item/armor/tuinbroek/leggings",
+    "layer1": "minecraft:item/armor/leggings/tuinbroek/tuinbroek_leggings_icon_overlay"
   }
 }

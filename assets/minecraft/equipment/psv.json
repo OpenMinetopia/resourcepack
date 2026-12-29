@@ -1,10 +1,14 @@
 {
-  "layers" : {
-    "humanoid" : [ {
-      "texture" : "minecraft:psv"
-    } ],
-    "humanoid_leggings" : [ {
-      "texture" : "minecraft:psv"
-    } ]
+  "layers": {
+    "humanoid": [
+      {
+        "texture": "minecraft:psv"
+      }
+    ],
+    "humanoid_leggings": [
+      {
+        "texture": "minecraft:psv"
+      }
+    ]
   }
 }

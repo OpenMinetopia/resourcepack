@@ -1,6 +1,6 @@
 {
-  "model" : {
-    "type" : "minecraft:model",
-    "model" : "minecraft:item/custom/overige/caps/ddgpet_pink"
+  "model": {
+    "type": "minecraft:model",
+    "model": "minecraft:item/custom/overige/caps/ddgpet_pink"
   }
 }

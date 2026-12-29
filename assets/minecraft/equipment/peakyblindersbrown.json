@@ -1,0 +1,14 @@
+{
+  "layers": {
+    "humanoid": [
+      {
+        "texture": "minecraft:peakyblindersbrown"
+      }
+    ],
+    "humanoid_leggings": [
+      {
+        "texture": "minecraft:peakyblindersbrown"
+      }
+    ]
+  }
+}

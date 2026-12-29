@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "minecraft:item/armor/full/emotie_setjes/green_purple/green_purple_emotie_helmet_icon"
+  }
+}

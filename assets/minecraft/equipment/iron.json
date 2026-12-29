@@ -1,0 +1,26 @@
+{
+  "layers": {
+    "humanoid": [
+      {
+        "texture": "minecraft:interpol",
+        "dyeable": {
+          "color_when_undyed": -1
+        }
+      },
+      {
+        "texture": "minecraft:interpol"
+      }
+    ],
+    "humanoid_leggings": [
+      {
+        "texture": "minecraft:interpol",
+        "dyeable": {
+          "color_when_undyed": -1
+        }
+      },
+      {
+        "texture": "minecraft:interpol"
+      }
+    ]
+  }
+}

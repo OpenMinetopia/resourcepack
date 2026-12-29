@@ -1,0 +1,14 @@
+{
+  "layers": {
+    "humanoid": [
+      {
+        "texture": "minecraft:stedenset_hollandia"
+      }
+    ],
+    "humanoid_leggings": [
+      {
+        "texture": "minecraft:stedenset_hollandia"
+      }
+    ]
+  }
+}

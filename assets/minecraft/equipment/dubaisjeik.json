@@ -1,10 +1,26 @@
 {
-  "layers" : {
-    "humanoid" : [ {
-      "texture" : "minecraft:dubaisjeik"
-    } ],
-    "humanoid_leggings" : [ {
-      "texture" : "minecraft:dubaisjeik"
-    } ]
+  "layers": {
+    "humanoid": [
+      {
+        "texture": "minecraft:dubaisjeik",
+        "dyeable": {
+          "color_when_undyed": -1
+        }
+      },
+      {
+        "texture": "minecraft:dubaisjeik"
+      }
+    ],
+    "humanoid_leggings": [
+      {
+        "texture": "minecraft:dubaisjeik",
+        "dyeable": {
+          "color_when_undyed": -1
+        }
+      },
+      {
+        "texture": "minecraft:dubaisjeik"
+      }
+    ]
   }
 }

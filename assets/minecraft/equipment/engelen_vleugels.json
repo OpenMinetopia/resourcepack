@@ -1,10 +1,9 @@
 {
-  "layers" : {
-    "humanoid" : [ {
-      "texture" : "minecraft:engelen_vleugels"
-    } ],
-    "humanoid_leggings" : [ {
-      "texture" : "minecraft:engelen_vleugels"
-    } ]
+  "layers": {
+    "wings": [
+      {
+        "texture": "minecraft:engelen_vleugels"
+      }
+    ]
   }
 }

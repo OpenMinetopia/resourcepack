@@ -1,10 +1,14 @@
 {
-  "layers" : {
-    "humanoid" : [ {
-      "texture" : "minecraft:frozen"
-    } ],
-    "humanoid_leggings" : [ {
-      "texture" : "minecraft:frozen"
-    } ]
+  "layers": {
+    "humanoid": [
+      {
+        "texture": "minecraft:frozen"
+      }
+    ],
+    "humanoid_leggings": [
+      {
+        "texture": "minecraft:frozen"
+      }
+    ]
   }
 }

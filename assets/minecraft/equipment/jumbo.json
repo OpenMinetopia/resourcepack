@@ -1,10 +1,14 @@
 {
-  "layers" : {
-    "humanoid" : [ {
-      "texture" : "minecraft:jumbo"
-    } ],
-    "humanoid_leggings" : [ {
-      "texture" : "minecraft:jumbo"
-    } ]
+  "layers": {
+    "humanoid": [
+      {
+        "texture": "minecraft:jumbo"
+      }
+    ],
+    "humanoid_leggings": [
+      {
+        "texture": "minecraft:jumbo"
+      }
+    ]
   }
 }

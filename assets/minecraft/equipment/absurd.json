@@ -1,10 +1,14 @@
 {
-  "layers" : {
-    "humanoid" : [ {
-      "texture" : "minecraft:absurd"
-    } ],
-    "humanoid_leggings" : [ {
-      "texture" : "minecraft:absurd"
-    } ]
+  "layers": {
+    "humanoid": [
+      {
+        "texture": "minecraft:absurd"
+      }
+    ],
+    "humanoid_leggings": [
+      {
+        "texture": "minecraft:absurd"
+      }
+    ]
   }
 }

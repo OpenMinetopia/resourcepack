@@ -1,0 +1,14 @@
+{
+  "layers": {
+    "humanoid": [
+      {
+        "texture": "minecraft:pc_dr_strange"
+      }
+    ],
+    "humanoid_leggings": [
+      {
+        "texture": "minecraft:pc_dr_strange"
+      }
+    ]
+  }
+}

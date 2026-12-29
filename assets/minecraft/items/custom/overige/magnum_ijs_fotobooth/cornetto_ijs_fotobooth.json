@@ -1,6 +1,6 @@
 {
-  "model" : {
-    "type" : "minecraft:model",
-    "model" : "minecraft:item/custom/overige/magnum_ijs_fotobooth/cornetto_ijs_fotobooth"
+  "model": {
+    "type": "minecraft:model",
+    "model": "minecraft:item/custom/overige/magnum_ijs_fotobooth/cornetto_ijs_fotobooth"
   }
 }

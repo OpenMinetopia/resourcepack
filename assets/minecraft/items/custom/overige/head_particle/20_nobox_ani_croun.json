@@ -1,6 +1,6 @@
 {
-  "model" : {
-    "type" : "minecraft:model",
-    "model" : "minecraft:item/custom/overige/head_particle/20_nobox_ani_croun"
+  "model": {
+    "type": "minecraft:model",
+    "model": "minecraft:item/custom/overige/head_particle/20_nobox_ani_croun"
   }
 }

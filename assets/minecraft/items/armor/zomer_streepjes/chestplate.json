@@ -1,6 +1,12 @@
 {
-  "model" : {
-    "type" : "minecraft:model",
-    "model" : "minecraft:item/armor/zomer_streepjes/chestplate"
+  "model": {
+    "type": "minecraft:model",
+    "model": "minecraft:item/armor/zomer_streepjes/chestplate",
+    "tints": [
+      {
+        "type": "minecraft:dye",
+        "default": -1
+      }
+    ]
   }
 }

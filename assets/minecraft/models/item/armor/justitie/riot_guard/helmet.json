@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "minecraft:item/armor/full/justitie/riot_guard/riot_guard_helmet_icon"
+  }
+}

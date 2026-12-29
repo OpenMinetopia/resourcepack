@@ -1,10 +1,14 @@
 {
-  "layers" : {
-    "humanoid" : [ {
-      "texture" : "minecraft:relicdiamondgreen"
-    } ],
-    "humanoid_leggings" : [ {
-      "texture" : "minecraft:relicdiamondgreen"
-    } ]
+  "layers": {
+    "humanoid": [
+      {
+        "texture": "minecraft:relicdiamondgreen"
+      }
+    ],
+    "humanoid_leggings": [
+      {
+        "texture": "minecraft:relicdiamondgreen"
+      }
+    ]
   }
 }

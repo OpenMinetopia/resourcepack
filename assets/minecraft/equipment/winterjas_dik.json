@@ -1,10 +1,12 @@
 {
-  "layers" : {
-    "humanoid" : [ {
-      "texture" : "minecraft:winterjas_dik"
-    } ],
-    "humanoid_leggings" : [ {
-      "texture" : "minecraft:winterjas_dik"
-    } ]
+  "layers": {
+    "humanoid": [
+      {
+        "texture": "minecraft:winterjas_dik",
+        "dyeable": {
+          "color_when_undyed": -1
+        }
+      }
+    ]
   }
 }

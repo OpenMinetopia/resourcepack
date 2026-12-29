@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/custom/3.0/fishingrods/fishing_rod_magma",
+  "textures": {
+    "layer0": "minecraft:item/custom/3.0/fishingrods/fishing_rod_cast_magma"
+  }
+}

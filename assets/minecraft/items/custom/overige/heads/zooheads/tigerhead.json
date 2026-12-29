@@ -1,6 +1,6 @@
 {
-  "model" : {
-    "type" : "minecraft:model",
-    "model" : "minecraft:item/custom/overige/heads/zooheads/tigerhead"
+  "model": {
+    "type": "minecraft:model",
+    "model": "minecraft:item/custom/overige/heads/zooheads/tigerhead"
   }
 }

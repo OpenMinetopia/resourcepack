@@ -1,0 +1,14 @@
+{
+  "layers": {
+    "humanoid": [
+      {
+        "texture": "minecraft:orange_diamondupgraded"
+      }
+    ],
+    "humanoid_leggings": [
+      {
+        "texture": "minecraft:orange_diamondupgraded"
+      }
+    ]
+  }
+}

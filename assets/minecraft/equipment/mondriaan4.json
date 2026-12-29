@@ -1,10 +1,14 @@
 {
-  "layers" : {
-    "humanoid" : [ {
-      "texture" : "minecraft:mondriaan4"
-    } ],
-    "humanoid_leggings" : [ {
-      "texture" : "minecraft:mondriaan4"
-    } ]
+  "layers": {
+    "humanoid": [
+      {
+        "texture": "minecraft:mondriaan4"
+      }
+    ],
+    "humanoid_leggings": [
+      {
+        "texture": "minecraft:mondriaan4"
+      }
+    ]
   }
 }

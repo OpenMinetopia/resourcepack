@@ -1,10 +1,14 @@
 {
-  "layers" : {
-    "humanoid" : [ {
-      "texture" : "minecraft:pinkglowstone"
-    } ],
-    "humanoid_leggings" : [ {
-      "texture" : "minecraft:pinkglowstone"
-    } ]
+  "layers": {
+    "humanoid": [
+      {
+        "texture": "minecraft:pinkglowstone"
+      }
+    ],
+    "humanoid_leggings": [
+      {
+        "texture": "minecraft:pinkglowstone"
+      }
+    ]
   }
 }

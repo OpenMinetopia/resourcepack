@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:item/custom/wapens/wapens/awg/awg_normal_v2",
+  "textures": {
+    "0": "minecraft:item/custom/wapens/wapens/awg/awg_koningsdag",
+    "particle": "minecraft:item/custom/wapens/wapens/awg/awg_koningsdag"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "layers": {
+    "humanoid": [
+      {
+        "texture": "minecraft:new_eend_black"
+      }
+    ],
+    "humanoid_leggings": [
+      {
+        "texture": "minecraft:new_eend_black"
+      }
+    ]
+  }
+}

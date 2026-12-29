@@ -1,6 +1,7 @@
 {
-    "parent": "custom/items/gokuhair",
-    "textures": {
-  		"texture": "custom/overige/gokupink"
-    }
+  "parent": "minecraft:custom/items/gokuhair",
+  "textures": {
+    "texture": "minecraft:custom/overige/gokupink",
+    "particle": "custom/overige/gokupink"
+  }
 }

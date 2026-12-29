@@ -1,6 +1,7 @@
 {
-  "parent" : "minecraft:item/generated",
-  "textures" : {
-    "layer0" : "minecraft:item/armor/santa/leggings"
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "minecraft:item/armor/santa/leggings",
+    "layer1": "minecraft:item/armor/full/santa/santa_leggings_icon_overlay"
   }
 }

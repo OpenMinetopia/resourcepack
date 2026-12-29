@@ -1,9 +1,9 @@
 {
-  "parent" : "minecraft:item/custom/economie/wapenstokken/knuppels",
-  "textures" : {
-    "0" : "minecraft:block/anvil_base",
-    "1" : "minecraft:block/wool_colored_black",
-    "2" : "minecraft:block/wool_colored_yellow",
-    "particle" : "minecraft:block/anvil_base"
+  "parent": "minecraft:item/custom/economie/wapenstokken/knuppels_v2",
+  "textures": {
+    "0": "minecraft:item/custom/overige/schilderijen/easelnew/anvil_base",
+    "1": "minecraft:item/custom/legacy/blocks/wool_colored_black",
+    "2": "minecraft:item/custom/legacy/blocks/wool_colored_yellow",
+    "particle": "minecraft:item/custom/overige/schilderijen/easelnew/anvil_base"
   }
 }

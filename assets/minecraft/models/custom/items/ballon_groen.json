@@ -1,8 +1,8 @@
 {
-    "parent": "custom/items/ballon_rood",
+  "parent": "minecraft:custom/items/ballon_rood",
   "textures": {
-  	"particle": "custom/overige/ballonrope",
-  	"Rope": "custom/overige/ballonrope",
-  	"ballon": "block/green_terracotta"
-    }
+    "particle": "minecraft:custom/overige/ballonrope",
+    "Rope": "minecraft:custom/overige/ballonrope",
+    "ballon": "minecraft:block/green_terracotta"
+  }
 }

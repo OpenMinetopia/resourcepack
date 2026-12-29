@@ -1,6 +1,6 @@
 {
-  "model" : {
-    "type" : "minecraft:model",
-    "model" : "minecraft:item/custom/overige/gui/gui_black_friday"
+  "model": {
+    "type": "minecraft:model",
+    "model": "minecraft:item/custom/overige/gui/gui_black_friday"
   }
 }

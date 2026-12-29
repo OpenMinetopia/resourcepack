@@ -1,0 +1,14 @@
+{
+  "layers": {
+    "humanoid": [
+      {
+        "texture": "minecraft:politie_spanje_summer"
+      }
+    ],
+    "humanoid_leggings": [
+      {
+        "texture": "minecraft:politie_spanje_summer"
+      }
+    ]
+  }
+}

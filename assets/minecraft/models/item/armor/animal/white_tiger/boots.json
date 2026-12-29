@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "minecraft:item/armor/full/animal/white_tiger/white_tiger_chainmail_boots_icon"
+  }
+}

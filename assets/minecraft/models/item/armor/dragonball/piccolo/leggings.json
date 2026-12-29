@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "minecraft:item/armor/full/dragonball/piccolo/dragon_ball_piccolo_leggings_icon"
+  }
+}

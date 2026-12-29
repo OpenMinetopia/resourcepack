@@ -2,15 +2,13 @@
   "layers": {
     "humanoid": [
       {
-        "texture": "minecraft:shirt_met_bretels"
+        "texture": "minecraft:shirt_met_bretels",
+        "dyeable": {
+          "color_when_undyed": -1
+        }
       },
       {
         "texture": "minecraft:shirt_met_bretels_overlay"
-      }
-    ],
-    "humanoid_leggings": [
-      {
-        "texture": "minecraft:shirt_met_bretels"
       }
     ]
   }

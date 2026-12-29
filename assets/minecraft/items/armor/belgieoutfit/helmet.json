@@ -1,6 +1,12 @@
 {
-  "model" : {
-    "type" : "minecraft:model",
-    "model" : "minecraft:item/armor/belgieoutfit/helmet"
+  "model": {
+    "type": "minecraft:model",
+    "model": "minecraft:item/armor/belgieoutfit/helmet",
+    "tints": [
+      {
+        "type": "minecraft:dye",
+        "default": -1
+      }
+    ]
   }
 }

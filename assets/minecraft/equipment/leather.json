@@ -1,0 +1,26 @@
+{
+  "layers": {
+    "humanoid": [
+      {
+        "texture": "minecraft:leather_2",
+        "dyeable": {
+          "color_when_undyed": -1
+        }
+      },
+      {
+        "texture": "minecraft:leather_overlay_2"
+      }
+    ],
+    "humanoid_leggings": [
+      {
+        "texture": "minecraft:leather_2",
+        "dyeable": {
+          "color_when_undyed": -1
+        }
+      },
+      {
+        "texture": "minecraft:leather_overlay_2"
+      }
+    ]
+  }
+}

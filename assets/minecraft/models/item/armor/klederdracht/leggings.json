@@ -1,6 +1,7 @@
 {
-  "parent" : "minecraft:item/generated",
-  "textures" : {
-    "layer0" : "minecraft:item/armor/klederdracht/leggings"
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "minecraft:item/armor/klederdracht/leggings",
+    "layer1": "minecraft:item/armor/full/klederdracht/klederdracht_leggings"
   }
 }

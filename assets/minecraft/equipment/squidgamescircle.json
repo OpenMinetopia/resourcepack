@@ -1,0 +1,14 @@
+{
+  "layers": {
+    "humanoid": [
+      {
+        "texture": "minecraft:squidgamescircle"
+      }
+    ],
+    "humanoid_leggings": [
+      {
+        "texture": "minecraft:squidgamescircle"
+      }
+    ]
+  }
+}

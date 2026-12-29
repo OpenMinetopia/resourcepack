@@ -1,10 +1,14 @@
 {
-  "layers" : {
-    "humanoid" : [ {
-      "texture" : "minecraft:doctorstrange"
-    } ],
-    "humanoid_leggings" : [ {
-      "texture" : "minecraft:doctorstrange"
-    } ]
+  "layers": {
+    "humanoid": [
+      {
+        "texture": "minecraft:doctorstrange"
+      }
+    ],
+    "humanoid_leggings": [
+      {
+        "texture": "minecraft:doctorstrange"
+      }
+    ]
   }
 }

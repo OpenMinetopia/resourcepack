@@ -1,6 +1,7 @@
 {
-  "parent" : "minecraft:item/generated",
-  "textures" : {
-    "layer0" : "minecraft:item/armor/korteblouse/chestplate"
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "minecraft:item/armor/korteblouse/chestplate",
+    "layer1": "minecraft:item/armor/full/korteblouse/korteblouse_chestplate_overlay"
   }
 }

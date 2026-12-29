@@ -1,6 +1,12 @@
 {
-  "model" : {
-    "type" : "minecraft:model",
-    "model" : "minecraft:item/armor/politienederland/leggings"
+  "model": {
+    "type": "minecraft:model",
+    "model": "minecraft:item/armor/politienederland/leggings",
+    "tints": [
+      {
+        "type": "minecraft:dye",
+        "default": -1
+      }
+    ]
   }
 }

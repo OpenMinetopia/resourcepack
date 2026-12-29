@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "minecraft:item/custom/overige/kledingtokens/epic_1/epic_1"
+  }
+}

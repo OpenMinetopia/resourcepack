@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "minecraft:item/armor/full/nebula/green/nebula_green_diamond_leggings_icon"
+  }
+}

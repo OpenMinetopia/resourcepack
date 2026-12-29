@@ -1,6 +1,6 @@
 {
-  "model" : {
-    "type" : "minecraft:model",
-    "model" : "minecraft:item/custom/overige/schilderijen/nftsquare/paintingnftsquare"
+  "model": {
+    "type": "minecraft:model",
+    "model": "minecraft:item/custom/overige/schilderijen/nftsquare/paintingnftsquare"
   }
 }

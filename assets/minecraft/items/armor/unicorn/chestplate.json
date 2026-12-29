@@ -1,6 +1,6 @@
 {
-  "model" : {
-    "type" : "minecraft:model",
-    "model" : "minecraft:item/armor/unicorn/chestplate"
+  "model": {
+    "type": "minecraft:model",
+    "model": "minecraft:item/armor/unicorn/chestplate"
   }
 }

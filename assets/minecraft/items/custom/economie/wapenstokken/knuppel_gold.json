@@ -1,6 +1,6 @@
 {
-  "model" : {
-    "type" : "minecraft:model",
-    "model" : "minecraft:item/custom/economie/wapenstokken/knuppel_gold"
+  "model": {
+    "type": "minecraft:model",
+    "model": "minecraft:item/custom/economie/wapenstokken/knuppel_gold"
   }
 }

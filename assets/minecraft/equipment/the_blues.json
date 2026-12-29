@@ -1,10 +1,14 @@
 {
-  "layers" : {
-    "humanoid" : [ {
-      "texture" : "minecraft:the_blues"
-    } ],
-    "humanoid_leggings" : [ {
-      "texture" : "minecraft:the_blues"
-    } ]
+  "layers": {
+    "humanoid": [
+      {
+        "texture": "minecraft:the_blues"
+      }
+    ],
+    "humanoid_leggings": [
+      {
+        "texture": "minecraft:the_blues"
+      }
+    ]
   }
 }

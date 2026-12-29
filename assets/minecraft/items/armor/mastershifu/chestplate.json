@@ -1,6 +1,6 @@
 {
-  "model" : {
-    "type" : "minecraft:model",
-    "model" : "minecraft:item/armor/mastershifu/chestplate"
+  "model": {
+    "type": "minecraft:model",
+    "model": "minecraft:item/armor/mastershifu/chestplate"
   }
 }

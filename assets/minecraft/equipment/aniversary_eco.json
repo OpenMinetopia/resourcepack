@@ -1,0 +1,14 @@
+{
+  "layers": {
+    "humanoid": [
+      {
+        "texture": "minecraft:aniversary_eco"
+      }
+    ],
+    "humanoid_leggings": [
+      {
+        "texture": "minecraft:aniversary_eco"
+      }
+    ]
+  }
+}

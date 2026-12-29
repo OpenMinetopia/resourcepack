@@ -1,10 +1,9 @@
 {
-  "layers" : {
-    "humanoid" : [ {
-      "texture" : "minecraft:rudolph_christmas"
-    } ],
-    "humanoid_leggings" : [ {
-      "texture" : "minecraft:rudolph_christmas"
-    } ]
+  "layers": {
+    "humanoid": [
+      {
+        "texture": "minecraft:rudolph_christmas_black_chestplate"
+      }
+    ]
   }
 }

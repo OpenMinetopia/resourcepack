@@ -1,6 +1,6 @@
 {
-  "model" : {
-    "type" : "minecraft:model",
-    "model" : "minecraft:item/armor/halloweenoranjepaars/chestplate"
+  "model": {
+    "type": "minecraft:model",
+    "model": "minecraft:item/armor/halloweenoranjepaars/chestplate"
   }
 }

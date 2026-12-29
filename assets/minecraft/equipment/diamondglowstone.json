@@ -1,10 +1,14 @@
 {
-  "layers" : {
-    "humanoid" : [ {
-      "texture" : "minecraft:diamondglowstone"
-    } ],
-    "humanoid_leggings" : [ {
-      "texture" : "minecraft:diamondglowstone"
-    } ]
+  "layers": {
+    "humanoid": [
+      {
+        "texture": "minecraft:diamondglowstone"
+      }
+    ],
+    "humanoid_leggings": [
+      {
+        "texture": "minecraft:diamondglowstone"
+      }
+    ]
   }
 }

@@ -1,10 +1,14 @@
 {
-  "layers" : {
-    "humanoid" : [ {
-      "texture" : "minecraft:unicorn"
-    } ],
-    "humanoid_leggings" : [ {
-      "texture" : "minecraft:unicorn"
-    } ]
+  "layers": {
+    "humanoid": [
+      {
+        "texture": "minecraft:unicorn"
+      }
+    ],
+    "humanoid_leggings": [
+      {
+        "texture": "minecraft:unicorn"
+      }
+    ]
   }
 }

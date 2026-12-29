@@ -1,6 +1,6 @@
 {
-  "model" : {
-    "type" : "minecraft:model",
-    "model" : "minecraft:item/custom/overige/jaar_signs/jaar_sign_2022"
+  "model": {
+    "type": "minecraft:model",
+    "model": "minecraft:item/custom/overige/jaar_signs/jaar_sign_2022"
   }
 }

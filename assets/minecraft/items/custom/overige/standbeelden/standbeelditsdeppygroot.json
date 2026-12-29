@@ -1,6 +1,6 @@
 {
-  "model" : {
-    "type" : "minecraft:model",
-    "model" : "minecraft:item/custom/overige/standbeelden/standbeelditsdeppygroot"
+  "model": {
+    "type": "minecraft:model",
+    "model": "minecraft:item/custom/overige/standbeelden/standbeelditsdeppygroot"
   }
 }

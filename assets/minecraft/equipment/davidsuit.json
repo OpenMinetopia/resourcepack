@@ -1,10 +1,14 @@
 {
-  "layers" : {
-    "humanoid" : [ {
-      "texture" : "minecraft:davidsuit"
-    } ],
-    "humanoid_leggings" : [ {
-      "texture" : "minecraft:davidsuit"
-    } ]
+  "layers": {
+    "humanoid": [
+      {
+        "texture": "minecraft:davidsuit"
+      }
+    ],
+    "humanoid_leggings": [
+      {
+        "texture": "minecraft:davidsuit"
+      }
+    ]
   }
 }

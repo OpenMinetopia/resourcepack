@@ -1,10 +1,14 @@
 {
-  "layers" : {
-    "humanoid" : [ {
-      "texture" : "minecraft:kuiken"
-    } ],
-    "humanoid_leggings" : [ {
-      "texture" : "minecraft:kuiken"
-    } ]
+  "layers": {
+    "humanoid": [
+      {
+        "texture": "minecraft:kuiken"
+      }
+    ],
+    "humanoid_leggings": [
+      {
+        "texture": "minecraft:kuiken"
+      }
+    ]
   }
 }

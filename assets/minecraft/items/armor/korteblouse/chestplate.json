@@ -1,6 +1,12 @@
 {
-  "model" : {
-    "type" : "minecraft:model",
-    "model" : "minecraft:item/armor/korteblouse/chestplate"
+  "model": {
+    "type": "minecraft:model",
+    "model": "minecraft:item/armor/korteblouse/chestplate",
+    "tints": [
+      {
+        "type": "minecraft:dye",
+        "default": -1
+      }
+    ]
   }
 }

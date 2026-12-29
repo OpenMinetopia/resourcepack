@@ -1,6 +1,6 @@
 {
-  "model" : {
-    "type" : "minecraft:model",
-    "model" : "minecraft:item/custom/funko/113-blaze/funko_pop_big_blaze"
+  "model": {
+    "type": "minecraft:model",
+    "model": "minecraft:item/custom/funko/113-blaze/funko_pop_big_blaze"
   }
 }

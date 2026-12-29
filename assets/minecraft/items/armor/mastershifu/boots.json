@@ -1,6 +1,6 @@
 {
-  "model" : {
-    "type" : "minecraft:model",
-    "model" : "minecraft:item/armor/mastershifu/boots"
+  "model": {
+    "type": "minecraft:model",
+    "model": "minecraft:item/armor/mastershifu/boots"
   }
 }

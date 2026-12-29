@@ -1,0 +1,14 @@
+{
+  "layers": {
+    "humanoid": [
+      {
+        "texture": "minecraft:coal16"
+      }
+    ],
+    "humanoid_leggings": [
+      {
+        "texture": "minecraft:coal16"
+      }
+    ]
+  }
+}

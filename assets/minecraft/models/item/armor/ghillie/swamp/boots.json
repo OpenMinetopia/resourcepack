@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "minecraft:item/armor/full/ghillie/swamp/ghillie_swamp_boots_icon"
+  }
+}

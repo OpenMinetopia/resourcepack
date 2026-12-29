@@ -1,0 +1,22 @@
+{
+  "parent": "minecraft:item/custom/gui/icon_base_v2",
+  "gui_light": "front",
+  "display": {
+    "gui": {
+      "rotation": [
+        0,
+        -180,
+        0
+      ],
+      "translation": [
+        0,
+        0,
+        -0.5
+      ]
+    }
+  },
+  "textures": {
+    "0": "minecraft:item/custom/gui/gray_achivments",
+    "particle": "minecraft:item/custom/gui/gray_achivments"
+  }
+}

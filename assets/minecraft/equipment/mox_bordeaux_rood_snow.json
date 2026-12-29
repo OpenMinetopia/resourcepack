@@ -2,7 +2,10 @@
   "layers": {
     "humanoid": [
       {
-        "texture": "minecraft:mox_bordeaux_rood_snow"
+        "texture": "minecraft:mox_bordeaux_rood_snow",
+        "dyeable": {
+          "color_when_undyed": -1
+        }
       },
       {
         "texture": "minecraft:mox_bordeaux_rood_snow_overlay"
@@ -10,7 +13,10 @@
     ],
     "humanoid_leggings": [
       {
-        "texture": "minecraft:mox_bordeaux_rood_snow"
+        "texture": "minecraft:mox_bordeaux_rood_snow",
+        "dyeable": {
+          "color_when_undyed": -1
+        }
       },
       {
         "texture": "minecraft:mox_bordeaux_rood_snow_overlay"

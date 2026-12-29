@@ -1,6 +1,6 @@
 {
-  "model" : {
-    "type" : "minecraft:model",
-    "model" : "minecraft:item/custom/economie/relics/relictoken/relic_token"
+  "model": {
+    "type": "minecraft:model",
+    "model": "minecraft:item/custom/economie/relics/relictoken/relic_token"
   }
 }

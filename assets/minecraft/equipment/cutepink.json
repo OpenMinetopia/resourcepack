@@ -1,10 +1,14 @@
 {
-  "layers" : {
-    "humanoid" : [ {
-      "texture" : "minecraft:cutepink"
-    } ],
-    "humanoid_leggings" : [ {
-      "texture" : "minecraft:cutepink"
-    } ]
+  "layers": {
+    "humanoid": [
+      {
+        "texture": "minecraft:cutepink"
+      }
+    ],
+    "humanoid_leggings": [
+      {
+        "texture": "minecraft:cutepink"
+      }
+    ]
   }
 }

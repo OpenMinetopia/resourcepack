@@ -1,6 +1,6 @@
 {
-  "model" : {
-    "type" : "minecraft:model",
-    "model" : "minecraft:item/custom/overige/rietje/rietje_head"
+  "model": {
+    "type": "minecraft:model",
+    "model": "minecraft:item/custom/overige/rietje/rietje_head"
   }
 }

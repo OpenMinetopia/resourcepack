@@ -1,6 +1,7 @@
 {
-  "parent" : "minecraft:item/generated",
-  "textures" : {
-    "layer0" : "minecraft:item/armor/politiebelgie/leggings"
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "minecraft:item/armor/full/politiebelgie/politiebelgie_leggings",
+    "layer1": "minecraft:item/armor/full/politiebelgie/politiebelgie_leggings"
   }
 }

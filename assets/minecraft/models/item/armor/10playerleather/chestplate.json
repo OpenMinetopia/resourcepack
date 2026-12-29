@@ -1,6 +1,7 @@
 {
-  "parent" : "minecraft:item/generated",
-  "textures" : {
-    "layer0" : "minecraft:item/armor/10playerleather/chestplate"
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "minecraft:item/armor/10playerleather/chestplate",
+    "layer1": "minecraft:item/armor/full/10playerleather/10playerleather_chestplate_icon_overlay"
   }
 }

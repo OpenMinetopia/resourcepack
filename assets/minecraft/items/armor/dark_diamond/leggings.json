@@ -1,6 +1,6 @@
 {
-  "model" : {
-    "type" : "minecraft:model",
-    "model" : "minecraft:item/armor/dark_diamond/leggings"
+  "model": {
+    "type": "minecraft:model",
+    "model": "minecraft:item/armor/dark_diamond/leggings"
   }
 }

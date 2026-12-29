@@ -1,6 +1,7 @@
 {
-  "parent" : "minecraft:item/generated",
-  "textures" : {
-    "layer0" : "minecraft:item/armor/striped_pyjama/leggings"
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "minecraft:item/armor/striped_pyjama/leggings",
+    "layer1": "minecraft:item/armor/full/striped_pyjama/pyjamas_striped_leggings_icon_overlay"
   }
 }

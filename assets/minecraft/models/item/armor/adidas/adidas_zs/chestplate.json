@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "minecraft:item/armor/full/adidas/adidas_wg/adidas_wg_chestplate_overlay",
+    "layer1": "minecraft:item/armor/full/adidas/adidas_zs/adidas_zs_chestplate_overlay"
+  }
+}

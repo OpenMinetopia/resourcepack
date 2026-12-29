@@ -1,8 +1,8 @@
 {
-    "parent": "block/slab",
-    "textures": {
-        "bottom": "block/black_concrete",
-        "top": "block/black_concrete",
-        "side": "block/black_concrete"
-    }
+  "parent": "minecraft:block/slab",
+  "textures": {
+    "bottom": "minecraft:block/black_concrete",
+    "top": "minecraft:block/black_concrete",
+    "side": "minecraft:block/black_concrete"
+  }
 }

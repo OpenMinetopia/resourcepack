@@ -1,6 +1,6 @@
 {
-  "model" : {
-    "type" : "minecraft:model",
-    "model" : "minecraft:item/custom/funko/839-pastagedrag/funko_doos_pastagedrag"
+  "model": {
+    "type": "minecraft:model",
+    "model": "minecraft:item/custom/funko/839-pastagedrag/funko_doos_pastagedrag"
   }
 }

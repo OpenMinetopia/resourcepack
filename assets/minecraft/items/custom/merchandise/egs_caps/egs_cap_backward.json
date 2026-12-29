@@ -1,6 +1,6 @@
 {
-  "model" : {
-    "type" : "minecraft:model",
-    "model" : "minecraft:item/custom/merchandise/egs_caps/egs_cap_backward"
+  "model": {
+    "type": "minecraft:model",
+    "model": "minecraft:item/custom/merchandise/egs_caps/egs_cap_backward"
   }
 }

@@ -1,10 +1,14 @@
 {
-  "layers" : {
-    "humanoid" : [ {
-      "texture" : "minecraft:valentijn_2024_gear"
-    } ],
-    "humanoid_leggings" : [ {
-      "texture" : "minecraft:valentijn_2024_gear"
-    } ]
+  "layers": {
+    "humanoid": [
+      {
+        "texture": "minecraft:valentijn_2024_gear"
+      }
+    ],
+    "humanoid_leggings": [
+      {
+        "texture": "minecraft:valentijn_2024_gear"
+      }
+    ]
   }
 }

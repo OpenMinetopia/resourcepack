@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "minecraft:item/armor/full/116gear/redstone/redstone16_chestplate_icon"
+  }
+}

@@ -1,6 +1,21 @@
 # OpenMinetopia Resourcepack
 In deze repository zetten we de DusDavidGames Minetopia resourcepack om naar de nieuwste Minecraft-versie. Hierdoor is Optifine niet meer nodig en wordt er gebruikgemaakt van modernere technologieën, zoals **item models** en **custom equipment layers**.
 
+## 🧩 Ondersteunde versies
+Eén zip werkt voor **Minecraft 1.21.4 t/m 26.4**. Optifine is niet nodig. Verschillen tussen versies staan in overlays, die de client zelf kiest (zie `pack.mcmeta`):
+
+| Map | Voor | Inhoud |
+|---|---|---|
+| `assets` | alle versies | De pack zelf |
+| `overlay_pre_1_21_6` | 1.21.4 en 1.21.5 | Oude vorm van het `player_head`-item |
+| `overlay_pre_1_21_11` | 1.21.4 t/m 1.21.10 | `atlases/blocks.json` met alle itemtexturen |
+
+Sinds 1.21.11 hebben items een eigen atlas. Daar moet je op letten:
+- Staat een nieuwe textuur in `textures/item/`, dan hoef je niets te doen.
+- Staat een nieuwe textuur in `textures/custom/`, zet die dan in **beide** atlassen: `assets/minecraft/atlases/items.json` en `overlay_pre_1_21_11/assets/minecraft/atlases/blocks.json`.
+- Alle itemtexturen samen passen net in 8192×8192. Houd nieuwe texturen op maximaal 128×128 (3D-modellen 256×256) en gebruik maten die deelbaar zijn door 16.
+- `textures/unused/` bevat texturen die geen enkel model gebruikt. Die worden niet geladen.
+
 ## 📦 Hoe gebruik je deze resourcepack?
 1. Controleer in de map `/assets/minecraft/items` welk item je wilt aanpassen of toevoegen.
 
@@ -17,7 +32,7 @@ In deze repository zetten we de DusDavidGames Minetopia resourcepack om naar de 
 ```
 
 ## 🛡️ Hoe werkt custom armor?
-Deze resourcepack maakt gebruik van de **equipment layers** geïntroduceerd in **Minecraft 1.21.4** en is **niet compatibel** met oudere versies.
+Deze resourcepack maakt gebruik van de **equipment layers** geïntroduceerd in **Minecraft 1.21.4** en is **niet compatibel** met versies ouder dan 1.21.4.
 
 ### 🧰 Nieuwe custom armor maken:
 

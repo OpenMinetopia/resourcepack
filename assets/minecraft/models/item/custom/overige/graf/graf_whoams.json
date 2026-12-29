@@ -1,7 +1,8 @@
 {
-  "credit" : "Made with Blockbench",
-  "parent" : "minecraft:item/custom/overige/graf/danny_graf",
-  "textures" : {
-    "1" : "minecraft:item/custom/overige/graf/graf_whoams"
+  "credit": "Made with Blockbench",
+  "parent": "minecraft:item/custom/overige/graf/danny_graf",
+  "textures": {
+    "1": "minecraft:item/custom/overige/graf/graf_whoams",
+    "particle": "item/custom/overige/graf/graf_whoams"
   }
 }

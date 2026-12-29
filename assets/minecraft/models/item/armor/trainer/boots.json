@@ -1,6 +1,7 @@
 {
-  "parent" : "minecraft:item/generated",
-  "textures" : {
-    "layer0" : "minecraft:item/armor/trainer/boots"
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "minecraft:item/armor/trainer/boots",
+    "layer1": "minecraft:item/armor/full/trainer/trainer_boots_overlay"
   }
 }

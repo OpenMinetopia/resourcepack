@@ -1,10 +1,8 @@
 {
-  "parent" : "minecraft:item/custom/overige/standbeelden/statuemelizrklein",
-  "credit" : "Made with Blockbench",
-  "texture_size" : [ 64, 64 ],
-  "textures" : {
-    "0" : "minecraft:item/custom/overige/standbeelden/custom/standbeelden/stefan_sam",
-    "1" : "minecraft:block/furnace_top",
-    "particle" : "minecraft:block/furnace_top"
+  "parent": "minecraft:item/custom/overige/standbeelden/statuemelizrklein_v2",
+  "textures": {
+    "0": "minecraft:custom/standbeelden/stefan_sam",
+    "1": "minecraft:item/block_alias/furnace_top",
+    "particle": "minecraft:item/block_alias/furnace_top"
   }
 }

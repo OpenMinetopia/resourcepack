@@ -1,0 +1,14 @@
+{
+  "layers": {
+    "humanoid": [
+      {
+        "texture": "minecraft:scarlet_witch"
+      }
+    ],
+    "humanoid_leggings": [
+      {
+        "texture": "minecraft:scarlet_witch"
+      }
+    ]
+  }
+}

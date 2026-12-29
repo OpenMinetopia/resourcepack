@@ -1,6 +1,7 @@
 {
-  "parent" : "minecraft:item/generated",
-  "textures" : {
-    "layer0" : "minecraft:item/armor/trainer/leggings"
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "minecraft:item/armor/trainer/leggings",
+    "layer1": "minecraft:item/armor/full/trainer/trainer_leggings_overlay"
   }
 }

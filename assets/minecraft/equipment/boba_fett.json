@@ -1,0 +1,14 @@
+{
+  "layers": {
+    "humanoid": [
+      {
+        "texture": "minecraft:boba_fett"
+      }
+    ],
+    "humanoid_leggings": [
+      {
+        "texture": "minecraft:boba_fett"
+      }
+    ]
+  }
+}

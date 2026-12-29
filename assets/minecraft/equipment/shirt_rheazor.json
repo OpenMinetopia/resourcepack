@@ -1,10 +1,9 @@
 {
-  "layers" : {
-    "humanoid" : [ {
-      "texture" : "minecraft:shirt_rheazor"
-    } ],
-    "humanoid_leggings" : [ {
-      "texture" : "minecraft:shirt_rheazor"
-    } ]
+  "layers": {
+    "humanoid": [
+      {
+        "texture": "minecraft:shirt_rheazor"
+      }
+    ]
   }
 }

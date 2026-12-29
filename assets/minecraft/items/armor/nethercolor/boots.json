@@ -1,6 +1,12 @@
 {
-  "model" : {
-    "type" : "minecraft:model",
-    "model" : "minecraft:item/armor/nethercolor/boots"
+  "model": {
+    "type": "minecraft:model",
+    "model": "minecraft:item/armor/nethercolor/boots",
+    "tints": [
+      {
+        "type": "minecraft:dye",
+        "default": -1
+      }
+    ]
   }
 }

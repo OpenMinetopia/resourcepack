@@ -1,6 +1,12 @@
 {
-  "model" : {
-    "type" : "minecraft:model",
-    "model" : "minecraft:item/armor/superwoman/leggings"
+  "model": {
+    "type": "minecraft:model",
+    "model": "minecraft:item/armor/superwoman/leggings",
+    "tints": [
+      {
+        "type": "minecraft:dye",
+        "default": -1
+      }
+    ]
   }
 }

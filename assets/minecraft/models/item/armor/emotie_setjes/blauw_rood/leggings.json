@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "minecraft:item/armor/full/emotie_setjes/blauw_rood/rood_blauw_emotie_leggings_icon"
+  }
+}

@@ -1,6 +1,6 @@
 {
-  "model" : {
-    "type" : "minecraft:model",
-    "model" : "minecraft:item/custom/overige/plushies/nm_plushie_easter_bunny"
+  "model": {
+    "type": "minecraft:model",
+    "model": "minecraft:item/custom/overige/plushies/nm_plushie_easter_bunny"
   }
 }

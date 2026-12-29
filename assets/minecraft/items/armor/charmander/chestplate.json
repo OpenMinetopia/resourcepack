@@ -1,6 +1,6 @@
 {
-  "model" : {
-    "type" : "minecraft:model",
-    "model" : "minecraft:item/armor/charmander/chestplate"
+  "model": {
+    "type": "minecraft:model",
+    "model": "minecraft:item/armor/charmander/chestplate"
   }
 }

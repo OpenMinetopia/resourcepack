@@ -1,10 +1,14 @@
 {
-  "layers" : {
-    "humanoid" : [ {
-      "texture" : "minecraft:new_toothless"
-    } ],
-    "humanoid_leggings" : [ {
-      "texture" : "minecraft:new_toothless"
-    } ]
+  "layers": {
+    "humanoid": [
+      {
+        "texture": "minecraft:new_toothless"
+      }
+    ],
+    "humanoid_leggings": [
+      {
+        "texture": "minecraft:new_toothless"
+      }
+    ]
   }
 }

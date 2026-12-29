@@ -1,6 +1,6 @@
 {
-  "model" : {
-    "type" : "minecraft:model",
-    "model" : "minecraft:item/custom/overige/headitems/trex_blockbench"
+  "model": {
+    "type": "minecraft:model",
+    "model": "minecraft:item/custom/overige/headitems/trex_blockbench"
   }
 }

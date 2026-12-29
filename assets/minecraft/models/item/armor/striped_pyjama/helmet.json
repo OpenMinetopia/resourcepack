@@ -1,6 +1,7 @@
 {
-  "parent" : "minecraft:item/generated",
-  "textures" : {
-    "layer0" : "minecraft:item/armor/striped_pyjama/helmet"
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "minecraft:item/armor/striped_pyjama/helmet",
+    "layer1": "minecraft:item/armor/full/striped_pyjama/pyjamas_striped_helmet_icon_overlay"
   }
 }

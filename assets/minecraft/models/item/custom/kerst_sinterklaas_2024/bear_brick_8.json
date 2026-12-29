@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:item/custom/kerst_sinterklaas_2024/bear_brick_v2",
+  "textures": {
+    "1": "minecraft:item/custom/kerst_sinterklaas_2024/bear_brick_8",
+    "particle": "item/custom/kerst_sinterklaas_2024/bear_brick_8"
+  }
+}

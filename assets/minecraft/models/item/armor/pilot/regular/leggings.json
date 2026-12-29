@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "minecraft:item/armor/full/pilot/regular/regular_pilot_leggings_icon"
+  }
+}

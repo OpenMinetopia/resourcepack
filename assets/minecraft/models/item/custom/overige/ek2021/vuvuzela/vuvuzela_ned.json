@@ -1,10 +1,10 @@
 {
-  "parent" : "minecraft:item/custom/overige/ek2021/vuvuzela/vuvuzela_bel",
-  "textures" : {
-    "0" : "minecraft:block/concrete_black",
-    "1" : "minecraft:block/concrete_red",
-    "2" : "minecraft:block/concrete_white",
-    "3" : "minecraft:block/concrete_blue",
-    "particle" : "minecraft:block/concrete_black"
+  "parent": "minecraft:item/custom/overige/ek2021/vuvuzela/vuvuzela_bel",
+  "textures": {
+    "0": "minecraft:block/black_concrete",
+    "1": "minecraft:block/red_concrete",
+    "2": "minecraft:block/white_concrete",
+    "3": "minecraft:block/blue_concrete",
+    "particle": "minecraft:block/black_concrete"
   }
 }

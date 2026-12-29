@@ -1,6 +1,6 @@
 {
-  "model" : {
-    "type" : "minecraft:model",
-    "model" : "minecraft:item/custom/overige/plushie/cars_master_plushi"
+  "model": {
+    "type": "minecraft:model",
+    "model": "minecraft:item/custom/overige/plushie/cars_master_plushi"
   }
 }

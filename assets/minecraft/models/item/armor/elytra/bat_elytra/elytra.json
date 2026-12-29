@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "minecraft:item/armor/elytra/bat_elytra/bat_elytra_icon"
+  }
+}

@@ -1,6 +1,12 @@
 {
-  "model" : {
-    "type" : "minecraft:model",
-    "model" : "minecraft:item/armor/belgieoutfit/chestplate"
+  "model": {
+    "type": "minecraft:model",
+    "model": "minecraft:item/armor/belgieoutfit/chestplate",
+    "tints": [
+      {
+        "type": "minecraft:dye",
+        "default": -1
+      }
+    ]
   }
 }

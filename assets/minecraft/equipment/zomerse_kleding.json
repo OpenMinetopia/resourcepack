@@ -1,10 +1,12 @@
 {
-  "layers" : {
-    "humanoid" : [ {
-      "texture" : "minecraft:zomerse_kleding"
-    } ],
-    "humanoid_leggings" : [ {
-      "texture" : "minecraft:zomerse_kleding"
-    } ]
+  "layers": {
+    "humanoid": [
+      {
+        "texture": "minecraft:zomerse_kleding",
+        "dyeable": {
+          "color_when_undyed": -1
+        }
+      }
+    ]
   }
 }

@@ -1,6 +1,7 @@
 {
-  "parent" : "minecraft:item/generated",
-  "textures" : {
-    "layer0" : "minecraft:item/armor/santa/chestplate"
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "minecraft:item/armor/santa/chestplate",
+    "layer1": "minecraft:item/armor/full/santa/santa_chestplate_icon_overlay"
   }
 }

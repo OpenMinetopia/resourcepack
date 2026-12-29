@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:item/custom/overige/koffers/mondriaankoffer_v2",
+  "textures": {
+    "0": "minecraft:item/custom/overige/koffers/koning_koffer",
+    "particle": "minecraft:item/custom/overige/koffers/koning_koffer"
+  }
+}

@@ -1,10 +1,14 @@
 {
-  "layers" : {
-    "humanoid" : [ {
-      "texture" : "minecraft:bedrock"
-    } ],
-    "humanoid_leggings" : [ {
-      "texture" : "minecraft:bedrock"
-    } ]
+  "layers": {
+    "humanoid": [
+      {
+        "texture": "minecraft:bedrock"
+      }
+    ],
+    "humanoid_leggings": [
+      {
+        "texture": "minecraft:bedrock"
+      }
+    ]
   }
 }

@@ -1,10 +1,14 @@
 {
-  "layers" : {
-    "humanoid" : [ {
-      "texture" : "minecraft:rhaezorarmy"
-    } ],
-    "humanoid_leggings" : [ {
-      "texture" : "minecraft:rhaezorarmy"
-    } ]
+  "layers": {
+    "humanoid": [
+      {
+        "texture": "minecraft:rhaezorarmy"
+      }
+    ],
+    "humanoid_leggings": [
+      {
+        "texture": "minecraft:rhaezorarmy"
+      }
+    ]
   }
 }

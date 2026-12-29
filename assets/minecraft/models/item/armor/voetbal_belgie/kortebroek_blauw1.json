@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "minecraft:item/armor/full/voetbal_belgie/kortebroek_blauw_icon"
+  }
+}

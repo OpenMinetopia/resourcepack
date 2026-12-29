@@ -1,6 +1,6 @@
 {
-  "model" : {
-    "type" : "minecraft:model",
-    "model" : "minecraft:item/custom/overige/ring/trouw_ring_silver"
+  "model": {
+    "type": "minecraft:model",
+    "model": "minecraft:item/custom/overige/ring/trouw_ring_silver"
   }
 }

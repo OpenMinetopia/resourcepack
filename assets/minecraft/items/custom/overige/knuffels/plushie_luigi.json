@@ -1,6 +1,6 @@
 {
-  "model" : {
-    "type" : "minecraft:model",
-    "model" : "minecraft:item/custom/overige/knuffels/plushie_luigi"
+  "model": {
+    "type": "minecraft:model",
+    "model": "minecraft:item/custom/overige/knuffels/plushie_luigi"
   }
 }

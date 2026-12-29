@@ -1,0 +1,14 @@
+{
+  "layers": {
+    "humanoid": [
+      {
+        "texture": "minecraft:kwek"
+      }
+    ],
+    "humanoid_leggings": [
+      {
+        "texture": "minecraft:kwak"
+      }
+    ]
+  }
+}

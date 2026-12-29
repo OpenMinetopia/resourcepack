@@ -1,6 +1,6 @@
 {
-  "model" : {
-    "type" : "minecraft:model",
-    "model" : "minecraft:item/armor/circlediamondiron/boots"
+  "model": {
+    "type": "minecraft:model",
+    "model": "minecraft:item/armor/circlediamondiron/boots"
   }
 }

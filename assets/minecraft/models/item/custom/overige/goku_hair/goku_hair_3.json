@@ -1,6 +1,7 @@
 {
-  "parent" : "minecraft:item/custom/overige/goku_hair/goku_hair",
-  "textures" : {
-    "1" : "minecraft:item/custom/overige/goku_hair/goku_hair_3"
+  "parent": "minecraft:item/custom/overige/goku_hair/goku_hair",
+  "textures": {
+    "1": "minecraft:item/custom/overige/goku_hair/goku_hair_3",
+    "particle": "item/custom/overige/goku_hair/goku_hair_3"
   }
 }

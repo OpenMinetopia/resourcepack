@@ -1,7 +1,8 @@
 {
-  "credit" : "Made with Blockbench",
-  "parent" : "minecraft:item/custom/wapens/wapens/barrett50_new/barrett50nieuw",
-  "textures" : {
-    "1" : "minecraft:item/custom/wapens/wapens/barrett50_new/barrett50_bolleberen"
+  "credit": "Made with Blockbench",
+  "parent": "minecraft:item/custom/wapens/wapens/barrett50_new/barrett50nieuw",
+  "textures": {
+    "1": "minecraft:item/custom/wapens/wapens/barrett50_new/barrett50_bolleberen",
+    "particle": "item/custom/wapens/wapens/barrett50_new/barrett50_bolleberen"
   }
 }

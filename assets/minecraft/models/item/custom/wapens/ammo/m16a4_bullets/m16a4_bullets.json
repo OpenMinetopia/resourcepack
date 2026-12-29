@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "minecraft:item/custom/wapens/ammo/m16a4_bullets/m16a4_bullets"
+  }
+}

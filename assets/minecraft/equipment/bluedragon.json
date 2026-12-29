@@ -1,10 +1,9 @@
 {
-  "layers" : {
-    "humanoid" : [ {
-      "texture" : "minecraft:bluedragon"
-    } ],
-    "humanoid_leggings" : [ {
-      "texture" : "minecraft:bluedragon"
-    } ]
+  "layers": {
+    "wings": [
+      {
+        "texture": "minecraft:bluedragon"
+      }
+    ]
   }
 }

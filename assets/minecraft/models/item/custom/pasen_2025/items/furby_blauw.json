@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:item/custom/pasen_2025/items/furby",
+  "textures": {
+    "0": "minecraft:item/custom/pasen_2025/items/furby_blauw",
+    "particle": "minecraft:item/custom/pasen_2025/items/furby_blauw"
+  }
+}

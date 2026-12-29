@@ -1,6 +1,6 @@
 {
-  "model" : {
-    "type" : "minecraft:model",
-    "model" : "minecraft:item/custom/funko/10-malino/funko_pop_malino"
+  "model": {
+    "type": "minecraft:model",
+    "model": "minecraft:item/custom/funko/10-malino/funko_pop_malino"
   }
 }

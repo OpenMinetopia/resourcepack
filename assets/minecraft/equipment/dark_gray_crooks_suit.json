@@ -1,0 +1,14 @@
+{
+  "layers": {
+    "humanoid": [
+      {
+        "texture": "minecraft:dark_gray_crooks_suit"
+      }
+    ],
+    "humanoid_leggings": [
+      {
+        "texture": "minecraft:dark_gray_crooks_suit"
+      }
+    ]
+  }
+}

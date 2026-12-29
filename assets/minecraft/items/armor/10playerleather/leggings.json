@@ -1,6 +1,12 @@
 {
-  "model" : {
-    "type" : "minecraft:model",
-    "model" : "minecraft:item/armor/10playerleather/leggings"
+  "model": {
+    "type": "minecraft:model",
+    "model": "minecraft:item/armor/10playerleather/leggings",
+    "tints": [
+      {
+        "type": "minecraft:dye",
+        "default": -1
+      }
+    ]
   }
 }

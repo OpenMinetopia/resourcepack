@@ -1,6 +1,6 @@
 {
-  "model" : {
-    "type" : "minecraft:model",
-    "model" : "minecraft:item/armor/dirk/leggings"
+  "model": {
+    "type": "minecraft:model",
+    "model": "minecraft:item/armor/dirk/leggings"
   }
 }

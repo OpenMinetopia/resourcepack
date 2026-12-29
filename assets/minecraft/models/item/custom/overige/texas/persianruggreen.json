@@ -1,7 +1,7 @@
 {
-  "parent" : "minecraft:item/custom/overige/texas/persianrug",
-  "textures" : {
-    "1" : "minecraft:item/custom/overige/texas/persianruggreen",
-    "particle" : "minecraft:item/custom/overige/texas/persianruggreen"
+  "parent": "minecraft:item/custom/overige/texas/persianrug",
+  "textures": {
+    "1": "minecraft:item/custom/overige/texas/persianruggreen",
+    "particle": "minecraft:item/custom/overige/texas/persianruggreen"
   }
 }

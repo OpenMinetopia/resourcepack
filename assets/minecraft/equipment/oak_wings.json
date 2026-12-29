@@ -1,10 +1,9 @@
 {
-  "layers" : {
-    "humanoid" : [ {
-      "texture" : "minecraft:oak_wings"
-    } ],
-    "humanoid_leggings" : [ {
-      "texture" : "minecraft:oak_wings"
-    } ]
+  "layers": {
+    "wings": [
+      {
+        "texture": "minecraft:oak_wings"
+      }
+    ]
   }
 }

@@ -1,0 +1,14 @@
+{
+  "layers": {
+    "humanoid": [
+      {
+        "texture": "minecraft:new_katara"
+      }
+    ],
+    "humanoid_leggings": [
+      {
+        "texture": "minecraft:new_katara"
+      }
+    ]
+  }
+}

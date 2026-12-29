@@ -1,10 +1,14 @@
 {
-  "layers" : {
-    "humanoid" : [ {
-      "texture" : "minecraft:patrick"
-    } ],
-    "humanoid_leggings" : [ {
-      "texture" : "minecraft:patrick"
-    } ]
+  "layers": {
+    "humanoid": [
+      {
+        "texture": "minecraft:patrick"
+      }
+    ],
+    "humanoid_leggings": [
+      {
+        "texture": "minecraft:patrick"
+      }
+    ]
   }
 }

@@ -1,6 +1,6 @@
 {
-  "model" : {
-    "type" : "minecraft:model",
-    "model" : "minecraft:item/armor/foggy_blue/leggings"
+  "model": {
+    "type": "minecraft:model",
+    "model": "minecraft:item/armor/foggy_blue/leggings"
   }
 }

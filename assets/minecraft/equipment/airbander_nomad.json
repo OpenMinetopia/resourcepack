@@ -1,10 +1,14 @@
 {
-  "layers" : {
-    "humanoid" : [ {
-      "texture" : "minecraft:airbander_nomad"
-    } ],
-    "humanoid_leggings" : [ {
-      "texture" : "minecraft:airbander_nomad"
-    } ]
+  "layers": {
+    "humanoid": [
+      {
+        "texture": "minecraft:airbander_nomad"
+      }
+    ],
+    "humanoid_leggings": [
+      {
+        "texture": "minecraft:airbander_nomad"
+      }
+    ]
   }
 }

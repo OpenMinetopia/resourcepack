@@ -1,10 +1,14 @@
 {
-  "layers" : {
-    "humanoid" : [ {
-      "texture" : "minecraft:henchmanpump"
-    } ],
-    "humanoid_leggings" : [ {
-      "texture" : "minecraft:henchmanpump"
-    } ]
+  "layers": {
+    "humanoid": [
+      {
+        "texture": "minecraft:henchmanpump"
+      }
+    ],
+    "humanoid_leggings": [
+      {
+        "texture": "minecraft:henchmanpump"
+      }
+    ]
   }
 }

@@ -1,6 +1,7 @@
 {
-  "parent" : "minecraft:item/generated",
-  "textures" : {
-    "layer0" : "minecraft:item/armor/highsneaker/boots"
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "minecraft:item/armor/highsneaker/boots",
+    "layer1": "minecraft:item/armor/boots/highsneaker/highsneaker_icon_overlay"
   }
 }

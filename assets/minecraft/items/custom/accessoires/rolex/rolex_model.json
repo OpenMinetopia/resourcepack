@@ -1,6 +1,6 @@
 {
-  "model" : {
-    "type" : "minecraft:model",
-    "model" : "minecraft:item/custom/accessoires/rolex/rolex_model"
+  "model": {
+    "type": "minecraft:model",
+    "model": "minecraft:item/custom/accessoires/rolex/rolex_model"
   }
 }

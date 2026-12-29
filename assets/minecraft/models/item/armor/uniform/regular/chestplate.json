@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "minecraft:item/armor/full/uniform/regular/uniform_regular_chestplate_icon"
+  }
+}

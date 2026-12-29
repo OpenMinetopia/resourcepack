@@ -1,6 +1,6 @@
 {
-  "model" : {
-    "type" : "minecraft:model",
-    "model" : "minecraft:item/custom/gui/skin_doll"
+  "model": {
+    "type": "minecraft:model",
+    "model": "minecraft:item/custom/gui/skin_doll"
   }
 }

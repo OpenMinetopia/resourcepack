@@ -1,6 +1,6 @@
 {
-  "model" : {
-    "type" : "minecraft:model",
-    "model" : "minecraft:item/custom/overige/reclame_bord/reclamebord_delftsblauw"
+  "model": {
+    "type": "minecraft:model",
+    "model": "minecraft:item/custom/overige/reclame_bord/reclamebord_delftsblauw"
   }
 }

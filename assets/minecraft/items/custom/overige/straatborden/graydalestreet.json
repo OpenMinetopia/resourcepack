@@ -1,6 +1,6 @@
 {
-  "model" : {
-    "type" : "minecraft:model",
-    "model" : "minecraft:item/custom/overige/straatborden/graydalestreet"
+  "model": {
+    "type": "minecraft:model",
+    "model": "minecraft:item/custom/overige/straatborden/graydalestreet"
   }
 }

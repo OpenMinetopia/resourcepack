@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:item/custom/overige/pistonheads/pistonhead_v2",
+  "textures": {
+    "6": "minecraft:item/custom/overige/pistonheads/sanderdepinguinpiston",
+    "particle": "item/custom/overige/pistonheads/sanderdepinguinpiston"
+  }
+}

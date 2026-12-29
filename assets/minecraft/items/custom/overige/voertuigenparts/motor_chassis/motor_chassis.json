@@ -1,6 +1,6 @@
 {
-  "model" : {
-    "type" : "minecraft:model",
-    "model" : "minecraft:item/custom/overige/voertuigenparts/motor_chassis/motor_chassis"
+  "model": {
+    "type": "minecraft:model",
+    "model": "minecraft:item/custom/overige/voertuigenparts/motor_chassis/motor_chassis"
   }
 }

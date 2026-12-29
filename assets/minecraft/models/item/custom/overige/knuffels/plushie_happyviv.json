@@ -1,7 +1,8 @@
 {
-  "credit" : "Made with Blockbench",
-  "parent" : "minecraft:item/custom/overige/knuffels/plushie_danny",
-  "textures" : {
-    "3" : "minecraft:item/custom/overige/knuffels/happyviv"
+  "credit": "Made with Blockbench",
+  "parent": "minecraft:item/custom/overige/knuffels/plushie_danny",
+  "textures": {
+    "3": "minecraft:item/custom/overige/knuffels/happyviv",
+    "particle": "item/custom/overige/knuffels/happyviv"
   }
 }

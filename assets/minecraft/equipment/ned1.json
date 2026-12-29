@@ -1,0 +1,14 @@
+{
+  "layers": {
+    "humanoid": [
+      {
+        "texture": "minecraft:ned1"
+      }
+    ],
+    "humanoid_leggings": [
+      {
+        "texture": "minecraft:ned1"
+      }
+    ]
+  }
+}

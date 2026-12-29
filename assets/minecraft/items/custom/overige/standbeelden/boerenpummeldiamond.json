@@ -1,6 +1,6 @@
 {
-  "model" : {
-    "type" : "minecraft:model",
-    "model" : "minecraft:item/custom/overige/standbeelden/boerenpummeldiamond"
+  "model": {
+    "type": "minecraft:model",
+    "model": "minecraft:item/custom/overige/standbeelden/boerenpummeldiamond"
   }
 }

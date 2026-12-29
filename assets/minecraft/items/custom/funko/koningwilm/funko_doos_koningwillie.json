@@ -1,6 +1,6 @@
 {
-  "model" : {
-    "type" : "minecraft:model",
-    "model" : "minecraft:item/custom/funko/koningwilm/funko_doos_koningwillie"
+  "model": {
+    "type": "minecraft:model",
+    "model": "minecraft:item/custom/funko/koningwilm/funko_doos_koningwillie"
   }
 }

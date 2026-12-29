@@ -1,6 +1,7 @@
 {
-  "parent" : "minecraft:item/custom/overige/pistonheads/pistonhead",
-  "textures" : {
-    "6" : "minecraft:item/custom/overige/pistonheads/trumpstanlpiston"
+  "parent": "minecraft:item/custom/overige/pistonheads/pistonhead",
+  "textures": {
+    "6": "minecraft:item/custom/overige/pistonheads/trumpstanlpiston",
+    "particle": "item/custom/overige/pistonheads/trumpstanlpiston"
   }
 }

@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/custom/3.0/fishingrods/emerald_fishing_rod",
+  "textures": {
+    "layer0": "minecraft:item/custom/3.0/fishingrods/emerald_fishing_rod_cast"
+  }
+}

@@ -1,10 +1,14 @@
 {
-  "layers" : {
-    "humanoid" : [ {
-      "texture" : "minecraft:gold16"
-    } ],
-    "humanoid_leggings" : [ {
-      "texture" : "minecraft:gold16"
-    } ]
+  "layers": {
+    "humanoid": [
+      {
+        "texture": "minecraft:gold16"
+      }
+    ],
+    "humanoid_leggings": [
+      {
+        "texture": "minecraft:gold16"
+      }
+    ]
   }
 }

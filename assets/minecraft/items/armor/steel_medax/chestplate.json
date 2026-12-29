@@ -1,6 +1,12 @@
 {
-  "model" : {
-    "type" : "minecraft:model",
-    "model" : "minecraft:item/armor/steel_medax/chestplate"
+  "model": {
+    "type": "minecraft:model",
+    "model": "minecraft:item/armor/steel_medax/chestplate",
+    "tints": [
+      {
+        "type": "minecraft:dye",
+        "default": -1
+      }
+    ]
   }
 }

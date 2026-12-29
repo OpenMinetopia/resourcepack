@@ -1,0 +1,14 @@
+{
+  "layers": {
+    "humanoid": [
+      {
+        "texture": "minecraft:chewbecca"
+      }
+    ],
+    "humanoid_leggings": [
+      {
+        "texture": "minecraft:chewbecca"
+      }
+    ]
+  }
+}

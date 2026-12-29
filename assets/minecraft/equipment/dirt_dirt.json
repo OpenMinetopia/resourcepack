@@ -1,0 +1,14 @@
+{
+  "layers": {
+    "humanoid": [
+      {
+        "texture": "minecraft:dirt_dirt"
+      }
+    ],
+    "humanoid_leggings": [
+      {
+        "texture": "minecraft:dirt_dirt"
+      }
+    ]
+  }
+}

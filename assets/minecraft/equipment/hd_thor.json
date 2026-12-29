@@ -1,0 +1,14 @@
+{
+  "layers": {
+    "humanoid": [
+      {
+        "texture": "minecraft:hd_thor"
+      }
+    ],
+    "humanoid_leggings": [
+      {
+        "texture": "minecraft:thor"
+      }
+    ]
+  }
+}

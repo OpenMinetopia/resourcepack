@@ -1,6 +1,6 @@
 {
-  "model" : {
-    "type" : "minecraft:model",
-    "model" : "minecraft:item/custom/overige/trophies/canary/trophie_canary_bronze"
+  "model": {
+    "type": "minecraft:model",
+    "model": "minecraft:item/custom/overige/trophies/canary/trophie_canary_bronze"
   }
 }

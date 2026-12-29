@@ -1,6 +1,6 @@
 {
-  "model" : {
-    "type" : "minecraft:model",
-    "model" : "minecraft:item/custom/economie/relics/relic_horloge/relic_horloge"
+  "model": {
+    "type": "minecraft:model",
+    "model": "minecraft:item/custom/economie/relics/relic_horloge/relic_horloge"
   }
 }

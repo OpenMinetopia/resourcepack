@@ -1,0 +1,14 @@
+{
+  "layers": {
+    "humanoid": [
+      {
+        "texture": "minecraft:regular_captain"
+      }
+    ],
+    "humanoid_leggings": [
+      {
+        "texture": "minecraft:regular_captain"
+      }
+    ]
+  }
+}

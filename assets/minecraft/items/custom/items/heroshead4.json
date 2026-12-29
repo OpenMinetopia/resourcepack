@@ -1,6 +1,6 @@
 {
-  "model" : {
-    "type" : "minecraft:model",
-    "model" : "minecraft:item/custom/items/heroshead4"
+  "model": {
+    "type": "minecraft:model",
+    "model": "minecraft:item/custom/items/heroshead4"
   }
 }

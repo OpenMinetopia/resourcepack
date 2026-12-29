@@ -1,7 +1,8 @@
 {
-  "parent" : "minecraft:item/custom/overige/watches/2/watchmetlijn",
-  "textures" : {
-    "2" : "minecraft:item/custom/overige/watches/2/tagheuermercedes",
-    "3" : "minecraft:item/custom/overige/watches/2/tagheuermercedes2"
+  "parent": "minecraft:item/custom/overige/watches/2/watchmetlijn",
+  "textures": {
+    "2": "minecraft:item/custom/overige/watches/2/tagheuermercedes",
+    "3": "minecraft:item/custom/overige/watches/2/tagheuermercedes2",
+    "particle": "item/custom/overige/watches/2/tagheuermercedes2"
   }
 }

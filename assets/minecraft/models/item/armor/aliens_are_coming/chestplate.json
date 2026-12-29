@@ -1,6 +1,7 @@
 {
-  "parent" : "minecraft:item/generated",
-  "textures" : {
-    "layer0" : "minecraft:item/armor/aliens_are_coming/chestplate"
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "minecraft:item/armor/full/aliens_are_coming/ailens_are_coming_chestplate_color_icon",
+    "layer1": "minecraft:item/armor/full/aliens_are_coming/ailens_are_coming_chestplate_color_icon_overlay"
   }
 }

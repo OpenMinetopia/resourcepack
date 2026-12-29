@@ -2,15 +2,13 @@
   "layers": {
     "humanoid": [
       {
-        "texture": "minecraft:shirt_met_stropdas"
+        "texture": "minecraft:shirt_met_stropdas",
+        "dyeable": {
+          "color_when_undyed": -1
+        }
       },
       {
         "texture": "minecraft:shirt_met_stropdas_overlay"
-      }
-    ],
-    "humanoid_leggings": [
-      {
-        "texture": "minecraft:shirt_met_stropdas"
       }
     ]
   }

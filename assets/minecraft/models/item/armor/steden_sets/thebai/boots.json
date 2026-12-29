@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "minecraft:item/armor/full/steden_sets/thebai/stedenset_thebai_boots_icon"
+  }
+}

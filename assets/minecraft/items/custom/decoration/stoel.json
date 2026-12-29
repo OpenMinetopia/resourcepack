@@ -1,6 +1,6 @@
 {
-  "model" : {
-    "type" : "minecraft:model",
-    "model" : "minecraft:item/custom/decoration/stoel"
+  "model": {
+    "type": "minecraft:model",
+    "model": "minecraft:item/custom/decoration/stoel"
   }
 }

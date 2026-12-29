@@ -1,10 +1,14 @@
 {
-  "layers" : {
-    "humanoid" : [ {
-      "texture" : "minecraft:relicorange"
-    } ],
-    "humanoid_leggings" : [ {
-      "texture" : "minecraft:relicorange"
-    } ]
+  "layers": {
+    "humanoid": [
+      {
+        "texture": "minecraft:relicorange"
+      }
+    ],
+    "humanoid_leggings": [
+      {
+        "texture": "minecraft:relicorange"
+      }
+    ]
   }
 }

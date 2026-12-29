@@ -1,6 +1,12 @@
 {
-  "model" : {
-    "type" : "minecraft:model",
-    "model" : "minecraft:item/armor/spiderman/leggings"
+  "model": {
+    "type": "minecraft:model",
+    "model": "minecraft:item/armor/spiderman/leggings",
+    "tints": [
+      {
+        "type": "minecraft:dye",
+        "default": -1
+      }
+    ]
   }
 }

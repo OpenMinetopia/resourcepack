@@ -1,10 +1,14 @@
 {
-  "layers" : {
-    "humanoid" : [ {
-      "texture" : "minecraft:amongus"
-    } ],
-    "humanoid_leggings" : [ {
-      "texture" : "minecraft:amongus"
-    } ]
+  "layers": {
+    "humanoid": [
+      {
+        "texture": "minecraft:amongus"
+      }
+    ],
+    "humanoid_leggings": [
+      {
+        "texture": "minecraft:amongus"
+      }
+    ]
   }
 }

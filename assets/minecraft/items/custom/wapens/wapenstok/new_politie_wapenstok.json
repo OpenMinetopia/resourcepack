@@ -1,6 +1,6 @@
 {
-  "model" : {
-    "type" : "minecraft:model",
-    "model" : "minecraft:item/custom/wapens/wapenstok/new_politie_wapenstok"
+  "model": {
+    "type": "minecraft:model",
+    "model": "minecraft:item/custom/wapens/wapenstok/new_politie_wapenstok"
   }
 }

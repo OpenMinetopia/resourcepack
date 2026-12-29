@@ -1,6 +1,12 @@
 {
-  "model" : {
-    "type" : "minecraft:model",
-    "model" : "minecraft:item/armor/frankenstein/boots"
+  "model": {
+    "type": "minecraft:model",
+    "model": "minecraft:item/armor/frankenstein/boots",
+    "tints": [
+      {
+        "type": "minecraft:dye",
+        "default": -1
+      }
+    ]
   }
 }

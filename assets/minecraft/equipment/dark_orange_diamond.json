@@ -1,10 +1,14 @@
 {
-  "layers" : {
-    "humanoid" : [ {
-      "texture" : "minecraft:dark_orange_diamond"
-    } ],
-    "humanoid_leggings" : [ {
-      "texture" : "minecraft:dark_orange_diamond"
-    } ]
+  "layers": {
+    "humanoid": [
+      {
+        "texture": "minecraft:dark_orange_diamond"
+      }
+    ],
+    "humanoid_leggings": [
+      {
+        "texture": "minecraft:dark_orange_diamond"
+      }
+    ]
   }
 }

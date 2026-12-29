@@ -1,10 +1,26 @@
 {
-  "layers" : {
-    "humanoid" : [ {
-      "texture" : "minecraft:superwoman"
-    } ],
-    "humanoid_leggings" : [ {
-      "texture" : "minecraft:superwoman"
-    } ]
+  "layers": {
+    "humanoid": [
+      {
+        "texture": "minecraft:superwoman",
+        "dyeable": {
+          "color_when_undyed": -1
+        }
+      },
+      {
+        "texture": "minecraft:superwoman"
+      }
+    ],
+    "humanoid_leggings": [
+      {
+        "texture": "minecraft:superwoman",
+        "dyeable": {
+          "color_when_undyed": -1
+        }
+      },
+      {
+        "texture": "minecraft:superwoman"
+      }
+    ]
   }
 }

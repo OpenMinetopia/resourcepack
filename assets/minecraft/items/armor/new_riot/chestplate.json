@@ -1,6 +1,6 @@
 {
-  "model" : {
-    "type" : "minecraft:model",
-    "model" : "minecraft:item/armor/new_riot/chestplate"
+  "model": {
+    "type": "minecraft:model",
+    "model": "minecraft:item/armor/new_riot/chestplate"
   }
 }

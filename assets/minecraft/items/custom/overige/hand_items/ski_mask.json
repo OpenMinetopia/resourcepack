@@ -1,6 +1,6 @@
 {
-  "model" : {
-    "type" : "minecraft:model",
-    "model" : "minecraft:item/custom/overige/hand_items/ski_mask"
+  "model": {
+    "type": "minecraft:model",
+    "model": "minecraft:item/custom/overige/hand_items/ski_mask"
   }
 }

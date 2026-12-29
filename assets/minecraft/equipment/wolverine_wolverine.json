@@ -1,0 +1,26 @@
+{
+  "layers": {
+    "humanoid": [
+      {
+        "texture": "minecraft:wolverine_wolverine",
+        "dyeable": {
+          "color_when_undyed": -1
+        }
+      },
+      {
+        "texture": "minecraft:wolverine_wolverine"
+      }
+    ],
+    "humanoid_leggings": [
+      {
+        "texture": "minecraft:wolverine_wolverine",
+        "dyeable": {
+          "color_when_undyed": -1
+        }
+      },
+      {
+        "texture": "minecraft:wolverine_wolverine"
+      }
+    ]
+  }
+}

@@ -1,6 +1,7 @@
 {
-  "parent" : "minecraft:item/custom/overige/texas/punchbagmodel",
-  "textures" : {
-    "5" : "minecraft:item/custom/overige/texas/punchbagmodelblue"
+  "parent": "minecraft:item/custom/overige/texas/punchbagmodel",
+  "textures": {
+    "5": "minecraft:item/custom/overige/texas/punchbagmodelblue",
+    "particle": "item/custom/overige/texas/punchbagmodelblue"
   }
 }

@@ -1,7 +1,8 @@
 {
-  "parent" : "minecraft:item/custom/wapens/wapens/barett50/barett50_normal",
-  "credit" : "Made with Blockbench",
-  "textures" : {
-    "0" : "minecraft:item/custom/wapens/wapens/barett50/barett50_iron"
+  "parent": "minecraft:item/custom/wapens/wapens/barett50/barett50_normal",
+  "credit": "Made with Blockbench",
+  "textures": {
+    "0": "minecraft:item/custom/wapens/wapens/barett50/barett50_iron",
+    "particle": "item/custom/wapens/wapens/barett50/barett50_iron"
   }
 }

@@ -1,10 +1,14 @@
 {
-  "layers" : {
-    "humanoid" : [ {
-      "texture" : "minecraft:dirtydiamond"
-    } ],
-    "humanoid_leggings" : [ {
-      "texture" : "minecraft:dirtydiamond"
-    } ]
+  "layers": {
+    "humanoid": [
+      {
+        "texture": "minecraft:dirtydiamond"
+      }
+    ],
+    "humanoid_leggings": [
+      {
+        "texture": "minecraft:dirtydiamond"
+      }
+    ]
   }
 }

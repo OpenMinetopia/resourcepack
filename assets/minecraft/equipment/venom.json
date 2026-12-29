@@ -1,10 +1,14 @@
 {
-  "layers" : {
-    "humanoid" : [ {
-      "texture" : "minecraft:venom"
-    } ],
-    "humanoid_leggings" : [ {
-      "texture" : "minecraft:venom"
-    } ]
+  "layers": {
+    "humanoid": [
+      {
+        "texture": "minecraft:venom"
+      }
+    ],
+    "humanoid_leggings": [
+      {
+        "texture": "minecraft:venom"
+      }
+    ]
   }
 }

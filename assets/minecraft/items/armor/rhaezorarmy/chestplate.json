@@ -1,6 +1,6 @@
 {
-  "model" : {
-    "type" : "minecraft:model",
-    "model" : "minecraft:item/armor/rhaezorarmy/chestplate"
+  "model": {
+    "type": "minecraft:model",
+    "model": "minecraft:item/armor/rhaezorarmy/chestplate"
   }
 }

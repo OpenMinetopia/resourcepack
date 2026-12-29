@@ -1,6 +1,6 @@
 {
-  "model" : {
-    "type" : "minecraft:model",
-    "model" : "minecraft:item/custom/overige/luxury_bord/bord_zmzd"
+  "model": {
+    "type": "minecraft:model",
+    "model": "minecraft:item/custom/overige/luxury_bord/bord_zmzd"
   }
 }

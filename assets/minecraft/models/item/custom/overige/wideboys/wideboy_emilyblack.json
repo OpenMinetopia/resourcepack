@@ -1,6 +1,7 @@
 {
-  "parent" : "minecraft:item/custom/overige/wideboys/wideboy_base",
-  "textures" : {
-    "3" : "minecraft:item/custom/overige/wideboys/emilyblack"
+  "parent": "minecraft:item/custom/overige/wideboys/wideboy_base",
+  "textures": {
+    "3": "minecraft:item/custom/overige/wideboys/emilyblack",
+    "particle": "item/custom/overige/wideboys/emilyblack"
   }
 }

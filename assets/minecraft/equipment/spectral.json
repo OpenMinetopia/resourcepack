@@ -2,18 +2,24 @@
   "layers": {
     "humanoid": [
       {
-        "texture": "minecraft:spectral"
+        "texture": "minecraft:spectral_overlay",
+        "dyeable": {
+          "color_when_undyed": -1
+        }
       },
       {
-        "texture": "minecraft:spectral_overlay"
+        "texture": "minecraft:spectral_overlay_2"
       }
     ],
     "humanoid_leggings": [
       {
-        "texture": "minecraft:spectral"
+        "texture": "minecraft:spectral_overlay",
+        "dyeable": {
+          "color_when_undyed": -1
+        }
       },
       {
-        "texture": "minecraft:spectral_overlay"
+        "texture": "minecraft:spectral_overlay_2"
       }
     ]
   }

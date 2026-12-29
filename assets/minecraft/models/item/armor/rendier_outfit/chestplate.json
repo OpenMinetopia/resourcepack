@@ -1,6 +1,7 @@
 {
-  "parent" : "minecraft:item/generated",
-  "textures" : {
-    "layer0" : "minecraft:item/armor/rendier_outfit/chestplate"
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "minecraft:item/armor/rendier_outfit/chestplate",
+    "layer1": "minecraft:item/armor/rendier_outfit/chestplate"
   }
 }

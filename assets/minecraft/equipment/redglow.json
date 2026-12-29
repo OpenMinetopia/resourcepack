@@ -1,10 +1,14 @@
 {
-  "layers" : {
-    "humanoid" : [ {
-      "texture" : "minecraft:redglow"
-    } ],
-    "humanoid_leggings" : [ {
-      "texture" : "minecraft:redglow"
-    } ]
+  "layers": {
+    "humanoid": [
+      {
+        "texture": "minecraft:redglow"
+      }
+    ],
+    "humanoid_leggings": [
+      {
+        "texture": "minecraft:redglow"
+      }
+    ]
   }
 }

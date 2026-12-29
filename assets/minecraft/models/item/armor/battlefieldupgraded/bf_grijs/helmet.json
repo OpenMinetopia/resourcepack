@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "minecraft:item/armor/full/battlefieldupgraded/bf_grijs/bf_grijsupgraded_helmet_icon"
+  }
+}

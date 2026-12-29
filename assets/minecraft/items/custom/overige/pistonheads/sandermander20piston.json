@@ -1,6 +1,6 @@
 {
-  "model" : {
-    "type" : "minecraft:model",
-    "model" : "minecraft:item/custom/overige/pistonheads/sandermander20piston"
+  "model": {
+    "type": "minecraft:model",
+    "model": "minecraft:item/custom/overige/pistonheads/sandermander20piston"
   }
 }

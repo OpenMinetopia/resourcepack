@@ -1,15 +1,23 @@
 {
-  "credit" : "robinlol2 ;p",
-  "parent" : "minecraft:item/custom/gui/icon_base",
-  "textures" : {
-    "0" : "minecraft:item/custom/gui/up_page",
-    "particle" : "minecraft:item/custom/gui/up_page"
+  "credit": "robinlol2 ;p",
+  "parent": "minecraft:item/custom/gui/icon_base",
+  "textures": {
+    "0": "minecraft:item/custom/gui/up_page",
+    "particle": "minecraft:item/custom/gui/up_page"
   },
-  "gui_light" : "front",
-  "display" : {
-    "gui" : {
-      "rotation" : [ 0, -180, 0 ],
-      "translation" : [ -0.5, 0, -0.5 ]
+  "gui_light": "front",
+  "display": {
+    "gui": {
+      "rotation": [
+        0,
+        -180,
+        0
+      ],
+      "translation": [
+        -0.5,
+        0,
+        -0.5
+      ]
     }
   }
 }

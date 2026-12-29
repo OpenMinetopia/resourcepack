@@ -1,6 +1,6 @@
 {
-  "model" : {
-    "type" : "minecraft:model",
-    "model" : "minecraft:item/custom/funko/530-annabelle/funko_doos_annabelle"
+  "model": {
+    "type": "minecraft:model",
+    "model": "minecraft:item/custom/funko/530-annabelle/funko_doos_annabelle"
   }
 }

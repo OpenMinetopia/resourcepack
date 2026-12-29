@@ -1,0 +1,14 @@
+{
+  "layers": {
+    "humanoid": [
+      {
+        "texture": "minecraft:merrychristmas"
+      }
+    ],
+    "humanoid_leggings": [
+      {
+        "texture": "minecraft:merrychristmas"
+      }
+    ]
+  }
+}

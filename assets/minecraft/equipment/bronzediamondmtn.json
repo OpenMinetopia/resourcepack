@@ -1,10 +1,14 @@
 {
-  "layers" : {
-    "humanoid" : [ {
-      "texture" : "minecraft:bronzediamondmtn"
-    } ],
-    "humanoid_leggings" : [ {
-      "texture" : "minecraft:bronzediamondmtn"
-    } ]
+  "layers": {
+    "humanoid": [
+      {
+        "texture": "minecraft:bronzediamondmtn"
+      }
+    ],
+    "humanoid_leggings": [
+      {
+        "texture": "minecraft:bronzediamondmtn"
+      }
+    ]
   }
 }

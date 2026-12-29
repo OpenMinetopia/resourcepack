@@ -1,10 +1,14 @@
 {
-  "layers" : {
-    "humanoid" : [ {
-      "texture" : "minecraft:sonic"
-    } ],
-    "humanoid_leggings" : [ {
-      "texture" : "minecraft:sonic"
-    } ]
+  "layers": {
+    "humanoid": [
+      {
+        "texture": "minecraft:sonic"
+      }
+    ],
+    "humanoid_leggings": [
+      {
+        "texture": "minecraft:sonic"
+      }
+    ]
   }
 }

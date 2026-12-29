@@ -1,10 +1,15 @@
 {
-  "layers" : {
-    "humanoid" : [ {
-      "texture" : "minecraft:sportbroek"
-    } ],
-    "humanoid_leggings" : [ {
-      "texture" : "minecraft:sportbroek"
-    } ]
+  "layers": {
+    "humanoid_leggings": [
+      {
+        "texture": "minecraft:sportbroek",
+        "dyeable": {
+          "color_when_undyed": -1
+        }
+      },
+      {
+        "texture": "minecraft:sportbroek_overlay"
+      }
+    ]
   }
 }

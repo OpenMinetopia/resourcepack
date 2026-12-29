@@ -1,10 +1,14 @@
 {
-  "layers" : {
-    "humanoid" : [ {
-      "texture" : "minecraft:funkygreen"
-    } ],
-    "humanoid_leggings" : [ {
-      "texture" : "minecraft:funkygreen"
-    } ]
+  "layers": {
+    "humanoid": [
+      {
+        "texture": "minecraft:funkygreen"
+      }
+    ],
+    "humanoid_leggings": [
+      {
+        "texture": "minecraft:funkygreen"
+      }
+    ]
   }
 }

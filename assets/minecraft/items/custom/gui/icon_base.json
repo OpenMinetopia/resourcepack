@@ -1,6 +1,6 @@
 {
-  "model" : {
-    "type" : "minecraft:model",
-    "model" : "minecraft:item/custom/gui/icon_base"
+  "model": {
+    "type": "minecraft:model",
+    "model": "minecraft:item/custom/gui/icon_base"
   }
 }

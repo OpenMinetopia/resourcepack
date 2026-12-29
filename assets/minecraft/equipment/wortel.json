@@ -1,10 +1,14 @@
 {
-  "layers" : {
-    "humanoid" : [ {
-      "texture" : "minecraft:wortel"
-    } ],
-    "humanoid_leggings" : [ {
-      "texture" : "minecraft:wortel"
-    } ]
+  "layers": {
+    "humanoid": [
+      {
+        "texture": "minecraft:wortel"
+      }
+    ],
+    "humanoid_leggings": [
+      {
+        "texture": "minecraft:wortel"
+      }
+    ]
   }
 }

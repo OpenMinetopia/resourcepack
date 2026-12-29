@@ -1,10 +1,14 @@
 {
-  "layers" : {
-    "humanoid" : [ {
-      "texture" : "minecraft:voetbal_spanje"
-    } ],
-    "humanoid_leggings" : [ {
-      "texture" : "minecraft:voetbal_spanje"
-    } ]
+  "layers": {
+    "humanoid": [
+      {
+        "texture": "minecraft:voetbal_spanje"
+      }
+    ],
+    "humanoid_leggings": [
+      {
+        "texture": "minecraft:voetbal_spanje"
+      }
+    ]
   }
 }

@@ -1,10 +1,14 @@
 {
-  "layers" : {
-    "humanoid" : [ {
-      "texture" : "minecraft:drdoomgold"
-    } ],
-    "humanoid_leggings" : [ {
-      "texture" : "minecraft:drdoomgold"
-    } ]
+  "layers": {
+    "humanoid": [
+      {
+        "texture": "minecraft:drdoomgold"
+      }
+    ],
+    "humanoid_leggings": [
+      {
+        "texture": "minecraft:drdoomgold"
+      }
+    ]
   }
 }

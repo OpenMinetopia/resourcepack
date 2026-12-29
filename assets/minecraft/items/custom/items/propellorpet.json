@@ -1,6 +1,6 @@
 {
-  "model" : {
-    "type" : "minecraft:model",
-    "model" : "minecraft:item/custom/items/propellorpet"
+  "model": {
+    "type": "minecraft:model",
+    "model": "minecraft:item/custom/items/propellorpet"
   }
 }

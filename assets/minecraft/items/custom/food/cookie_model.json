@@ -1,6 +1,6 @@
 {
-  "model" : {
-    "type" : "minecraft:model",
-    "model" : "minecraft:item/custom/food/cookie_model"
+  "model": {
+    "type": "minecraft:model",
+    "model": "minecraft:item/custom/food/cookie_model"
   }
 }

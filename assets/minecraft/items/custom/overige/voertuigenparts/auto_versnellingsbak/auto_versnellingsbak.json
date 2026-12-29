@@ -1,6 +1,6 @@
 {
-  "model" : {
-    "type" : "minecraft:model",
-    "model" : "minecraft:item/custom/overige/voertuigenparts/auto_versnellingsbak/auto_versnellingsbak"
+  "model": {
+    "type": "minecraft:model",
+    "model": "minecraft:item/custom/overige/voertuigenparts/auto_versnellingsbak/auto_versnellingsbak"
   }
 }

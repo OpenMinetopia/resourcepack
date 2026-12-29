@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:item/custom/wapens/wapens/barrett50_new/barrett50nieuw_v2",
+  "textures": {
+    "1": "minecraft:item/custom/wapens/wapens/barrett50_new/barrett50_koningsdag",
+    "particle": "item/custom/wapens/wapens/barrett50_new/barrett50_koningsdag"
+  }
+}

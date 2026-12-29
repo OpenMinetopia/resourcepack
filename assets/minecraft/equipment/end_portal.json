@@ -1,10 +1,26 @@
 {
-  "layers" : {
-    "humanoid" : [ {
-      "texture" : "minecraft:end_portal"
-    } ],
-    "humanoid_leggings" : [ {
-      "texture" : "minecraft:end_portal"
-    } ]
+  "layers": {
+    "humanoid": [
+      {
+        "texture": "minecraft:end_portal",
+        "dyeable": {
+          "color_when_undyed": -1
+        }
+      },
+      {
+        "texture": "minecraft:bunny_face"
+      }
+    ],
+    "humanoid_leggings": [
+      {
+        "texture": "minecraft:end_portal",
+        "dyeable": {
+          "color_when_undyed": -1
+        }
+      },
+      {
+        "texture": "minecraft:end_portal_overlay"
+      }
+    ]
   }
 }

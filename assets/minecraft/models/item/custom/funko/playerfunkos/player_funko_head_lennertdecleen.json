@@ -1,7 +1,8 @@
 {
-  "parent" : "minecraft:item/custom/funko/playerfunkos/player_funko_head_base",
-  "textures" : {
-    "1" : "minecraft:item/custom/funko/playerfunkos/custom/funko/standaard",
-    "2" : "minecraft:item/custom/funko/playerfunkos/player_funko_head_lennertdecleen"
+  "parent": "minecraft:item/custom/funko/playerfunkos/player_funko_head_base_v2",
+  "textures": {
+    "1": "minecraft:custom/funko/standaard",
+    "2": "minecraft:item/custom/funko/playerfunkos/player_funko_head_lennertdecleen",
+    "particle": "custom/funko/standaard"
   }
 }

@@ -1,6 +1,7 @@
 {
-  "parent" : "minecraft:item/generated",
-  "textures" : {
-    "layer0" : "minecraft:item/armor/hipster/chestplate"
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "minecraft:item/armor/hipster/chestplate",
+    "layer1": "minecraft:item/armor/full/hipster/hipster_chestplate_overlay"
   }
 }

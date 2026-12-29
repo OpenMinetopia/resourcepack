@@ -1,6 +1,6 @@
 {
-  "model" : {
-    "type" : "minecraft:model",
-    "model" : "minecraft:item/armor/pumpkin/leggings"
+  "model": {
+    "type": "minecraft:model",
+    "model": "minecraft:item/armor/pumpkin/leggings"
   }
 }
